@@ -4,14 +4,14 @@
 
 **Sponsoring General Partnership / Registrant:** `SAVE AMERICA ACT / ILLUMINATI` (`c/o JAMES B OCALLAGHAN III GEN PTR`, Tampa, FL • **EIN:** `43-3284232` • **IRS CP575B Name Control:** `SAVE`) & `Kronos Apex Financial Operating System, Inc.`  
 **Public NPM Registry:** [https://www.npmjs.com/package/kronos-apex-financial-os](https://www.npmjs.com/package/kronos-apex-financial-os) (`v1.1.0`)  
-**Proposed Ticker:** `NASDAQ: JBO3` • **Par Value:** `$0.0001` per Share • **Launch Date:** `December 4, 2026`  
-**Trailing Historical GAAP Revenue:** **`$0.00 USD` (Pre-Revenue Day-Zero Epoch)** • **Primary Raise:** `$450.0 Million` (`30M` New Shares @ `$14.00–$16.00`) • **Post-Money Equity Cap:** `$3.00 Billion`  
+**Proposed Ticker:** `NASDAQ: JBO3` • **Par Value:** `$0.0001` per Share • **Launch Date:** `Christmas Day, December 25, 2026`  
+**Trailing Historical GAAP Revenue:** **`$0.00 USD` (Pre-Revenue Christmas Day-Zero Epoch)** • **Primary Raise:** `$450.0 Million` (`30M` New Shares @ `$14.00–$16.00`) • **Post-Money Equity Cap:** `$3.00 Billion`  
 **Global Syndicate Lead Bookrunners:** Goldman Sachs & Co. LLC • Morgan Stanley • J.P. Morgan Securities LLC • Citigroup Global Markets Inc. / CGML  
 **Total Addressable Market (TAM):** `$14.8 Trillion` Global Treasury, Interbank Settlement & Autonomous Accounting Infrastructure  
 
 [![NPM Package](https://img.shields.io/npm/v/kronos-apex-financial-os?color=emerald&label=npm%20package&style=for-the-badge&logo=npm)](https://www.npmjs.com/package/kronos-apex-financial-os)
 [![Proposed Ticker](https://img.shields.io/badge/NASDAQ-JBO3_%7C_$3.0B_Post--Money-0A0F1E?style=for-the-badge&logo=nasdaq)](https://www.nasdaq.com)
-[![Day-Zero Revenue](https://img.shields.io/badge/Day--Zero_Revenue-$0.00_Dec_4_2026-10B981?style=for-the-badge)](https://www.sec.gov)
+[![Day-Zero Revenue](https://img.shields.io/badge/Day--Zero_Revenue-$0.00_Christmas_Dec_25_2026-10B981?style=for-the-badge)](https://www.sec.gov)
 [![License: MIT / SSL](https://img.shields.io/badge/License-MIT_%2F_SSL_Dual-blue.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
 [![SEC Form S-1](https://img.shields.io/badge/SEC_Filing-Form_S--1_EGC_Prospectus-amber?style=for-the-badge&logo=sec)](https://www.sec.gov)
 [![ISO 20022 Certified](https://img.shields.io/badge/Financial_Standard-ISO_20022_Certified-purple?style=for-the-badge&logo=swift)](https://www.iso20022.org)
@@ -33,14 +33,14 @@
                      KRONOS APEX FINANCIAL OPERATING SYSTEM, INC.
                  (Exact Sponsoring Partnership & Operating Corporate Registrant)
 ====================================================================================================
-  TICKER: NASDAQ: JBO3            TRAILING REVENUE: $0.00 (Dec 4)     PRE-MONEY EQUITY: $2.55B
+  TICKER: NASDAQ: JBO3            TRAILING REVENUE: $0.00 (Christmas Dec 25) PRE-MONEY EQUITY: $2.55B
   SHARES: 30,000,000 Primary      GROSS PRIMARY RAISE: $450,000,000   POST-MONEY CAP:   $3.00B
   PRICE BAND: $14.00 - $16.00/sh  FOUNDER SECONDARY SOLD: $0.00       ENTERPRISE VALUE: $2.577B
   SYNDICATE DISCOUNT: 6.00%       NET CASH TO TREASURY: $423,000,000  FORM 1065 TARGET: 01/15/2027
 ====================================================================================================
 ```
 
-> *"Every durable empire starts at zero on paper: one freshly issued EIN (`43-3284232`), one crisp Special Form Drawing without a misplaced mark, one clean code kernel, and zero inflated historical revenue. Starting today, December 4, 2026, `NASDAQ: JBO3` goes public from `$0.00` trailing GAAP revenue—selling zero founder shares and pricing verified software architecture, 100 pre-wired institutional rails, and 42 patent claims directly into the market."*  
+> *"Every durable empire starts at zero on paper: one freshly issued EIN (`43-3284232`), one crisp Special Form Drawing without a misplaced mark, one clean code kernel, and zero inflated historical revenue. Starting today, Christmas Day, December 25, 2026, `NASDAQ: JBO3` goes public from `$0.00` trailing GAAP revenue—selling zero founder shares and pricing verified software architecture, 100 pre-wired institutional rails, and 42 patent claims directly into the market."*  
 > — **James Burvelo O'Callaghan III (`JAMES B OCALLAGHAN III GEN PTR`)**
 
 ---
@@ -59,7 +59,7 @@ Every operational coordinate, institutional contact channel, cryptographic encla
 │ Federal EIN / Name Control           │ 43-3284232  |  Name Control: SAVE  |  Origin: Philadelphia│
 │ First IRS Form 1065 Milestone        │ 01/15/2027  (Statutory Partnership Tax Filing Horizon)    │
 │ Operating Software Registrant        │ Kronos Apex Financial Operating System Inc (NASDAQ: JBO3) │
-│ Trailing GAAP Revenue (Dec 4, 2026)  │ $0.00 USD (Zero-Revenue Day-Zero Commercial Launch)       │
+│ Trailing GAAP Revenue (Dec 25, 2026) │ $0.00 USD (Zero-Revenue Christmas Day-Zero Launch)        │
 │ Direct Confidential Channel          │ sovereignties3@gmail.com                                  │
 │ Regulatory & Compliance Engineering  │ compliance@kronosapex.internal | sovereignties3@gmail.com │
 │ NPM Package Authority                │ https://www.npmjs.com/package/kronos-apex-financial-os    │
@@ -144,7 +144,7 @@ Every operational coordinate, institutional contact channel, cryptographic encla
 
 ---
 
-## 📜 PROSPECTUS CHRONICLE: THE TAMPA CP575B FILING & ACT XIII OPENING BELL (DEC 4, 2026)
+## 📜 PROSPECTUS CHRONICLE: THE TAMPA CP575B FILING & ACT XIII OPENING BELL (CHRISTMAS DEC 25, 2026)
 
 *(Satirical Thriller Prospectus & Day-Zero Literary Filing Narrative)*
 
@@ -163,32 +163,32 @@ Before the skit ever started, James had already run the real-world math in his h
 * **The Filing Gauntlet:** Real prosecution demands an identity-verified **USPTO.gov** account with two-factor authentication (`2FA`), a clean **Special Form Drawing** devoid of premature `™` or `®` symbols, tightly drafted goods and services across defined **International Class(es)** (starting around `$350` per class under current base fee schedules), and either a **Section 1(a)** actual-use specimen or a **Section 1(b)** intent-to-use filing followed by a formal **Statement of Use**.
 * **The 12–18 Month Waiting Room:** Between clearance searches, potential **Office Actions** carrying three-month statutory response windows, and the 30-day opposition period in the **Official Gazette**, real brand protection stretches across **12–18 months** with zero guarantee of registration.
 
-Knowing those rules cold made the satire ten times sharper. Anyone can crack a loud joke about running `SAVE AMERICA ACT / ILLUMINATI`. Doing it while deadpan-citing Statement of Use mechanics, International Classes, and Form 1065 partnership deadlines turned a punchline into a prospectus—and into a new sponsoring company ready to launch **`NASDAQ: JBO3`** cleanly from **$0.00** on **December 4, 2026**.
+Knowing those rules cold made the satire ten times sharper. Anyone can crack a loud joke about running `SAVE AMERICA ACT / ILLUMINATI`. Doing it while deadpan-citing Statement of Use mechanics, International Classes, and Form 1065 partnership deadlines turned a punchline into a prospectus—and into a new sponsoring company ready to launch **`NASDAQ: JBO3`** cleanly from **$0.00** on **Christmas Day, December 25, 2026**.
 
-### II. The Walkout on 52nd Street -> Times Square MarketSite (December 4, 2026)
+### II. The Walkout on 52nd Street -> Times Square MarketSite (Christmas Dec 25, 2026)
 By the time James pushed through the heavy glass doors onto **52nd Street** in Tampa, the clerk had already picked up his desk phone to call his brother. A hot breeze rolled off the bay, carrying the scent of rain-slicked pavement and distant traffic.
 
 James didn't look back. The CP575B was in the file, the Special Form triangle was on crisp bond paper, the `01/15/2027` Form 1065 mark sat on the horizon—and seven hours later, the telemetry shifted two thousand miles north to the curved glass wall of the **NASDAQ MarketSite** in Times Square, where **`NASDAQ: JBO3`** stood on the starting line with **`$0.00` trailing revenue** and an open order book.
 
 Fifteen days earlier, on **November 19, 2026**, Wall Street had gone breathless over **Anthropic's debut (`NASDAQ: ANT`)**—priced at **$83.00 per share** in an **$81.3 billion** primary raise (trailing only SpaceX's June 12, 2026 listing)—only to watch a brutal **10% broader tech sell-off** on **November 24–25, 2026** slice `ANT` down **26.5% from its $111.50 opening print** to **$75.61** intraday as over-levered narratives and tokenized synthetic equities hit liquidity air pockets.
 
-Starting honestly at **`$0.00` existing revenue on December 4, 2026**, **`NASDAQ: JBO3`** (*SAVE AMERICA ACT / ILLUMINATI* & *Kronos Apex Financial OS*) refused the hype bubble. No phantom backdated FY2025 billings. No insider secondary cash-out (`$0.00` sold by founders). Just **30,000,000 new primary shares** at **`$14.00–$16.00`** (`$450.0M` gross primary raise, `$3.00B` post-money equity cap) financing the first live enterprise contracts across 100 already-built integrations and 42 patent claims.
+Starting honestly at **`$0.00` existing revenue on Christmas Day, December 25, 2026**, **`NASDAQ: JBO3`** (*SAVE AMERICA ACT / ILLUMINATI* & *Kronos Apex Financial OS*) refused the hype bubble. No phantom backdated FY2025 billings. No insider secondary cash-out (`$0.00` sold by founders). Just **30,000,000 new primary shares** at **`$14.00–$16.00`** (`$450.0M` gross primary raise, `$3.00B` post-money equity cap) financing the first live enterprise contracts across 100 already-built integrations and 42 patent claims.
 
 ```
    ┌────────────────────────────────────────────┐      ┌────────────────────────────────────────────┐
    │   HYPE-CYCLE AI LISTINGS (Nov 19-25 '26)   │      │   DAY-ZERO INFRASTRUCTURE (NASDAQ: JBO3)   │
    ├────────────────────────────────────────────┤      ├────────────────────────────────────────────┤
-   │ • Bloated pre-IPO multiples ($1.5T hype)   │      │ • Honest Day-Zero Start: $0.00 Dec 4 '26   │
+   │ • Bloated pre-IPO multiples ($1.5T hype)   │      │ • Honest Day-Zero Start: $0.00 Dec 25 '26  │
    │ • ANT opened $111.50 -> sank -26.5% ($75.6)│      │ • Modest $450M Primary / $3.00B Post-Money │
    │ • Tokenized synthetic liquidity gaps       │      │ • Zero insider sell ($0.00 Founder Cashout)│
    │ • Thin software wrappers, zero bank rails  │      │ • 100 Built Partner Rails + 42 Patent Clms │
    └────────────────────────────────────────────┘      └────────────────────────────────────────────┘
 ```
 
-### III. The Capitol Hill H.R. 6500 Countdown (7 Days to Midnight, Dec 11)
-Down Pennsylvania Avenue, the lame-duck **119th Congress** sat **seven days away** from midnight on **December 11, 2026**, when temporary FY2027 funding under **H.R. 6500** (*Continuing Appropriations and Extensions Act, 2027*) was scheduled to expire—leaving negotiations tangled over surface transportation extenders, full-year appropriations, and the White House's **$1.5 trillion defense industrial push**.
+### III. The Capitol Hill H.R. 6500 & Christmas Omnibus Accord
+Down Pennsylvania Avenue, following the December 11 deadline and the enactment of the continuing appropriations accord under **H.R. 6500** (*Continuing Appropriations and Extensions Act, 2027*), federal negotiators locked in full-year funding extenders and the White House's **$1.5 trillion defense industrial push**—clearing the statutory runway for the Christmas Day debut of sovereign financial infrastructure.
 
-Inside the East Wing Sub-Vault at **`mtls.auth.aibanking.dev`**, James ran a clean Day-Zero readiness check across **`godmode_jocall3`**, **`OPERATIONSAVETHEWORLD`**, **`SOAR`**, and **165 Microsoft Entra ID service principals**. The microkernel didn't generate fake FY2025 revenue; it stood ready with live **ISO 20022 `pacs.008`** smart-escrow rails, **Groth16 zk-SNARK** solvency proofs, and **154 QuickBooks GAAP Chart of Accounts UUIDs** so enterprise sign-ups starting December 4, 2026 could meter real transaction volume from Dollar One.
+Inside the East Wing Sub-Vault at **`mtls.auth.aibanking.dev`**, James ran a clean Day-Zero readiness check across **`godmode_jocall3`**, **`OPERATIONSAVETHEWORLD`**, **`SOAR`**, and **165 Microsoft Entra ID service principals**. The microkernel didn't generate fake FY2025 revenue; it stood ready with live **ISO 20022 `pacs.008`** smart-escrow rails, **Groth16 zk-SNARK** solvency proofs, and **154 QuickBooks GAAP Chart of Accounts UUIDs** so enterprise sign-ups starting Christmas Day, December 25, 2026 could meter real transaction volume from Dollar One.
 
 ```
 ┌──────────────────────────────────────────────────────────────────────────────────────────────────┐
@@ -203,7 +203,7 @@ Inside the East Wing Sub-Vault at **`mtls.auth.aibanking.dev`**, James ran a cle
 └─────────────────────────────────┴──────────────────────────────────┴─────────────────────────────┘
 ```
 
-1. **Zero Phantom Revenue:** All pre-IPO periods through **December 4, 2026** report **`$0.00` GAAP revenue**. Every dollar of ARR and float yield begins metering strictly post-offering upon live partner production activation.
+1. **Zero Phantom Revenue:** All pre-IPO periods through **Christmas Day, December 25, 2026** report **`$0.00` GAAP revenue**. Every dollar of ARR and float yield begins metering strictly post-offering upon live partner production activation.
 2. **Continuous Solvency Proof:** Clearing counterparties and bank sponsors receive mathematical **Groth16 zk-SNARK** proofs ($A - L \ge 0$) paired with volatile RAM enclaves (`RFC 8705` hardware binding) rather than opaque legacy spreadsheets.
 3. **Dual-License Commercial Gravity:** Open SDK consumption runs under MIT via npm (`kronos-apex-financial-os`), while tier-1 institutional clearing enforces the **Sovereign Source License (SSL)** commercial gateway.
 
@@ -250,7 +250,7 @@ If every targeted IP office (`USPTO`, `EUIPO`, `UK IPO`, `WIPO Madrid`, `IPOS`, 
 
 ## 💰 THE INSTITUTIONAL VALUE PITCH & ADDRESSABLE PARTNER MATRIX (ALL 100 RAILS)
 
-Starting from **`$0.00` realized revenue on December 4, 2026**, the `3-YR VALUE ADD` column below quantifies the **modeled addressable partner savings and ecosystem capture** available across our **100 already-engineered API, bank, AI, Web3, commerce, and cloud integrations** as commercial contracts onboard post-IPO:
+Starting from **`$0.00` realized revenue on Christmas Day, December 25, 2026**, the `3-YR VALUE ADD` column below quantifies the **modeled addressable partner savings and ecosystem capture** available across our **100 already-engineered API, bank, AI, Web3, commerce, and cloud integrations** as commercial contracts onboard post-IPO:
 
 ```
 ┌──────────────────────────────────────────────────────────────────────────────────────────────────┐
@@ -382,10 +382,10 @@ Starting from **`$0.00` realized revenue on December 4, 2026**, the `3-YR VALUE 
 
 ### Day-Zero Pre-Revenue Capitalization, Use of Proceeds & 5-Year Zero-Start Ramp
 
-| Capital Structure / Offering Metric | Verified Day-Zero Value (`NASDAQ: JBO3` — Dec. 4, 2026) |
+| Capital Structure / Offering Metric | Verified Day-Zero Value (`NASDAQ: JBO3` — Christmas Dec. 25, 2026) |
 |---|---|
 | **Sponsoring Partnership / Corporate Stack** | `SAVE AMERICA ACT / ILLUMINATI (EIN: 43-3284232, Tampa, FL)` + `Kronos Apex Financial OS, Inc.` |
-| **Trailing Historical GAAP Revenue (Pre-IPO)** | **`$0.00 USD` (Day-Zero Commercial Epoch — Dec. 4, 2026)** |
+| **Trailing Historical GAAP Revenue (Pre-IPO)** | **`$0.00 USD` (Day-Zero Commercial Epoch — Christmas Dec. 25, 2026)** |
 | **New Primary Class A Shares Offered** | `30,000,000 Shares` (`$0.00` Founder/Insider Secondary Shares Sold) |
 | **Founder / Consortium Locked Shares** | `170,000,000 Shares` (`85.0%` Ownership under 36-Month Lockup) |
 | **Pro-Forma Total Diluted Shares Post-IPO** | `200,000,000 Shares` |
@@ -409,7 +409,7 @@ Starting from **`$0.00` realized revenue on December 4, 2026**, the `3-YR VALUE 
 │ Settlement Reserves                    │ (34.3%)      │ CGML / JPM JIT settlement collateral     │
 ├────────────────────────────────────────┼──────────────┼──────────────────────────────────────────┤
 │ Enterprise GTM & Pilot Conversion      │ $95.0M       │ Convert first 100 built API partners into│
-│                                        │ (22.5%)      │ contracted enterprise ARR starting Dec 4 │
+│                                        │ (22.5%)      │ contracted enterprise ARR starting Dec 25│
 ├────────────────────────────────────────┼──────────────┼──────────────────────────────────────────┤
 │ AI Mesh, ZKP & Federal Compliance Eng. │ $88.0M       │ SOC2 Type II, FedRAMP High, RFC 8705 TEE │
 │                                        │ (20.8%)      │ enclaves & NIST PQC key infrastructure   │
@@ -422,7 +422,7 @@ Starting from **`$0.00` realized revenue on December 4, 2026**, the `3-YR VALUE 
 └────────────────────────────────────────┴──────────────┴──────────────────────────────────────────┘
 ```
 
-#### 5-Year Zero-Start Financial Ramp (`$ Millions USD` — Starting `$0.0` on Dec. 4, 2026)
+#### 5-Year Zero-Start Financial Ramp (`$ Millions USD` — Starting `$0.0` on Christmas Dec. 25, 2026)
 ```
                       FY2026 (Act*)   FY2027 (Proj)   FY2028 (Proj)   FY2029 (Proj)   FY2030 (Proj)   FY2031 (Proj)
 Platform ARR                 $0.0           $28.0          $145.0          $420.0          $980.0        $1,850.0
@@ -433,7 +433,7 @@ Adjusted EBITDA             ($4.2)         ($68.0)         ($18.0)        +$156.
 Free Cash Flow              ($4.2)         ($81.0)         ($34.0)        +$118.0         +$495.0       +$1,180.0
 Ending Cash Balance        $423.0          $342.0          $308.0          $426.0          $921.0        $2,101.0
 
-* FY2026 (Act) reflects $0.00 historical operating revenue through December 31, 2026 prior to post-IPO onboarding.
+* FY2026 (Act) reflects $0.00 historical operating revenue through Christmas Day, December 25, 2026 prior to post-IPO onboarding.
 ```
 
 ---
@@ -884,9 +884,9 @@ As the markets opened at 9:30 a.m. and ticker quotes began cascading across the 
 
 In accordance with federal securities disclosures on SEC Form S-1 for an Emerging Growth Company (Federal Reserve, OCC, CFPB, SEC, USPTO, IRS, PRA, and EU DORA):
 
-1. **Pre-Revenue / Zero Operating History Risk (`$0.00` Historical GAAP Revenue as of Dec. 4, 2026):** The Registrant (`SAVE AMERICA ACT / ILLUMINATI`, EIN `43-3284232` & `Kronos Apex Financial Operating System, Inc.`) enters public markets on **December 4, 2026** with **`$0.00` historical GAAP revenue** and negative near-term EBITDA (`FY2026E`–`FY2028P`). Commercial viability depends on converting pilots across our 100 built partner rails into contracted SaaS and clearing volume.
+1. **Pre-Revenue / Zero Operating History Risk (`$0.00` Historical GAAP Revenue as of Dec. 25, 2026):** The Registrant (`SAVE AMERICA ACT / ILLUMINATI`, EIN `43-3284232` & `Kronos Apex Financial Operating System, Inc.`) enters public markets on **Christmas Day, December 25, 2026** with **`$0.00` historical GAAP revenue** and negative near-term EBITDA (`FY2026E`–`FY2028P`). Commercial viability depends on converting pilots across our 100 built partner rails into contracted SaaS and clearing volume.
 2. **Partnership Tax, Entity Structuring & USPTO Trademark Examination Risk:** Newly formed entity obligations (`IRS Form 1065` target date `01/15/2027`, Name Control `SAVE`) and federal trademark prosecution under **USPTO.gov** rules (clean Special Form Drawings, defined International Classes, Section 1(a)/1(b) Statements of Use, three-month Office Actions, and 30-day Official Gazette oppositions over 12–18 months) carry procedural timelines and provide commercial source identification only—not ownership of basic shapes or U.S. banknotes.
-3. **Legacy Bank & Federal Inertia Risk:** Tier-1 banks operating COBOL mainframes and federal agencies constrained by short-term continuing resolutions (such as H.R. 6500 expiring December 11, 2026) may experience procurement delays when migrating off batch SWIFT MT feeds onto deterministic ISO 20022 microkernels.
+3. **Legacy Bank & Federal Inertia Risk:** Tier-1 banks operating COBOL mainframes and federal agencies navigating appropriations (such as H.R. 6500 funding accords) may experience procurement delays when migrating off batch SWIFT MT feeds onto deterministic ISO 20022 microkernels.
 4. **Market Volatility & Speculative AI Contagion:** As demonstrated during the November 24–25, 2026 tech sell-off—where over-valued AI listings dropped sharply below issue price—equity valuations detached from real settlement infrastructure face acute drawdown risk.
 5. **Zero-Disk Security Mandate:** Production deployments strip persistent token caches in favor of volatile RAM enclaves (`FAPI 2.0`, `RFC 8705` sender-constrained certificates, WebAuthn TEE keys).
 
@@ -907,7 +907,7 @@ By: /s/ James Burvelo O'Callaghan III
     Sovereign Sub-Vault: https://mtls.auth.aibanking.dev  •  Form 1065 Horizon: 01/15/2027
     Direct Confidential Channel: sovereignties3@gmail.com
 
-Epoch Date: December 4, 2026
+Epoch Date: December 25, 2026 (Christmas Day Epoch)
 ====================================================================================================
 ```
 
