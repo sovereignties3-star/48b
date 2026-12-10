@@ -1,0 +1,1187 @@
+{
+  "accounts": {
+    "acc_1010_treasury_cash": {
+      "accountId": "acc_1010_treasury_cash",
+      "code": "1010",
+      "name": "JBO3 Operating Treasury Cash (USD)",
+      "accountType": "ASSET",
+      "currency": "USD",
+      "debitsPostedCents": 42300138050,
+      "creditsPostedCents": 0,
+      "balanceCents": 42300138050,
+      "updatedAt": "2026-12-10T01:47:28.108Z"
+    },
+    "acc_1020_fednow_escrow": {
+      "accountId": "acc_1020_fednow_escrow",
+      "code": "1020",
+      "name": "FedNow / TCH RTP Settlement Reserve",
+      "accountType": "ASSET",
+      "currency": "USD",
+      "debitsPostedCents": 14500000000,
+      "creditsPostedCents": 0,
+      "balanceCents": 14500000000,
+      "updatedAt": "2026-12-04T09:30:00.000Z"
+    },
+    "acc_2010_ap_clearing": {
+      "accountId": "acc_2010_ap_clearing",
+      "code": "2010",
+      "name": "Accounts Payable & Vendor Escrow Clearing",
+      "accountType": "LIABILITY",
+      "currency": "USD",
+      "debitsPostedCents": 0,
+      "creditsPostedCents": 14500000000,
+      "balanceCents": 14500000000,
+      "updatedAt": "2026-12-04T09:30:00.000Z"
+    },
+    "acc_3010_paid_in_capital": {
+      "accountId": "acc_3010_paid_in_capital",
+      "code": "3010",
+      "name": "NASDAQ: JBO3 Additional Paid-In Capital (Day-Zero)",
+      "accountType": "EQUITY",
+      "currency": "USD",
+      "debitsPostedCents": 0,
+      "creditsPostedCents": 42300000000,
+      "balanceCents": 42300000000,
+      "updatedAt": "2026-12-04T09:30:00.000Z"
+    },
+    "acc_4010_platform_arr": {
+      "accountId": "acc_4010_platform_arr",
+      "code": "4010",
+      "name": "Kronos Apex SaaS & Rail Revenue (Starts at $0.00)",
+      "accountType": "REVENUE",
+      "currency": "USD",
+      "debitsPostedCents": 0,
+      "creditsPostedCents": 0,
+      "balanceCents": 0,
+      "updatedAt": "2026-12-04T09:30:00.000Z"
+    },
+    "acc_5010_compliance_ops": {
+      "accountId": "acc_5010_compliance_ops",
+      "code": "5010",
+      "name": "KYB / OFAC / USPTO / Tax Ops Expense",
+      "accountType": "EXPENSE",
+      "currency": "USD",
+      "debitsPostedCents": 0,
+      "creditsPostedCents": 138050,
+      "balanceCents": -138050,
+      "updatedAt": "2026-12-10T01:47:28.108Z"
+    }
+  },
+  "postings": [
+    {
+      "postingId": "tb_post_a4f9b806-9f4",
+      "idempotencyKey": "test_idem_dac952c9-087b-47dc-8e7f-740740a9020f",
+      "debitAccountId": "acc_1010_treasury_cash",
+      "creditAccountId": "acc_5010_compliance_ops",
+      "amountCents": 12550,
+      "currency": "USD",
+      "memo": "Unit test double-entry posting",
+      "rail": "TIGERBEETLE_ACID_LEDGER",
+      "entityEin": "43-3284232",
+      "complianceStatus": "PASSED",
+      "prevHash": "8e4d83baa30ed62bf519f056cf61b1c4ae3351be5e19d3964650157afffa9a26",
+      "entryHash": "b64a63dc07687c1d40468cd0dae7f61b05193aaa8b18a56e45eb0feded402bb3",
+      "createdAt": "2026-12-10T01:47:28.108Z"
+    },
+    {
+      "postingId": "tb_post_c5cbc5a6-837",
+      "idempotencyKey": "test_idem_c3a13679-0ebd-4c51-b9b8-5db4e5c1a8df",
+      "debitAccountId": "acc_1010_treasury_cash",
+      "creditAccountId": "acc_5010_compliance_ops",
+      "amountCents": 12550,
+      "currency": "USD",
+      "memo": "Unit test double-entry posting",
+      "rail": "TIGERBEETLE_ACID_LEDGER",
+      "entityEin": "43-3284232",
+      "complianceStatus": "PASSED",
+      "prevHash": "61d495cd86c6d7855d0b05e0941ae336c5a8f1ea1e57b77e6e46d1483a976e97",
+      "entryHash": "8e4d83baa30ed62bf519f056cf61b1c4ae3351be5e19d3964650157afffa9a26",
+      "createdAt": "2026-12-10T01:46:31.437Z"
+    },
+    {
+      "postingId": "tb_post_d16256b5-148",
+      "idempotencyKey": "test_idem_51fdb758-00a0-452e-b9b2-2911217ce9c7",
+      "debitAccountId": "acc_1010_treasury_cash",
+      "creditAccountId": "acc_5010_compliance_ops",
+      "amountCents": 12550,
+      "currency": "USD",
+      "memo": "Unit test double-entry posting",
+      "rail": "TIGERBEETLE_ACID_LEDGER",
+      "entityEin": "43-3284232",
+      "complianceStatus": "PASSED",
+      "prevHash": "db5b02f69d130dd77f891b8c0cd754b21c1b0c9edae6a7b454ea363cff854b32",
+      "entryHash": "61d495cd86c6d7855d0b05e0941ae336c5a8f1ea1e57b77e6e46d1483a976e97",
+      "createdAt": "2026-12-10T01:45:45.871Z"
+    },
+    {
+      "postingId": "tb_post_e2758575-e09",
+      "idempotencyKey": "test_idem_5ba58288-2db9-48e1-b1e2-d6349f0f8583",
+      "debitAccountId": "acc_1010_treasury_cash",
+      "creditAccountId": "acc_5010_compliance_ops",
+      "amountCents": 12550,
+      "currency": "USD",
+      "memo": "Unit test double-entry posting",
+      "rail": "TIGERBEETLE_ACID_LEDGER",
+      "entityEin": "43-3284232",
+      "complianceStatus": "PASSED",
+      "prevHash": "62394ef8b87493af25f5ebe10ce9041f4cdd50192dd395360493ca7c69e8aa71",
+      "entryHash": "db5b02f69d130dd77f891b8c0cd754b21c1b0c9edae6a7b454ea363cff854b32",
+      "createdAt": "2026-12-10T01:03:38.359Z"
+    },
+    {
+      "postingId": "tb_post_d745ae0f-81b",
+      "idempotencyKey": "test_idem_d62d590a-2b2d-44f6-ab07-1f124ccb0071",
+      "debitAccountId": "acc_1010_treasury_cash",
+      "creditAccountId": "acc_5010_compliance_ops",
+      "amountCents": 12550,
+      "currency": "USD",
+      "memo": "Unit test double-entry posting",
+      "rail": "TIGERBEETLE_ACID_LEDGER",
+      "entityEin": "43-3284232",
+      "complianceStatus": "PASSED",
+      "prevHash": "2506c57973ce5e5acb6928e60f29eee0561ae33b7902bdbec730084ae130a47f",
+      "entryHash": "62394ef8b87493af25f5ebe10ce9041f4cdd50192dd395360493ca7c69e8aa71",
+      "createdAt": "2026-12-10T00:53:41.558Z"
+    },
+    {
+      "postingId": "tb_post_c9cc9130-409",
+      "idempotencyKey": "test_idem_41f7d5dc-6989-457e-a303-e809c3c3b2e3",
+      "debitAccountId": "acc_1010_treasury_cash",
+      "creditAccountId": "acc_5010_compliance_ops",
+      "amountCents": 12550,
+      "currency": "USD",
+      "memo": "Unit test double-entry posting",
+      "rail": "TIGERBEETLE_ACID_LEDGER",
+      "entityEin": "43-3284232",
+      "complianceStatus": "PASSED",
+      "prevHash": "d52354ab236b3bc5c5423a7668e27ddde2cef04243214f31790271cfcd5d7ea8",
+      "entryHash": "2506c57973ce5e5acb6928e60f29eee0561ae33b7902bdbec730084ae130a47f",
+      "createdAt": "2026-12-09T23:52:44.701Z"
+    },
+    {
+      "postingId": "tb_post_1375452e-888",
+      "idempotencyKey": "test_idem_a70c287a-6b64-4045-ad2d-c8ba9598a1e8",
+      "debitAccountId": "acc_1010_treasury_cash",
+      "creditAccountId": "acc_5010_compliance_ops",
+      "amountCents": 12550,
+      "currency": "USD",
+      "memo": "Unit test double-entry posting",
+      "rail": "TIGERBEETLE_ACID_LEDGER",
+      "entityEin": "43-3284232",
+      "complianceStatus": "PASSED",
+      "prevHash": "dd8ea6a15a16b2f247a1b2619a3e95ec92f9a421eb8ef815d7c7d97dfe47f9de",
+      "entryHash": "d52354ab236b3bc5c5423a7668e27ddde2cef04243214f31790271cfcd5d7ea8",
+      "createdAt": "2026-12-09T23:43:18.609Z"
+    },
+    {
+      "postingId": "tb_post_34eaf9cd-8c8",
+      "idempotencyKey": "test_idem_da97f18a-7853-415b-bef0-8aff667ee8d3",
+      "debitAccountId": "acc_1010_treasury_cash",
+      "creditAccountId": "acc_5010_compliance_ops",
+      "amountCents": 12550,
+      "currency": "USD",
+      "memo": "Unit test double-entry posting",
+      "rail": "TIGERBEETLE_ACID_LEDGER",
+      "entityEin": "43-3284232",
+      "complianceStatus": "PASSED",
+      "prevHash": "e532bbc8d1ffb93da9956b262d542a62b00b84f6b73545a19fc05c4fe42565fc",
+      "entryHash": "dd8ea6a15a16b2f247a1b2619a3e95ec92f9a421eb8ef815d7c7d97dfe47f9de",
+      "createdAt": "2026-12-09T23:42:07.053Z"
+    },
+    {
+      "postingId": "tb_post_dcd7d515-779",
+      "idempotencyKey": "test_idem_b92abce3-bd17-4ce4-b6de-f78bcca12788",
+      "debitAccountId": "acc_1010_treasury_cash",
+      "creditAccountId": "acc_5010_compliance_ops",
+      "amountCents": 12550,
+      "currency": "USD",
+      "memo": "Unit test double-entry posting",
+      "rail": "TIGERBEETLE_ACID_LEDGER",
+      "entityEin": "43-3284232",
+      "complianceStatus": "PASSED",
+      "prevHash": "094e4ab304641c0822891c98bec1d5ee5db4a40bf1b0765ce75efb3e7498246e",
+      "entryHash": "e532bbc8d1ffb93da9956b262d542a62b00b84f6b73545a19fc05c4fe42565fc",
+      "createdAt": "2026-12-09T23:13:31.340Z"
+    },
+    {
+      "postingId": "tb_post_98615559-95c",
+      "idempotencyKey": "test_idem_663eb401-b17a-4400-afba-63e0e10114e9",
+      "debitAccountId": "acc_1010_treasury_cash",
+      "creditAccountId": "acc_5010_compliance_ops",
+      "amountCents": 12550,
+      "currency": "USD",
+      "memo": "Unit test double-entry posting",
+      "rail": "TIGERBEETLE_ACID_LEDGER",
+      "entityEin": "43-3284232",
+      "complianceStatus": "PASSED",
+      "prevHash": "bb087ae551cd0560ccc239e8d4de22b4fa0c29e65f9528ea8ce82153c605e281",
+      "entryHash": "094e4ab304641c0822891c98bec1d5ee5db4a40bf1b0765ce75efb3e7498246e",
+      "createdAt": "2026-12-09T23:01:21.960Z"
+    },
+    {
+      "postingId": "tb_post_71873e73-dc5",
+      "idempotencyKey": "test_idem_04f6919f-5288-4ae4-9bd0-bcaa70a05986",
+      "debitAccountId": "acc_1010_treasury_cash",
+      "creditAccountId": "acc_5010_compliance_ops",
+      "amountCents": 12550,
+      "currency": "USD",
+      "memo": "Unit test double-entry posting",
+      "rail": "TIGERBEETLE_ACID_LEDGER",
+      "entityEin": "43-3284232",
+      "complianceStatus": "PASSED",
+      "prevHash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "entryHash": "bb087ae551cd0560ccc239e8d4de22b4fa0c29e65f9528ea8ce82153c605e281",
+      "createdAt": "2026-12-09T23:01:02.391Z"
+    }
+  ],
+  "sagas": [
+    {
+      "sagaId": "saga_e7e74ab9-8",
+      "workflowName": "TEST_FAIL_COMPENSATE_SAGA",
+      "status": "COMPENSATED",
+      "stepsExecuted": [
+        {
+          "step": "KYB_OFAC_PREFLIGHT_SCREEN",
+          "status": "OK",
+          "latencyMs": 4
+        },
+        {
+          "step": "IDEMPOTENCY_LOCK_ACQUIRE",
+          "status": "OK",
+          "latencyMs": 7
+        },
+        {
+          "step": "ACID_DOUBLE_ENTRY_RESERVE",
+          "status": "OK",
+          "latencyMs": 10
+        },
+        {
+          "step": "BANK_RAIL_DISPATCH_PACS008",
+          "status": "FAILED",
+          "latencyMs": 14
+        },
+        {
+          "step": "COMPENSATE:ACID_DOUBLE_ENTRY_RESERVE",
+          "status": "COMPENSATED",
+          "latencyMs": 6
+        },
+        {
+          "step": "COMPENSATE:IDEMPOTENCY_LOCK_ACQUIRE",
+          "status": "COMPENSATED",
+          "latencyMs": 6
+        },
+        {
+          "step": "COMPENSATE:KYB_OFAC_PREFLIGHT_SCREEN",
+          "status": "COMPENSATED",
+          "latencyMs": 6
+        }
+      ],
+      "createdAt": "2026-12-10T01:47:28.115Z"
+    },
+    {
+      "sagaId": "saga_fd33940a-8",
+      "workflowName": "TEST_CLEAN_SAGA",
+      "status": "COMPLETED",
+      "stepsExecuted": [
+        {
+          "step": "KYB_OFAC_PREFLIGHT_SCREEN",
+          "status": "OK",
+          "latencyMs": 4
+        },
+        {
+          "step": "IDEMPOTENCY_LOCK_ACQUIRE",
+          "status": "OK",
+          "latencyMs": 7
+        },
+        {
+          "step": "ACID_DOUBLE_ENTRY_RESERVE",
+          "status": "OK",
+          "latencyMs": 10
+        },
+        {
+          "step": "BANK_RAIL_DISPATCH_PACS008",
+          "status": "OK",
+          "latencyMs": 13
+        },
+        {
+          "step": "QBO_TELEMETRY_NOTARY_COMMIT",
+          "status": "OK",
+          "latencyMs": 16
+        }
+      ],
+      "createdAt": "2026-12-10T01:47:28.110Z"
+    },
+    {
+      "sagaId": "saga_4465877a-2",
+      "workflowName": "TEST_FAIL_COMPENSATE_SAGA",
+      "status": "COMPENSATED",
+      "stepsExecuted": [
+        {
+          "step": "KYB_OFAC_PREFLIGHT_SCREEN",
+          "status": "OK",
+          "latencyMs": 4
+        },
+        {
+          "step": "IDEMPOTENCY_LOCK_ACQUIRE",
+          "status": "OK",
+          "latencyMs": 7
+        },
+        {
+          "step": "ACID_DOUBLE_ENTRY_RESERVE",
+          "status": "OK",
+          "latencyMs": 10
+        },
+        {
+          "step": "BANK_RAIL_DISPATCH_PACS008",
+          "status": "FAILED",
+          "latencyMs": 14
+        },
+        {
+          "step": "COMPENSATE:ACID_DOUBLE_ENTRY_RESERVE",
+          "status": "COMPENSATED",
+          "latencyMs": 6
+        },
+        {
+          "step": "COMPENSATE:IDEMPOTENCY_LOCK_ACQUIRE",
+          "status": "COMPENSATED",
+          "latencyMs": 6
+        },
+        {
+          "step": "COMPENSATE:KYB_OFAC_PREFLIGHT_SCREEN",
+          "status": "COMPENSATED",
+          "latencyMs": 6
+        }
+      ],
+      "createdAt": "2026-12-10T01:46:31.439Z"
+    },
+    {
+      "sagaId": "saga_58a2a86f-d",
+      "workflowName": "TEST_CLEAN_SAGA",
+      "status": "COMPLETED",
+      "stepsExecuted": [
+        {
+          "step": "KYB_OFAC_PREFLIGHT_SCREEN",
+          "status": "OK",
+          "latencyMs": 4
+        },
+        {
+          "step": "IDEMPOTENCY_LOCK_ACQUIRE",
+          "status": "OK",
+          "latencyMs": 7
+        },
+        {
+          "step": "ACID_DOUBLE_ENTRY_RESERVE",
+          "status": "OK",
+          "latencyMs": 10
+        },
+        {
+          "step": "BANK_RAIL_DISPATCH_PACS008",
+          "status": "OK",
+          "latencyMs": 13
+        },
+        {
+          "step": "QBO_TELEMETRY_NOTARY_COMMIT",
+          "status": "OK",
+          "latencyMs": 16
+        }
+      ],
+      "createdAt": "2026-12-10T01:46:31.439Z"
+    },
+    {
+      "sagaId": "saga_9ed92d37-5",
+      "workflowName": "TEST_FAIL_COMPENSATE_SAGA",
+      "status": "COMPENSATED",
+      "stepsExecuted": [
+        {
+          "step": "KYB_OFAC_PREFLIGHT_SCREEN",
+          "status": "OK",
+          "latencyMs": 4
+        },
+        {
+          "step": "IDEMPOTENCY_LOCK_ACQUIRE",
+          "status": "OK",
+          "latencyMs": 7
+        },
+        {
+          "step": "ACID_DOUBLE_ENTRY_RESERVE",
+          "status": "OK",
+          "latencyMs": 10
+        },
+        {
+          "step": "BANK_RAIL_DISPATCH_PACS008",
+          "status": "FAILED",
+          "latencyMs": 14
+        },
+        {
+          "step": "COMPENSATE:ACID_DOUBLE_ENTRY_RESERVE",
+          "status": "COMPENSATED",
+          "latencyMs": 6
+        },
+        {
+          "step": "COMPENSATE:IDEMPOTENCY_LOCK_ACQUIRE",
+          "status": "COMPENSATED",
+          "latencyMs": 6
+        },
+        {
+          "step": "COMPENSATE:KYB_OFAC_PREFLIGHT_SCREEN",
+          "status": "COMPENSATED",
+          "latencyMs": 6
+        }
+      ],
+      "createdAt": "2026-12-10T01:45:45.873Z"
+    },
+    {
+      "sagaId": "saga_0c3daaa8-5",
+      "workflowName": "TEST_CLEAN_SAGA",
+      "status": "COMPLETED",
+      "stepsExecuted": [
+        {
+          "step": "KYB_OFAC_PREFLIGHT_SCREEN",
+          "status": "OK",
+          "latencyMs": 4
+        },
+        {
+          "step": "IDEMPOTENCY_LOCK_ACQUIRE",
+          "status": "OK",
+          "latencyMs": 7
+        },
+        {
+          "step": "ACID_DOUBLE_ENTRY_RESERVE",
+          "status": "OK",
+          "latencyMs": 10
+        },
+        {
+          "step": "BANK_RAIL_DISPATCH_PACS008",
+          "status": "OK",
+          "latencyMs": 13
+        },
+        {
+          "step": "QBO_TELEMETRY_NOTARY_COMMIT",
+          "status": "OK",
+          "latencyMs": 16
+        }
+      ],
+      "createdAt": "2026-12-10T01:45:45.872Z"
+    },
+    {
+      "sagaId": "saga_1418566d-4",
+      "workflowName": "TEST_FAIL_COMPENSATE_SAGA",
+      "status": "COMPENSATED",
+      "stepsExecuted": [
+        {
+          "step": "KYB_OFAC_PREFLIGHT_SCREEN",
+          "status": "OK",
+          "latencyMs": 4
+        },
+        {
+          "step": "IDEMPOTENCY_LOCK_ACQUIRE",
+          "status": "OK",
+          "latencyMs": 7
+        },
+        {
+          "step": "ACID_DOUBLE_ENTRY_RESERVE",
+          "status": "OK",
+          "latencyMs": 10
+        },
+        {
+          "step": "BANK_RAIL_DISPATCH_PACS008",
+          "status": "FAILED",
+          "latencyMs": 14
+        },
+        {
+          "step": "COMPENSATE:ACID_DOUBLE_ENTRY_RESERVE",
+          "status": "COMPENSATED",
+          "latencyMs": 6
+        },
+        {
+          "step": "COMPENSATE:IDEMPOTENCY_LOCK_ACQUIRE",
+          "status": "COMPENSATED",
+          "latencyMs": 6
+        },
+        {
+          "step": "COMPENSATE:KYB_OFAC_PREFLIGHT_SCREEN",
+          "status": "COMPENSATED",
+          "latencyMs": 6
+        }
+      ],
+      "createdAt": "2026-12-10T01:03:38.361Z"
+    },
+    {
+      "sagaId": "saga_1472f0bc-8",
+      "workflowName": "TEST_CLEAN_SAGA",
+      "status": "COMPLETED",
+      "stepsExecuted": [
+        {
+          "step": "KYB_OFAC_PREFLIGHT_SCREEN",
+          "status": "OK",
+          "latencyMs": 4
+        },
+        {
+          "step": "IDEMPOTENCY_LOCK_ACQUIRE",
+          "status": "OK",
+          "latencyMs": 7
+        },
+        {
+          "step": "ACID_DOUBLE_ENTRY_RESERVE",
+          "status": "OK",
+          "latencyMs": 10
+        },
+        {
+          "step": "BANK_RAIL_DISPATCH_PACS008",
+          "status": "OK",
+          "latencyMs": 13
+        },
+        {
+          "step": "QBO_TELEMETRY_NOTARY_COMMIT",
+          "status": "OK",
+          "latencyMs": 16
+        }
+      ],
+      "createdAt": "2026-12-10T01:03:38.361Z"
+    },
+    {
+      "sagaId": "saga_7dc6f58d-d",
+      "workflowName": "TEST_FAIL_COMPENSATE_SAGA",
+      "status": "COMPENSATED",
+      "stepsExecuted": [
+        {
+          "step": "KYB_OFAC_PREFLIGHT_SCREEN",
+          "status": "OK",
+          "latencyMs": 4
+        },
+        {
+          "step": "IDEMPOTENCY_LOCK_ACQUIRE",
+          "status": "OK",
+          "latencyMs": 7
+        },
+        {
+          "step": "ACID_DOUBLE_ENTRY_RESERVE",
+          "status": "OK",
+          "latencyMs": 10
+        },
+        {
+          "step": "BANK_RAIL_DISPATCH_PACS008",
+          "status": "FAILED",
+          "latencyMs": 14
+        },
+        {
+          "step": "COMPENSATE:ACID_DOUBLE_ENTRY_RESERVE",
+          "status": "COMPENSATED",
+          "latencyMs": 6
+        },
+        {
+          "step": "COMPENSATE:IDEMPOTENCY_LOCK_ACQUIRE",
+          "status": "COMPENSATED",
+          "latencyMs": 6
+        },
+        {
+          "step": "COMPENSATE:KYB_OFAC_PREFLIGHT_SCREEN",
+          "status": "COMPENSATED",
+          "latencyMs": 6
+        }
+      ],
+      "createdAt": "2026-12-10T00:53:41.560Z"
+    },
+    {
+      "sagaId": "saga_51038e37-d",
+      "workflowName": "TEST_CLEAN_SAGA",
+      "status": "COMPLETED",
+      "stepsExecuted": [
+        {
+          "step": "KYB_OFAC_PREFLIGHT_SCREEN",
+          "status": "OK",
+          "latencyMs": 4
+        },
+        {
+          "step": "IDEMPOTENCY_LOCK_ACQUIRE",
+          "status": "OK",
+          "latencyMs": 7
+        },
+        {
+          "step": "ACID_DOUBLE_ENTRY_RESERVE",
+          "status": "OK",
+          "latencyMs": 10
+        },
+        {
+          "step": "BANK_RAIL_DISPATCH_PACS008",
+          "status": "OK",
+          "latencyMs": 13
+        },
+        {
+          "step": "QBO_TELEMETRY_NOTARY_COMMIT",
+          "status": "OK",
+          "latencyMs": 16
+        }
+      ],
+      "createdAt": "2026-12-10T00:53:41.560Z"
+    },
+    {
+      "sagaId": "saga_7dd3e3e4-a",
+      "workflowName": "TEST_FAIL_COMPENSATE_SAGA",
+      "status": "COMPENSATED",
+      "stepsExecuted": [
+        {
+          "step": "KYB_OFAC_PREFLIGHT_SCREEN",
+          "status": "OK",
+          "latencyMs": 4
+        },
+        {
+          "step": "IDEMPOTENCY_LOCK_ACQUIRE",
+          "status": "OK",
+          "latencyMs": 7
+        },
+        {
+          "step": "ACID_DOUBLE_ENTRY_RESERVE",
+          "status": "OK",
+          "latencyMs": 10
+        },
+        {
+          "step": "BANK_RAIL_DISPATCH_PACS008",
+          "status": "FAILED",
+          "latencyMs": 14
+        },
+        {
+          "step": "COMPENSATE:ACID_DOUBLE_ENTRY_RESERVE",
+          "status": "COMPENSATED",
+          "latencyMs": 6
+        },
+        {
+          "step": "COMPENSATE:IDEMPOTENCY_LOCK_ACQUIRE",
+          "status": "COMPENSATED",
+          "latencyMs": 6
+        },
+        {
+          "step": "COMPENSATE:KYB_OFAC_PREFLIGHT_SCREEN",
+          "status": "COMPENSATED",
+          "latencyMs": 6
+        }
+      ],
+      "createdAt": "2026-12-09T23:52:44.703Z"
+    },
+    {
+      "sagaId": "saga_82c8c456-5",
+      "workflowName": "TEST_CLEAN_SAGA",
+      "status": "COMPLETED",
+      "stepsExecuted": [
+        {
+          "step": "KYB_OFAC_PREFLIGHT_SCREEN",
+          "status": "OK",
+          "latencyMs": 4
+        },
+        {
+          "step": "IDEMPOTENCY_LOCK_ACQUIRE",
+          "status": "OK",
+          "latencyMs": 7
+        },
+        {
+          "step": "ACID_DOUBLE_ENTRY_RESERVE",
+          "status": "OK",
+          "latencyMs": 10
+        },
+        {
+          "step": "BANK_RAIL_DISPATCH_PACS008",
+          "status": "OK",
+          "latencyMs": 13
+        },
+        {
+          "step": "QBO_TELEMETRY_NOTARY_COMMIT",
+          "status": "OK",
+          "latencyMs": 16
+        }
+      ],
+      "createdAt": "2026-12-09T23:52:44.703Z"
+    },
+    {
+      "sagaId": "saga_5ac8aa3f-e",
+      "workflowName": "TEST_FAIL_COMPENSATE_SAGA",
+      "status": "COMPENSATED",
+      "stepsExecuted": [
+        {
+          "step": "KYB_OFAC_PREFLIGHT_SCREEN",
+          "status": "OK",
+          "latencyMs": 4
+        },
+        {
+          "step": "IDEMPOTENCY_LOCK_ACQUIRE",
+          "status": "OK",
+          "latencyMs": 7
+        },
+        {
+          "step": "ACID_DOUBLE_ENTRY_RESERVE",
+          "status": "OK",
+          "latencyMs": 10
+        },
+        {
+          "step": "BANK_RAIL_DISPATCH_PACS008",
+          "status": "FAILED",
+          "latencyMs": 14
+        },
+        {
+          "step": "COMPENSATE:ACID_DOUBLE_ENTRY_RESERVE",
+          "status": "COMPENSATED",
+          "latencyMs": 6
+        },
+        {
+          "step": "COMPENSATE:IDEMPOTENCY_LOCK_ACQUIRE",
+          "status": "COMPENSATED",
+          "latencyMs": 6
+        },
+        {
+          "step": "COMPENSATE:KYB_OFAC_PREFLIGHT_SCREEN",
+          "status": "COMPENSATED",
+          "latencyMs": 6
+        }
+      ],
+      "createdAt": "2026-12-09T23:43:18.611Z"
+    },
+    {
+      "sagaId": "saga_ab2f111b-d",
+      "workflowName": "TEST_CLEAN_SAGA",
+      "status": "COMPLETED",
+      "stepsExecuted": [
+        {
+          "step": "KYB_OFAC_PREFLIGHT_SCREEN",
+          "status": "OK",
+          "latencyMs": 4
+        },
+        {
+          "step": "IDEMPOTENCY_LOCK_ACQUIRE",
+          "status": "OK",
+          "latencyMs": 7
+        },
+        {
+          "step": "ACID_DOUBLE_ENTRY_RESERVE",
+          "status": "OK",
+          "latencyMs": 10
+        },
+        {
+          "step": "BANK_RAIL_DISPATCH_PACS008",
+          "status": "OK",
+          "latencyMs": 13
+        },
+        {
+          "step": "QBO_TELEMETRY_NOTARY_COMMIT",
+          "status": "OK",
+          "latencyMs": 16
+        }
+      ],
+      "createdAt": "2026-12-09T23:43:18.610Z"
+    },
+    {
+      "sagaId": "saga_6559a38d-7",
+      "workflowName": "TEST_FAIL_COMPENSATE_SAGA",
+      "status": "COMPENSATED",
+      "stepsExecuted": [
+        {
+          "step": "KYB_OFAC_PREFLIGHT_SCREEN",
+          "status": "OK",
+          "latencyMs": 4
+        },
+        {
+          "step": "IDEMPOTENCY_LOCK_ACQUIRE",
+          "status": "OK",
+          "latencyMs": 7
+        },
+        {
+          "step": "ACID_DOUBLE_ENTRY_RESERVE",
+          "status": "OK",
+          "latencyMs": 10
+        },
+        {
+          "step": "BANK_RAIL_DISPATCH_PACS008",
+          "status": "FAILED",
+          "latencyMs": 14
+        },
+        {
+          "step": "COMPENSATE:ACID_DOUBLE_ENTRY_RESERVE",
+          "status": "COMPENSATED",
+          "latencyMs": 6
+        },
+        {
+          "step": "COMPENSATE:IDEMPOTENCY_LOCK_ACQUIRE",
+          "status": "COMPENSATED",
+          "latencyMs": 6
+        },
+        {
+          "step": "COMPENSATE:KYB_OFAC_PREFLIGHT_SCREEN",
+          "status": "COMPENSATED",
+          "latencyMs": 6
+        }
+      ],
+      "createdAt": "2026-12-09T23:42:07.055Z"
+    },
+    {
+      "sagaId": "saga_7dbe6276-8",
+      "workflowName": "TEST_CLEAN_SAGA",
+      "status": "COMPLETED",
+      "stepsExecuted": [
+        {
+          "step": "KYB_OFAC_PREFLIGHT_SCREEN",
+          "status": "OK",
+          "latencyMs": 4
+        },
+        {
+          "step": "IDEMPOTENCY_LOCK_ACQUIRE",
+          "status": "OK",
+          "latencyMs": 7
+        },
+        {
+          "step": "ACID_DOUBLE_ENTRY_RESERVE",
+          "status": "OK",
+          "latencyMs": 10
+        },
+        {
+          "step": "BANK_RAIL_DISPATCH_PACS008",
+          "status": "OK",
+          "latencyMs": 13
+        },
+        {
+          "step": "QBO_TELEMETRY_NOTARY_COMMIT",
+          "status": "OK",
+          "latencyMs": 16
+        }
+      ],
+      "createdAt": "2026-12-09T23:42:07.055Z"
+    },
+    {
+      "sagaId": "saga_77035e51-9",
+      "workflowName": "TEST_FAIL_COMPENSATE_SAGA",
+      "status": "COMPENSATED",
+      "stepsExecuted": [
+        {
+          "step": "KYB_OFAC_PREFLIGHT_SCREEN",
+          "status": "OK",
+          "latencyMs": 4
+        },
+        {
+          "step": "IDEMPOTENCY_LOCK_ACQUIRE",
+          "status": "OK",
+          "latencyMs": 7
+        },
+        {
+          "step": "ACID_DOUBLE_ENTRY_RESERVE",
+          "status": "OK",
+          "latencyMs": 10
+        },
+        {
+          "step": "BANK_RAIL_DISPATCH_PACS008",
+          "status": "FAILED",
+          "latencyMs": 14
+        },
+        {
+          "step": "COMPENSATE:ACID_DOUBLE_ENTRY_RESERVE",
+          "status": "COMPENSATED",
+          "latencyMs": 6
+        },
+        {
+          "step": "COMPENSATE:IDEMPOTENCY_LOCK_ACQUIRE",
+          "status": "COMPENSATED",
+          "latencyMs": 6
+        },
+        {
+          "step": "COMPENSATE:KYB_OFAC_PREFLIGHT_SCREEN",
+          "status": "COMPENSATED",
+          "latencyMs": 6
+        }
+      ],
+      "createdAt": "2026-12-09T23:13:31.341Z"
+    },
+    {
+      "sagaId": "saga_17cb72b1-e",
+      "workflowName": "TEST_CLEAN_SAGA",
+      "status": "COMPLETED",
+      "stepsExecuted": [
+        {
+          "step": "KYB_OFAC_PREFLIGHT_SCREEN",
+          "status": "OK",
+          "latencyMs": 4
+        },
+        {
+          "step": "IDEMPOTENCY_LOCK_ACQUIRE",
+          "status": "OK",
+          "latencyMs": 7
+        },
+        {
+          "step": "ACID_DOUBLE_ENTRY_RESERVE",
+          "status": "OK",
+          "latencyMs": 10
+        },
+        {
+          "step": "BANK_RAIL_DISPATCH_PACS008",
+          "status": "OK",
+          "latencyMs": 13
+        },
+        {
+          "step": "QBO_TELEMETRY_NOTARY_COMMIT",
+          "status": "OK",
+          "latencyMs": 16
+        }
+      ],
+      "createdAt": "2026-12-09T23:13:31.341Z"
+    },
+    {
+      "sagaId": "saga_7cbcdfe5-8",
+      "workflowName": "TEST_FAIL_COMPENSATE_SAGA",
+      "status": "COMPENSATED",
+      "stepsExecuted": [
+        {
+          "step": "KYB_OFAC_PREFLIGHT_SCREEN",
+          "status": "OK",
+          "latencyMs": 4
+        },
+        {
+          "step": "IDEMPOTENCY_LOCK_ACQUIRE",
+          "status": "OK",
+          "latencyMs": 7
+        },
+        {
+          "step": "ACID_DOUBLE_ENTRY_RESERVE",
+          "status": "OK",
+          "latencyMs": 10
+        },
+        {
+          "step": "BANK_RAIL_DISPATCH_PACS008",
+          "status": "FAILED",
+          "latencyMs": 14
+        },
+        {
+          "step": "COMPENSATE:ACID_DOUBLE_ENTRY_RESERVE",
+          "status": "COMPENSATED",
+          "latencyMs": 6
+        },
+        {
+          "step": "COMPENSATE:IDEMPOTENCY_LOCK_ACQUIRE",
+          "status": "COMPENSATED",
+          "latencyMs": 6
+        },
+        {
+          "step": "COMPENSATE:KYB_OFAC_PREFLIGHT_SCREEN",
+          "status": "COMPENSATED",
+          "latencyMs": 6
+        }
+      ],
+      "createdAt": "2026-12-09T23:01:21.962Z"
+    },
+    {
+      "sagaId": "saga_8ea569f5-e",
+      "workflowName": "TEST_CLEAN_SAGA",
+      "status": "COMPLETED",
+      "stepsExecuted": [
+        {
+          "step": "KYB_OFAC_PREFLIGHT_SCREEN",
+          "status": "OK",
+          "latencyMs": 4
+        },
+        {
+          "step": "IDEMPOTENCY_LOCK_ACQUIRE",
+          "status": "OK",
+          "latencyMs": 7
+        },
+        {
+          "step": "ACID_DOUBLE_ENTRY_RESERVE",
+          "status": "OK",
+          "latencyMs": 10
+        },
+        {
+          "step": "BANK_RAIL_DISPATCH_PACS008",
+          "status": "OK",
+          "latencyMs": 13
+        },
+        {
+          "step": "QBO_TELEMETRY_NOTARY_COMMIT",
+          "status": "OK",
+          "latencyMs": 16
+        }
+      ],
+      "createdAt": "2026-12-09T23:01:21.961Z"
+    },
+    {
+      "sagaId": "saga_5e78b92e-3",
+      "workflowName": "TEST_FAIL_COMPENSATE_SAGA",
+      "status": "COMPENSATED",
+      "stepsExecuted": [
+        {
+          "step": "KYB_OFAC_PREFLIGHT_SCREEN",
+          "status": "OK",
+          "latencyMs": 4
+        },
+        {
+          "step": "IDEMPOTENCY_LOCK_ACQUIRE",
+          "status": "OK",
+          "latencyMs": 7
+        },
+        {
+          "step": "ACID_DOUBLE_ENTRY_RESERVE",
+          "status": "OK",
+          "latencyMs": 10
+        },
+        {
+          "step": "BANK_RAIL_DISPATCH_PACS008",
+          "status": "FAILED",
+          "latencyMs": 14
+        },
+        {
+          "step": "COMPENSATE:ACID_DOUBLE_ENTRY_RESERVE",
+          "status": "COMPENSATED",
+          "latencyMs": 6
+        },
+        {
+          "step": "COMPENSATE:IDEMPOTENCY_LOCK_ACQUIRE",
+          "status": "COMPENSATED",
+          "latencyMs": 6
+        },
+        {
+          "step": "COMPENSATE:KYB_OFAC_PREFLIGHT_SCREEN",
+          "status": "COMPENSATED",
+          "latencyMs": 6
+        }
+      ],
+      "createdAt": "2026-12-09T23:01:02.393Z"
+    },
+    {
+      "sagaId": "saga_3ebefbec-9",
+      "workflowName": "TEST_CLEAN_SAGA",
+      "status": "COMPLETED",
+      "stepsExecuted": [
+        {
+          "step": "KYB_OFAC_PREFLIGHT_SCREEN",
+          "status": "OK",
+          "latencyMs": 4
+        },
+        {
+          "step": "IDEMPOTENCY_LOCK_ACQUIRE",
+          "status": "OK",
+          "latencyMs": 7
+        },
+        {
+          "step": "ACID_DOUBLE_ENTRY_RESERVE",
+          "status": "OK",
+          "latencyMs": 10
+        },
+        {
+          "step": "BANK_RAIL_DISPATCH_PACS008",
+          "status": "OK",
+          "latencyMs": 13
+        },
+        {
+          "step": "QBO_TELEMETRY_NOTARY_COMMIT",
+          "status": "OK",
+          "latencyMs": 16
+        }
+      ],
+      "createdAt": "2026-12-09T23:01:02.393Z"
+    }
+  ],
+  "deadLetterQueue": [
+    {
+      "dlqId": "dlq_03b65177",
+      "topic": "TEST_FAIL_COMPENSATE_SAGA",
+      "payload": {
+        "sagaId": "saga_e7e74ab9-8",
+        "failedStep": "BANK_RAIL_DISPATCH_PACS008"
+      },
+      "reason": "Simulated transient timeout at BANK_RAIL_DISPATCH_PACS008",
+      "queuedAt": "2026-12-10T01:47:28.115Z"
+    },
+    {
+      "dlqId": "dlq_085fcee9",
+      "topic": "TEST_FAIL_COMPENSATE_SAGA",
+      "payload": {
+        "sagaId": "saga_4465877a-2",
+        "failedStep": "BANK_RAIL_DISPATCH_PACS008"
+      },
+      "reason": "Simulated transient timeout at BANK_RAIL_DISPATCH_PACS008",
+      "queuedAt": "2026-12-10T01:46:31.439Z"
+    },
+    {
+      "dlqId": "dlq_7649546e",
+      "topic": "TEST_FAIL_COMPENSATE_SAGA",
+      "payload": {
+        "sagaId": "saga_9ed92d37-5",
+        "failedStep": "BANK_RAIL_DISPATCH_PACS008"
+      },
+      "reason": "Simulated transient timeout at BANK_RAIL_DISPATCH_PACS008",
+      "queuedAt": "2026-12-10T01:45:45.873Z"
+    },
+    {
+      "dlqId": "dlq_1f981f74",
+      "topic": "TEST_FAIL_COMPENSATE_SAGA",
+      "payload": {
+        "sagaId": "saga_1418566d-4",
+        "failedStep": "BANK_RAIL_DISPATCH_PACS008"
+      },
+      "reason": "Simulated transient timeout at BANK_RAIL_DISPATCH_PACS008",
+      "queuedAt": "2026-12-10T01:03:38.361Z"
+    },
+    {
+      "dlqId": "dlq_e632b5cb",
+      "topic": "TEST_FAIL_COMPENSATE_SAGA",
+      "payload": {
+        "sagaId": "saga_7dc6f58d-d",
+        "failedStep": "BANK_RAIL_DISPATCH_PACS008"
+      },
+      "reason": "Simulated transient timeout at BANK_RAIL_DISPATCH_PACS008",
+      "queuedAt": "2026-12-10T00:53:41.560Z"
+    },
+    {
+      "dlqId": "dlq_c0546ae2",
+      "topic": "TEST_FAIL_COMPENSATE_SAGA",
+      "payload": {
+        "sagaId": "saga_7dd3e3e4-a",
+        "failedStep": "BANK_RAIL_DISPATCH_PACS008"
+      },
+      "reason": "Simulated transient timeout at BANK_RAIL_DISPATCH_PACS008",
+      "queuedAt": "2026-12-09T23:52:44.703Z"
+    },
+    {
+      "dlqId": "dlq_a75e4035",
+      "topic": "TEST_FAIL_COMPENSATE_SAGA",
+      "payload": {
+        "sagaId": "saga_5ac8aa3f-e",
+        "failedStep": "BANK_RAIL_DISPATCH_PACS008"
+      },
+      "reason": "Simulated transient timeout at BANK_RAIL_DISPATCH_PACS008",
+      "queuedAt": "2026-12-09T23:43:18.611Z"
+    },
+    {
+      "dlqId": "dlq_8c917606",
+      "topic": "TEST_FAIL_COMPENSATE_SAGA",
+      "payload": {
+        "sagaId": "saga_6559a38d-7",
+        "failedStep": "BANK_RAIL_DISPATCH_PACS008"
+      },
+      "reason": "Simulated transient timeout at BANK_RAIL_DISPATCH_PACS008",
+      "queuedAt": "2026-12-09T23:42:07.055Z"
+    },
+    {
+      "dlqId": "dlq_8d8f2b25",
+      "topic": "TEST_FAIL_COMPENSATE_SAGA",
+      "payload": {
+        "sagaId": "saga_77035e51-9",
+        "failedStep": "BANK_RAIL_DISPATCH_PACS008"
+      },
+      "reason": "Simulated transient timeout at BANK_RAIL_DISPATCH_PACS008",
+      "queuedAt": "2026-12-09T23:13:31.341Z"
+    },
+    {
+      "dlqId": "dlq_9077761c",
+      "topic": "TEST_FAIL_COMPENSATE_SAGA",
+      "payload": {
+        "sagaId": "saga_7cbcdfe5-8",
+        "failedStep": "BANK_RAIL_DISPATCH_PACS008"
+      },
+      "reason": "Simulated transient timeout at BANK_RAIL_DISPATCH_PACS008",
+      "queuedAt": "2026-12-09T23:01:21.962Z"
+    },
+    {
+      "dlqId": "dlq_456c6bb1",
+      "topic": "TEST_FAIL_COMPENSATE_SAGA",
+      "payload": {
+        "sagaId": "saga_5e78b92e-3",
+        "failedStep": "BANK_RAIL_DISPATCH_PACS008"
+      },
+      "reason": "Simulated transient timeout at BANK_RAIL_DISPATCH_PACS008",
+      "queuedAt": "2026-12-09T23:01:02.393Z"
+    }
+  ]
+}

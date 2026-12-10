@@ -1,0 +1,9 @@
+{
+  "name": "AegisVault Financial Security",
+  "description": "A comprehensive security operations platform for personal financial management, featuring real-time threat intelligence, device management, and AI-driven privacy controls.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
