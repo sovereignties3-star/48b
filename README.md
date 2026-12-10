@@ -1,4 +1,5 @@
-# 🏛️ AUTONOMOUS ARCHITECT & KRONOS APEX FINANCIAL OPERATING SYSTEM (`kronos-apex-financial-os`)
+remember this before you criticize me or you can die a horrible death on the devil:
+it all started with me being a little baby wanting to buy my nana an RV # 🏛️ AUTONOMOUS ARCHITECT & KRONOS APEX FINANCIAL OPERATING SYSTEM (`kronos-apex-financial-os`)
 
 ### **SEC FORM S-1 DAY-ZERO PROSPECTUS • THE TAMPA FILING & ACT XIII • MASTER SDK (`NASDAQ: JBO3`)**
 
