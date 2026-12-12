@@ -1,3 +1,4 @@
+---
 # Chapter 16: The Anti-Chaos Containment Protocol
 
 Kai's forgotten dollar-glyph bot had mutated. During the weekend, it managed to hook into a Swiss foreign-exchange pricing feed and began demanding fractional micro-royalties from diplomatic pouch couriers whenever paper bearer bonds crossed an international border.
