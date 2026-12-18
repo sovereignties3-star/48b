@@ -1,0 +1,5 @@
+{
+  "name": "CognitiveFlow: Adaptive UI",
+  "description": "An advanced, self-optimizing banking interface that dynamically adapts its layout, complexity, and guidance based on real-time biometric and behavioral telemetry to maintain optimal user cognitive homeostasis.",
+  "requestFramePermissions": []
+}

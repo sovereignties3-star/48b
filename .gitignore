@@ -1,0 +1,14 @@
+node_modules/
+build/
+dist/
+coverage/
+.cache/
+.aistudio/
+.gmp_cache/
+.ai_data_platform_storage/
+*.hm
+.DS_Store
+*.log
+.env*
+!.env.example
+

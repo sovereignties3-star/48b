@@ -1,0 +1,16 @@
+
+{
+  "manifest_version": 3,
+  "name": "Modern Treasury API Client",
+  "version": "1.0.0",
+  "description": "An elegant UI to interact with a simulated Modern Treasury API. Use the AI orchestrator to simulate a Google Pay transaction and automatically generate the corresponding Modern Treasury API request.",
+  "action": {
+    "default_popup": "index.html",
+    "default_title": "Modern Treasury API Client"},
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://generativelanguage.googleapis.com/"
+  ]
+}

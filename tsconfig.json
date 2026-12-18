@@ -1,0 +1,25 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "useDefineForClassFields": true,
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "skipLibCheck": true,
+    "moduleResolution": "bundler",
+    "allowImportingTsExtensions": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "jsx": "react-jsx",
+    "strict": false,
+    "noUnusedLocals": false,
+    "noUnusedParameters": false,
+    "noFallthroughCasesInSwitch": true,
+    "types": ["vite/client", "node"],
+    "paths": {
+      "usb": ["./src/shims/usb.ts"]
+    }
+  },
+  "include": ["src/components", "src/utils", "src/App.tsx", "src/main.tsx", "api", "api-workbench/generated", "server.ts"],
+  "exclude": ["src/packages", "src/pages", "packages", "node_modules", "dist", "api-workbench/source_specs", "api-workbench/scripts", "api-workbench/*.json"]
+}
