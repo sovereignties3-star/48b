@@ -13,6 +13,7 @@ export const DashboardSlideGrid: React.FC<DashboardSlideGridProps> = ({ activeTa
     { id: 'obsidian-archive', title: 'Obsidian Archive', category: 'Betterment of Humanity', icon: BookOpen, badge: '14 MD' },
     { id: 'crm-workspace', title: 'CRM & Free Perks', category: 'IPFS Crypto & $0 Meals', icon: Key, badge: 'IPFS + JOC3' },
     { id: 'ipo-launchpad', title: 'IPO & Self-Fund App', category: 'Company Onboard & Exhibit B/C', icon: Building2, badge: 'SELF-FUND' },
+    { id: 'wifey-hollywood', title: 'Wifey & Hollywood Scripts', category: '60 Letters & Script Apps', icon: BookOpen, badge: '60 PAGES' },
     { id: 'ai-simulator', title: 'AI App Simulator', category: 'Autonomous Control', icon: Bot, badge: 'AUTOPILOT' },
     { id: 'live-app-builder', title: 'Live App Builder', category: 'Embedded AI Builder', icon: Sparkles, badge: 'SANDBOXED' },
     { id: 'citi-ts-sdk', title: 'Citi Full TS SDK', category: '652 Active Files & 78 Ops', icon: Building2, badge: '652 FILES' },

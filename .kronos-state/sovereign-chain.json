@@ -1066,6 +1066,50 @@
       "createdAt": "2026-12-26T22:45:50.175Z",
       "backedByLedger": false,
       "description": "IPFS File Token • $15.00 (1 × 10 KB) • CID bafkreievtvxkajc2jwldvnt5salnvuxsufayejr7hl3qbvkyqo4w6vucvy"
+    },
+    "0x8724b3bdf332372f38a50e95eec8d27883adb73f": {
+      "address": "0x8724B3bDF332372f38A50E95eeC8D27883aDB73f",
+      "name": "hollywood-script-script-my50p3ue-525d.json",
+      "symbol": "HOLLY749F",
+      "decimals": 2,
+      "totalSupplyRaw": "1500",
+      "totalSupplyFormatted": "15.00",
+      "balances": {
+        "0x71c8360e34bb6f0f01344428b715c8271ed8b4e7": "1500"
+      },
+      "allowances": {},
+      "owner": "0x71C8360E34bb6F0f01344428b715C8271eD8b4e7",
+      "maxSupplyRaw": "1500",
+      "mintable": false,
+      "burnable": false,
+      "pausable": false,
+      "paused": false,
+      "creator": "0x71C8360E34bb6F0f01344428b715C8271eD8b4e7",
+      "createdAt": "2026-12-26T22:55:11.806Z",
+      "backedByLedger": false,
+      "description": "IPFS File Token • $15.00 (1 × 10 KB) • CID bafkreigaaqjz3y3peg3qpikztq24spstdyp262oqe5efa5bq4jt6g4sxjy"
+    },
+    "0xce5e2fe3f3bfea9a8e29aa601001494faa3eb0ec": {
+      "address": "0xce5E2fe3f3BfeA9a8E29aa601001494FAa3Eb0eC",
+      "name": "wifey-page-01_zendaya.json",
+      "symbol": "WIFEYE790",
+      "decimals": 2,
+      "totalSupplyRaw": "1000",
+      "totalSupplyFormatted": "10.00",
+      "balances": {
+        "0x71c8360e34bb6f0f01344428b715c8271ed8b4e7": "1000"
+      },
+      "allowances": {},
+      "owner": "0x71C8360E34bb6F0f01344428b715C8271eD8b4e7",
+      "maxSupplyRaw": "1000",
+      "mintable": false,
+      "burnable": false,
+      "pausable": false,
+      "paused": false,
+      "creator": "0x71C8360E34bb6F0f01344428b715C8271eD8b4e7",
+      "createdAt": "2026-12-26T22:55:11.853Z",
+      "backedByLedger": false,
+      "description": "IPFS File Token • $10.00 (1 × 10 KB) • CID bafkreify2assmpmgiciyz6vitwowerl6jwm4ugzrkepkvl46hwudsakwpq"
     }
   },
   "pools": [

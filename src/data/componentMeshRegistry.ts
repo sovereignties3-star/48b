@@ -37,6 +37,15 @@ export const COMPONENT_MESH_REGISTRY: MeshComponentMeta[] = [
     acceptsPayload: true,
   },
   {
+    id: 'wifey-hollywood',
+    name: 'Wifey Pages & Hollywood Script Studio',
+    handle: '@WifeyHollywood',
+    category: 'Creative & Entertainment',
+    description: 'Renders all 40 Wifey tribute letters and 20 movie character pages plus interactive Hollywood Ultimate Bachelorette movie script apps with table read & export.',
+    accent: '#E11D48',
+    acceptsPayload: true,
+  },
+  {
     id: 'ai-simulator',
     name: 'AI Autopilot & Simulator',
     handle: '@AiSimulator',

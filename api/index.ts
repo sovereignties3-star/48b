@@ -96,6 +96,7 @@ import { bitcoinMinerRouter } from './bitcoin-miner-api';
 import { appBuilderRouter, generatedAppsStaticRouter } from './app-builder-api';
 import { citiTsSdkRouter } from './citi-ts-sdk-api';
 import { crmEconomyRouter, v1ServicesLiveRouter } from './crm-economy-api';
+import { wifeyScriptsRouter } from './wifey-scripts-api';
 
 export const activeTokens = {
   accessToken: '',
@@ -186,6 +187,7 @@ app.use('/api/finicity', finicityApiRouter);
 app.use('/api/marqeta', marqetaApiRouter);
 app.use('/api/moderntreasury', modernTreasuryApiRouter);
 app.use(['/api/crm-economy', '/api/fastfood', '/fastfood'], crmEconomyRouter);
+app.use('/api/wifey', wifeyScriptsRouter);
 app.use('/api/v1', v1ServicesLiveRouter);
 app.use('/api/v1', aquariusV1Router);
 app.use('/v1', aquariusV1Router);

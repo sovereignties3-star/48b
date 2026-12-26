@@ -61,6 +61,7 @@ import { AzureCsvInspector } from './components/AzureCsvInspector';
 const Jocall3PortfolioApp = React.lazy(() => import('../packages/jocall3-portfolio-explorer/App'));
 const ObsidianArchiveShell = React.lazy(() => import('./obsidian-archive/ObsidianArchiveShell'));
 const CrmDataEconomyWorkspace = React.lazy(() => import('./components/CrmDataEconomyWorkspace'));
+const WifeyHollywoodHub = React.lazy(() => import('./components/WifeyHollywoodHub'));
 import { UserProfilePage } from './components/UserProfilePage';
 import { ZipAppRendererAiPilot } from './components/ZipAppRendererAiPilot';
 import { VisaSuiteConsole } from './components/VisaSuiteConsole';
@@ -121,7 +122,7 @@ import { sovereignRamEnclave } from './utils/sovereignRamEnclave';
 import { IntuitConfig, TokenResponse } from './types';
 import { apiFetch } from './utils/apiClient';
 import { sanitizeRealmId } from './utils/realmSanitizer';
-import { CheckCircle2, ChevronRight, RefreshCw, Trash2, Shield, PlayCircle, Code2, BookOpen, Layers, Zap, Sparkles, Plus, Terminal, Key, ShoppingCart, Globe, Activity, Wallet, Coins, User, Bot, CreditCard, UploadCloud, Compass, FolderGit2, Mail, FileSpreadsheet, FileText, FolderOpen, Video, Presentation, Bookmark, CheckSquare, Calendar, FormInput, GraduationCap, MapPin, Database, FileCheck2, FileCode, Building2, Scale, Cloud, Car, Search, MessageSquare, Radio, X, Play } from 'lucide-react';
+import { CheckCircle2, ChevronRight, RefreshCw, Trash2, Shield, PlayCircle, Code2, BookOpen, Layers, Zap, Sparkles, Plus, Terminal, Key, ShoppingCart, Globe, Activity, Wallet, Coins, User, Bot, CreditCard, UploadCloud, Compass, FolderGit2, Mail, FileSpreadsheet, FileText, FolderOpen, Video, Presentation, Bookmark, CheckSquare, Calendar, FormInput, GraduationCap, MapPin, Database, FileCheck2, FileCode, Building2, Scale, Cloud, Car, Search, MessageSquare, Radio, X, Play, Film } from 'lucide-react';
 
 interface ErrorBoundaryProps {
   children: React.ReactNode;
@@ -539,6 +540,14 @@ export default function App() {
               <span>IPO &amp; Self-Fund App</span>
             </button>
             <button
+              id="hero-wifey-hollywood-btn"
+              onClick={() => setActiveTab('wifey-hollywood')}
+              className="flex items-center space-x-1.5 px-3.5 py-2 rounded-lg bg-[#21262D] hover:bg-[#30363D] border border-rose-500/40 text-rose-200 text-xs font-semibold transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+            >
+              <Film className="w-3.5 h-3.5 text-rose-300" />
+              <span>Wifey &amp; Hollywood Scripts</span>
+            </button>
+            <button
               onClick={() => setActiveTab('compliance')}
               className="flex items-center space-x-1.5 px-3.5 py-2 rounded-lg bg-gradient-to-r from-purple-600 via-indigo-600 to-purple-600 hover:from-purple-500 hover:to-indigo-500 text-white text-xs font-bold shadow-md shadow-purple-950/40 transition-all border border-purple-400/40 cursor-pointer"
             >
@@ -889,6 +898,28 @@ export default function App() {
             <div>
               <p className="text-xs font-bold text-white truncate">IPO &amp; Company Fund</p>
               <p className="text-[11px] text-[#8B949E]">Onboard, Self-Fund &amp; Filings</p>
+            </div>
+          </button>
+
+          <button
+            onClick={() => setActiveTab('wifey-hollywood')}
+            className={`p-3 rounded-xl border text-left transition-all flex flex-col justify-between gap-1.5 cursor-pointer ${
+              activeTab === 'wifey-hollywood'
+                ? 'bg-[#21262d] border-rose-400 text-white ring-1 ring-rose-400'
+                : 'bg-[#161B22] border-[#30363D] hover:border-rose-500/60 text-[#C9D1D9]'
+            }`}
+          >
+            <div className="flex items-center justify-between">
+              <span className="p-1.5 rounded-lg bg-[#0d1117] border border-[#30363D] text-rose-300">
+                <Film className="w-4 h-4" />
+              </span>
+              <span className="text-[10px] font-mono font-bold text-rose-300 tabular-nums">
+                60 PAGES · SCRIPTS
+              </span>
+            </div>
+            <div>
+              <p className="text-xs font-bold text-white truncate">Wifey &amp; Hollywood Scripts</p>
+              <p className="text-[11px] text-[#8B949E]">Letters &amp; Bachelorette Studio</p>
             </div>
           </button>
 
@@ -1921,6 +1952,23 @@ export default function App() {
                   }
                   onNavigateTab={(tab) => setActiveTab(tab)}
                 />
+              </React.Suspense>
+            </AppErrorBoundary>
+          </div>
+        )}
+
+        {/* Tab: Wifey Pages Archive & Hollywood Ultimate Bachelorette Script Apps */}
+        {activeTab === 'wifey-hollywood' && (
+          <div id="section-wifey-hollywood" className="w-full">
+            <AppErrorBoundary tabName="Wifey Pages & Hollywood Script Studio" onReset={() => setActiveTab('wifey-hollywood')}>
+              <React.Suspense
+                fallback={
+                  <div className="p-12 text-center text-slate-400 font-mono text-sm">
+                    Loading Wifey Pages &amp; Hollywood Bachelorette Script Studio...
+                  </div>
+                }
+              >
+                <WifeyHollywoodHub />
               </React.Suspense>
             </AppErrorBoundary>
           </div>

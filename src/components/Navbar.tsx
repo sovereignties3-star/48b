@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Shield, Key, CheckCircle2, AlertCircle, RefreshCw, Code2, PlayCircle, BookOpen, Sparkles, Plus, Terminal, Layers, Zap, CreditCard, Lock, Building, Building2, ShoppingCart, Globe, Cloud, Settings, Activity, Wallet, Coins, Server, User, Bot, UploadCloud, Compass, FolderGit2, FileSpreadsheet, FileText, Presentation, Mail, FolderOpen, Bookmark, CheckSquare, Calendar, FormInput, GraduationCap, MapPin, Database, Video, FileCheck2, FileCode, Scale, Car, Search, Cpu, Radio, MessageSquare, Play } from 'lucide-react';
+import { Shield, Key, CheckCircle2, AlertCircle, RefreshCw, Code2, PlayCircle, BookOpen, Sparkles, Plus, Terminal, Layers, Zap, CreditCard, Lock, Building, Building2, ShoppingCart, Globe, Cloud, Settings, Activity, Wallet, Coins, Server, User, Bot, UploadCloud, Compass, FolderGit2, FileSpreadsheet, FileText, Presentation, Mail, FolderOpen, Bookmark, CheckSquare, Calendar, FormInput, GraduationCap, MapPin, Database, Video, FileCheck2, FileCode, Scale, Car, Search, Cpu, Radio, MessageSquare, Play, Film } from 'lucide-react';
 import { KrispLogo } from './KrispLogo';
 import { IntuitConfig } from '../types';
 import { useAuth } from '../context/AuthContext';
@@ -126,7 +126,8 @@ export type MainTabType =
   | 'open-bank-project'
   | 'aquarius-hub'
   | 'crm-workspace'
-  | 'ipo-launchpad';
+  | 'ipo-launchpad'
+  | 'wifey-hollywood';
 
 interface NavbarProps {
   activeTab: MainTabType;
@@ -577,6 +578,19 @@ export const Navbar: React.FC<NavbarProps> = ({
             >
               <Building2 className="w-4 h-4 text-amber-300" />
               <span>IPO &amp; Self-Fund</span>
+            </button>
+
+            <button
+              id="tab-wifey-hollywood-btn"
+              onClick={() => setActiveTab('wifey-hollywood')}
+              className={`flex items-center space-x-1.5 px-3 py-2 rounded-md text-xs font-semibold transition-all whitespace-nowrap shrink-0 cursor-pointer ${
+                activeTab === 'wifey-hollywood'
+                  ? 'bg-rose-600 text-white border border-rose-400'
+                  : 'text-rose-200 hover:text-white bg-rose-950/35 border border-rose-500/40'
+              }`}
+            >
+              <Film className="w-4 h-4 text-rose-300" />
+              <span>Wifey &amp; Hollywood Scripts</span>
             </button>
 
             <button
@@ -1855,6 +1869,7 @@ export const Navbar: React.FC<NavbarProps> = ({
         {/* Mobile Tab Bar */}
         <div className="flex md:hidden items-center space-x-1.5 overflow-x-auto py-2 border-t border-[#30363D]">
           {[
+            { id: 'wifey-hollywood', label: '🎬 Wifey & Hollywood Scripts', highlight: true },
             { id: 'imessage-mesh', label: '💬 iMessage & AI Mesh', highlight: true },
             { id: 'web3-browser', label: '🌐 Web3 Browser', highlight: true },
             { id: 'google-drive', label: '📁 Google Drive Browser', highlight: true },

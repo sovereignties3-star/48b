@@ -1,0 +1,326 @@
+{
+  "scripts": [
+    {
+      "id": "script-sunset-strip-diamonds",
+      "title": "Sunset Strip & Diamonds: The Beverly Hills Bachelorette",
+      "tagline": "One missing Cartier heirloom. Five Hollywood icons. Zero chill before the rehearsal dinner.",
+      "logline": "When a chartered flight diverts from Aspen to Van Nuys, Margot Robbie, Zendaya, Sydney Sweeney, Ana de Armas, and Jennifer Lopez hijack a pink Beverly Hills bungalow weekend—turning an innocent champagne brunch into an A-list caper down Rodeo Drive.",
+      "destination": "Beverly Hills Hotel & Rodeo Drive",
+      "genreVibe": "90s/00s Glossy Studio Rom-Com",
+      "chaosTwist": "Lost Vintage Cartier Ring & Paparazzi Golf-Cart Chase",
+      "leadBrideId": "p-07_margot_robbie",
+      "leadBrideName": "Margot Robbie",
+      "castIds": [
+        "p-01_zendaya",
+        "p-05_sydney_sweeney",
+        "p-06_ana_de_armas",
+        "p-09_jennifer_lopez",
+        "p-23_sabrina_carpenter"
+      ],
+      "castNames": [
+        "Zendaya",
+        "Sydney Sweeney",
+        "Ana de Armas",
+        "Jennifer Lopez",
+        "Sabrina Carpenter"
+      ],
+      "runtimePages": 114,
+      "rating": "PG-13 / Studio Feature",
+      "soundtrack": [
+        {
+          "cue": "Opening Poolside Arrival",
+          "track": "Golden Hour Drive — Neon Sunset Mix",
+          "mood": "Champagne Glam",
+          "sceneNumber": 1
+        },
+        {
+          "cue": "Bungalow 5 Wardrobe Montage",
+          "track": "Espresso & Velvet — Synth Pop Reprise",
+          "mood": "Upbeat Couture",
+          "sceneNumber": 2
+        },
+        {
+          "cue": "Rodeo Drive Sprint",
+          "track": "Waiting For Tonight — Hollywood Brass Edit",
+          "mood": "High-Octane Dance",
+          "sceneNumber": 3
+        },
+        {
+          "cue": "Griffith Observatory Toast",
+          "track": "City Lights Forever — Acoustic Strings",
+          "mood": "Romantic Finale",
+          "sceneNumber": 4
+        }
+      ],
+      "scenes": [
+        {
+          "id": "sc-bh-1",
+          "sceneNumber": 1,
+          "slugline": "EXT. BEVERLY HILLS HOTEL BUNGALOWS - GOLDEN HOUR",
+          "location": "Bungalow 5 Private Courtyard",
+          "timeOfDay": "GOLDEN HOUR",
+          "needleDrop": "♪ MUSIC CUE: Warm brass horns swell over crashing poolside laughter.",
+          "action": "Palm fronds throw razor-sharp golden stripes across terracotta tile. MARGOT ROBBIE (radiant, oversized vintage sunglasses perched on her nose) steps out onto the terrace holding two crystal coupes while ZENDAYA unboxes a towering vintage Polaroid camera.",
+          "dialogue": [
+            {
+              "character": "MARGOT ROBBIE",
+              "parenthetical": "raising a coupe toward the sunset",
+              "line": "Rule one of this weekend: nobody mentions seating charts, flight delays, or exes named Todd. We are strictly operating on cinematic logic until Monday."
+            },
+            {
+              "character": "ZENDAYA",
+              "parenthetical": "snapping a Polaroid mid-laugh",
+              "line": "Relax. Sydney already bribed the concierge with espresso martinis, and J.Lo brought enough fur-trimmed robes to costume a three-film franchise."
+            },
+            {
+              "character": "SYDNEY SWEENEY",
+              "parenthetical": "emerging from the cabana with an open vintage briefcase",
+              "line": "Speaking of franchises—has anyone seen the velvet box that was sitting next to the ice bucket five minutes ago?"
+            }
+          ],
+          "transition": "SMASH CUT TO:"
+        },
+        {
+          "id": "sc-bh-2",
+          "sceneNumber": 2,
+          "slugline": "INT. BUNGALOW 5 LIVING ROOM - MOMENTS LATER",
+          "location": "Beverly Hills Suite",
+          "timeOfDay": "NIGHT",
+          "needleDrop": "♪ MUSIC CUE: Crisp disco bassline kicks in as silk garment bags unzip.",
+          "action": "ANA DE ARMAS inspects the velvet cushion like a veteran detective under a crystal chandelier while JENNIFER LOPEZ calmly slips into sequined heels without breaking stride.",
+          "dialogue": [
+            {
+              "character": "ANA DE ARMAS",
+              "line": "Let us trace the champagne trail. One concierge cart, three dessert trays, and a suspiciously charming guy from Paramount who asked if we needed extra limes."
+            },
+            {
+              "character": "JENNIFER LOPEZ",
+              "parenthetical": "checking the terrace rail",
+              "line": "He was driving valet cart number four. And judging by the tire mark on the hibiscus petal, he headed straight down Sunset toward Chateau Marmont."
+            },
+            {
+              "character": "SABRINA CARPENTER",
+              "parenthetical": "tossing car keys in the air",
+              "line": "Good thing my convertible fits six if nobody breathes during left turns. Grab the glitter clutch—we are pulling a bachelorette rescue."
+            }
+          ],
+          "transition": "CUT TO:"
+        },
+        {
+          "id": "sc-bh-3",
+          "sceneNumber": 3,
+          "slugline": "EXT. SUNSET BOULEVARD & CHATEAU DRIVEWAY - NIGHT",
+          "location": "Sunset Strip",
+          "timeOfDay": "NIGHT",
+          "needleDrop": "♪ MUSIC CUE: Up-tempo Beverly Hills synth & brass percussion drives the headlights.",
+          "action": "Top down, scarves fluttering in warm Santa Ana wind, the pastel convertible weaves cleanly up Sunset past marquee lights. Paparazzi flashes pop as the girls execute a spotless valet handoff—and spot the missing ring box gleaming on a silver tray beside a mistaken dessert order.",
+          "dialogue": [
+            {
+              "character": "ZENDAYA",
+              "line": "Wait—that is literally just our pistachio tiramisu order sitting inside the jewelry box sleeve."
+            },
+            {
+              "character": "MARGOT ROBBIE",
+              "parenthetical": "opening the ring box with theatrical slowness",
+              "line": "Every diamond accounted for. Plus two complimentary cannolis. This is already the greatest film of the year."
+            }
+          ],
+          "transition": "DISSOLVE TO:"
+        },
+        {
+          "id": "sc-bh-4",
+          "sceneNumber": 4,
+          "slugline": "EXT. GRIFFITH OBSERVATORY OVERLOOK - DAWN",
+          "location": "Hollywood Hills Overlook",
+          "timeOfDay": "DAWN",
+          "needleDrop": "♪ MUSIC CUE: Soaring strings wash over the Los Angeles basin as sunrise hits the Hollywood Sign.",
+          "action": "City lights soften into lavender fog below. The entire squad leans against the stone balustrade, barefoot with heels dangling from two fingers, toasting the morning skyline.",
+          "dialogue": [
+            {
+              "character": "MARGOT ROBBIE",
+              "parenthetical": "eyes bright",
+              "line": "To the women who turn every wrong turn into a headline worth keeping. Next stop—actually getting married."
+            },
+            {
+              "character": "ALL",
+              "line": "To forever—and better valet tickets!"
+            }
+          ],
+          "transition": "FADE OUT."
+        }
+      ],
+      "createdAt": "2026-12-26T22:55:11.880Z",
+      "updatedAt": "2026-12-26T22:55:11.880Z"
+    },
+    {
+      "id": "script-chateau-malibu-convertible",
+      "title": "Chasing Daylight on Mulholland Drive",
+      "tagline": "Five microphones. One coastal highway. Forty-eight unforgettable hours in Malibu.",
+      "logline": "Dua Lipa, Olivia Rodrigo, Chappell Roan, Tate McRae, and Emma Stone ditch a stuffy studio afterparty for a spontaneous Pacific Coast Highway road trip—ending in an unannounced rooftop concert overlooking Malibu Pier.",
+      "destination": "Malibu Oceanfront Glass Villa",
+      "genreVibe": "Sunset Strip Rock-Pop Musical",
+      "chaosTwist": "Surprise Helicopter Lift & Acoustic Pier Finale",
+      "leadBrideId": "p-08_dua_lipa",
+      "leadBrideName": "Dua Lipa",
+      "castIds": [
+        "p-03_olivia_rodrigo",
+        "p-25_chappell_roan",
+        "p-11_tate_mcrae",
+        "p-19_emma_stone",
+        "p-32_taylor_swift"
+      ],
+      "castNames": [
+        "Olivia Rodrigo",
+        "Chappell Roan",
+        "Tate McRae",
+        "Emma Stone",
+        "Taylor Swift"
+      ],
+      "runtimePages": 108,
+      "rating": "PG-13 / Musical Comedy",
+      "soundtrack": [
+        {
+          "cue": "PCH Highway Top-Down",
+          "track": "Levitating Through Malibu — Coastline Mix",
+          "mood": "Electric Disco",
+          "sceneNumber": 1
+        },
+        {
+          "cue": "Cliffside Villa Soundcheck",
+          "track": "Good 4 Midnight — Guitar & Synth Riff",
+          "mood": "Anthemic Pop-Rock",
+          "sceneNumber": 2
+        },
+        {
+          "cue": "Pier Lantern Finale",
+          "track": "Pink Pony Sunset — Full Band Encore",
+          "mood": "Euphoric Chorus",
+          "sceneNumber": 3
+        }
+      ],
+      "scenes": [
+        {
+          "id": "sc-mal-1",
+          "sceneNumber": 1,
+          "slugline": "EXT. PACIFIC COAST HIGHWAY - LATE AFTERNOON",
+          "location": "Pacific Coast Highway",
+          "timeOfDay": "SUNSET",
+          "needleDrop": "♪ MUSIC CUE: Crisp analog synth drums thunder from the dashboard speakers.",
+          "action": "A champagne-silver 1966 convertible hugs the coastal cliffs as Pacific waves detonate into white foam below. DUA LIPA adjusts the rearview mirror while EMMA STONE maps espresso stops on a paper napkin.",
+          "dialogue": [
+            {
+              "character": "EMMA STONE",
+              "line": "According to this napkin, we are either twenty minutes from a private Malibu villa or ten minutes from accidentally auditioning for a surf commercial."
+            },
+            {
+              "character": "DUA LIPA",
+              "line": "Either way, the lighting is unreal. Crank the bridge one more notch, Olivia."
+            },
+            {
+              "character": "OLIVIA RODRIGO",
+              "parenthetical": "tuning a travel acoustic from the backseat",
+              "line": "Already on it. Chappell wrote four new choruses between Santa Monica and Point Dume."
+            }
+          ],
+          "transition": "CUT TO:"
+        },
+        {
+          "id": "sc-mal-2",
+          "sceneNumber": 2,
+          "slugline": "EXT. MALIBU CLIFFSIDE GLASS VILLA TERRACE - NIGHT",
+          "location": "Malibu Cliff Terrace",
+          "timeOfDay": "NIGHT",
+          "needleDrop": "♪ MUSIC CUE: Full horn section & club bass pulse across cantilevered ocean glass.",
+          "action": "TATE MCRAE maps out a tabletop choreography beat across the teak dining deck while CHAPPELL ROAN and TAYLOR SWIFT harmonize beside fire bowls overlooking dark surf.",
+          "dialogue": [
+            {
+              "character": "CHAPPELL ROAN",
+              "line": "Tell me someone actually packed extra rhinestones because the neon spotlight on the pier just flickered on."
+            },
+            {
+              "character": "TAYLOR SWIFT",
+              "parenthetical": "handing over a silver acoustic guitar",
+              "line": "Twelve extra cases in the trunk. Let us give the Pacific Coast the bachelorette encore it deserves."
+            }
+          ],
+          "transition": "DISSOLVE TO:"
+        }
+      ],
+      "createdAt": "2026-12-26T22:55:11.880Z",
+      "updatedAt": "2026-12-26T22:55:11.880Z"
+    },
+    {
+      "id": "script-studio-lot-multiverse",
+      "title": "Soundstage 16: Iconic Movie Characters After Hours",
+      "tagline": "After the studio gates lock, twenty cinema legends throw their own Hollywood premiere.",
+      "logline": "Mia Dolan, Barbie, Natasha Romanoff, Chani, and Andy Sachs slip off adjacent Hollywood studio soundstages at midnight to stage an impossible multi-genre bachelorette inside a classic backlot street.",
+      "destination": "Paramount & Warner Bros. Backlot After Dark",
+      "genreVibe": "High-Fashion Action Comedy",
+      "chaosTwist": "Golf-Cart Chase Through Backlot Rain Machines",
+      "leadBrideId": "mc-02_mia_dolan_la_la_land",
+      "leadBrideName": "Mia Dolan",
+      "castIds": [
+        "mc-03_barbie",
+        "mc-05_natasha_romanoff",
+        "mc-01_chani_dune",
+        "mc-12_andy_sachs",
+        "mc-20_amelie_poulain"
+      ],
+      "castNames": [
+        "Barbie",
+        "Natasha Romanoff",
+        "Chani",
+        "Andy Sachs",
+        "Amélie Poulain"
+      ],
+      "runtimePages": 122,
+      "rating": "PG-13 / Meta Adventure",
+      "soundtrack": [
+        {
+          "cue": "Backlot Gate Breach",
+          "track": "Overture on Lot 16 — Big Band Jazz",
+          "mood": "Cinema Magic",
+          "sceneNumber": 1
+        },
+        {
+          "cue": "Rain-Machine Golf Cart Drift",
+          "track": "Technicolor Chase — Orchestral Funk",
+          "mood": "Playful Action",
+          "sceneNumber": 2
+        }
+      ],
+      "scenes": [
+        {
+          "id": "sc-lot-1",
+          "sceneNumber": 1,
+          "slugline": "EXT. PARAMOUNT BACKLOT NEW YORK STREET - MIDNIGHT",
+          "location": "Soundstage 16 Courtyard",
+          "timeOfDay": "NIGHT",
+          "needleDrop": "♪ MUSIC CUE: Classic sweeping Hollywood jazz strings ring off faux-brownstone stoops.",
+          "action": "Klieg spotlights slice upward into silver mist. MIA DOLAN steps out from Stage 16 in emerald satin, greeted by BARBIE driving an electric pink studio tram with NATASHA ROMANOFF riding shotgun.",
+          "dialogue": [
+            {
+              "character": "MIA DOLAN",
+              "parenthetical": "laughing beneath a streetlamp",
+              "line": "Wait—how did you get clearance for the classic musical street AND the rain towers on the same call sheet?"
+            },
+            {
+              "character": "BARBIE",
+              "line": "I am every kind of executive producer tonight. Hop on—Chani and Andy already commandeered the craft-services espresso machine."
+            },
+            {
+              "character": "NATASHA ROMANOFF",
+              "parenthetical": "checking a watch",
+              "line": "Security changes shifts in eleven minutes. Plenty of time for one choreographed number and a skyline toast."
+            }
+          ],
+          "transition": "FADE OUT."
+        }
+      ],
+      "createdAt": "2026-12-26T22:55:11.880Z",
+      "updatedAt": "2026-12-26T22:55:11.880Z"
+    }
+  ],
+  "pinnedCids": {},
+  "updatedAt": "2026-12-26T22:55:11.880Z"
+}

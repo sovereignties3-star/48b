@@ -987,6 +987,52 @@
       "revenueUsd": 0,
       "createdAt": "2026-12-26T22:45:50.174Z",
       "updatedAt": "2026-12-26T22:45:50.174Z"
+    },
+    "bafkreigaaqjz3y3peg3qpikztq24spstdyp262oqe5efa5bq4jt6g4sxjy": {
+      "cid": "bafkreigaaqjz3y3peg3qpikztq24spstdyp262oqe5efa5bq4jt6g4sxjy",
+      "name": "hollywood-script-script-my50p3ue-525d.json",
+      "mimeType": "application/json",
+      "sizeBytes": 334,
+      "sha256Hex": "c004139de36f21b707a1599c35c93e531e1faf69d02748507430e267e372574e",
+      "storageBackend": "local-cache",
+      "hasLocalCache": true,
+      "monetized": true,
+      "priceUsd": 15,
+      "pricingMode": "flat",
+      "rateUsdPerChunk": 5,
+      "chunkKb": 10,
+      "sizeChunks": 1,
+      "accessTier": "paywall",
+      "description": "Hollywood Ultimate Bachelorette Script: Zendaya's Hollywood Midnight: The Chateau Bachelorette",
+      "previewText": "{\n  \"scriptId\": \"script-my50p3ue-525d\",\n  \"title\": \"Zendaya's Hollywood Midnight: The Chateau Bachelorette\",\n  \"leadBrideName\": \"Zendaya\",\n  \"castNames\": [\n    \"Sydney Sweeney\",\n    \"Margot Robbie\",\n    \"Mia Dolan\"\n  ],\n  \"destination\": \"Chateau Marmont & Sunset Strip\",\n  \"scenesCount\": 3,\n  \"createdAt\": \"2026-12-26T22",
+      "downloads": 0,
+      "unlocks": 0,
+      "revenueUsd": 0,
+      "createdAt": "2026-12-26T22:55:11.800Z",
+      "updatedAt": "2026-12-26T22:55:11.800Z"
+    },
+    "bafkreify2assmpmgiciyz6vitwowerl6jwm4ugzrkepkvl46hwudsakwpq": {
+      "cid": "bafkreify2assmpmgiciyz6vitwowerl6jwm4ugzrkepkvl46hwudsakwpq",
+      "name": "wifey-page-01_zendaya.json",
+      "mimeType": "application/json",
+      "sizeBytes": 1010,
+      "sha256Hex": "b8d025263d8640918cfaa89d9d62457e4d99ca1b31511eaaaf9e3da83901567c",
+      "storageBackend": "local-cache",
+      "hasLocalCache": true,
+      "monetized": true,
+      "priceUsd": 10,
+      "pricingMode": "flat",
+      "rateUsdPerChunk": 5,
+      "chunkKb": 10,
+      "sizeChunks": 1,
+      "accessTier": "paywall",
+      "description": "Pinned Wifey Page: To Zendaya",
+      "previewText": "{\n  \"id\": \"p-01_zendaya\",\n  \"name\": \"Zendaya\",\n  \"title\": \"To Zendaya\",\n  \"subtitle\": \"Hollywood & Music Muse\",\n  \"category\": \"portrait\",\n  \"rawMarkdown\": \"# To Zendaya\\n\\nMy dearest Zendaya,\\n\\nIf I could freeze one sound in the whole world, it would be the quiet moment before you smile—that soft pause where your eyes",
+      "downloads": 0,
+      "unlocks": 0,
+      "revenueUsd": 0,
+      "createdAt": "2026-12-26T22:55:11.852Z",
+      "updatedAt": "2026-12-26T22:55:11.852Z"
     }
   },
   "unlocks": [],
@@ -997,5 +1043,5 @@
     "totalUnlocks": 0,
     "totalDownloads": 0
   },
-  "updatedAt": "2026-12-26T22:45:50.174Z"
+  "updatedAt": "2026-12-26T22:55:11.852Z"
 }
