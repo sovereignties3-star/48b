@@ -1,0 +1,177 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Sovereign Wallet Mask Version 3 (WALLETS Env Linked)",
+    "version": "3.0.0",
+    "description": "Kronos Sovereign Wallet Mask v3 linking process.env.WALLETS, institutional bank funding accounts, multi-chain tokens, ECDSA signing, and QBO notarization."
+  },
+  "servers": [
+    { "url": "http://127.0.0.1:3000" }
+  ],
+  "paths": {
+    "/api/v3/wallets": {
+      "get": {
+        "operationId": "listWalletsV3",
+        "summary": "List all Version 3 Wallet Mask vaults, connected funding bank accounts, and summary telemetry",
+        "responses": { "" : { "description": "OK" }, "200": { "description": "OK" } }
+      }
+    },
+    "/api/v3/wallets/sync-env": {
+      "post": {
+        "operationId": "syncWalletsEnvV3",
+        "summary": "Hot-sync process.env.WALLETS into Sovereign Wallet Mask v3",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "example": { "persistToEnv": false }
+            }
+          }
+        },
+        "responses": { "200": { "description": "Synchronized" } }
+      }
+    },
+    "/api/v3/wallets/create-or-import": {
+      "post": {
+        "operationId": "createOrImportWalletV3",
+        "summary": "Create a new deterministic wallet or import via private key / mnemonic / address",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "example": {
+                "mode": "watch",
+                "name": "Workbench Spec Watch Vault",
+                "address": "0x27Ef5cDBe01777D62438AfFeb695e33fC2335979",
+                "chainId": 8453,
+                "appendToWalletsEnv": false
+              }
+            }
+          }
+        },
+        "responses": { "201": { "description": "Created" } }
+      }
+    },
+    "/api/v3/wallets/fund": {
+      "post": {
+        "operationId": "fundSingleWalletV3",
+        "summary": "Fund an individual Version 3 Wallet directly from a connected bank account",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "example": {
+                "walletIdOrAddress": "w3-sovereign-master",
+                "fundingAccountId": "citi-chk-4128",
+                "fiatAmount": 50,
+                "fiatCurrency": "USD",
+                "asset": "USDC",
+                "autoSyncQbo": true
+              }
+            }
+          }
+        },
+        "responses": { "200": { "description": "Funded" } }
+      }
+    },
+    "/api/v3/wallets/fund-all": {
+      "post": {
+        "operationId": "fundAllWalletsV3",
+        "summary": "Batch-fund every linked wallet in Version 3 Mask from a selected institutional account",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "example": {
+                "fundingAccountId": "chase-vault-8812",
+                "amountPerWalletUsd": 25,
+                "asset": "USDC",
+                "autoSyncQbo": true
+              }
+            }
+          }
+        },
+        "responses": { "200": { "description": "Batch Funded" } }
+      }
+    },
+    "/api/v3/wallets/transfer": {
+      "post": {
+        "operationId": "transferWalletV3",
+        "summary": "Execute an internal transfer between sovereign vaults or external EVM addresses",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "example": {
+                "fromWalletId": "w3-sovereign-master",
+                "toAddressOrId": "w3-hd-wallettests-0",
+                "amount": 1,
+                "asset": "USDC",
+                "memo": "Workbench Vault Rebalance"
+              }
+            }
+          }
+        },
+        "responses": { "200": { "description": "Transferred" } }
+      }
+    },
+    "/api/v3/wallets/sign": {
+      "post": {
+        "operationId": "signWalletMessageV3",
+        "summary": "Cryptographically sign & verify a custody attestation message via ECDSA",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "example": {
+                "walletIdOrAddress": "w3-sovereign-master",
+                "message": "Kronos Sovereign Mask v3 Workbench Attestation"
+              }
+            }
+          }
+        },
+        "responses": { "200": { "description": "Signed" } }
+      }
+    },
+    "/api/v3/wallets/{idOrAddress}/mask": {
+      "patch": {
+        "operationId": "updateWalletMaskV3",
+        "summary": "Update wallet mask lock state, label, tags, ENS binding, or linked funding account",
+        "parameters": [
+          {
+            "name": "idOrAddress",
+            "in": "path",
+            "required": true,
+            "example": "w3-sovereign-master",
+            "schema": { "type": "string", "default": "w3-sovereign-master" }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "example": { "maskLocked": true }
+            }
+          }
+        },
+        "responses": { "200": { "description": "Updated" } }
+      }
+    },
+    "/api/v3/wallets/{idOrAddress}": {
+      "get": {
+        "operationId": "inspectWalletV3",
+        "summary": "Inspect full token balances, multi-chain holdings, masked/unmasked keys, transactions, and QBO journals for a wallet",
+        "parameters": [
+          {
+            "name": "idOrAddress",
+            "in": "path",
+            "required": true,
+            "example": "w3-sovereign-master",
+            "schema": { "type": "string", "default": "w3-sovereign-master" }
+          },
+          {
+            "name": "revealMask",
+            "in": "query",
+            "required": false,
+            "example": "false",
+            "schema": { "type": "string", "default": "false" }
+          }
+        ],
+        "responses": { "200": { "description": "Inspected" } }
+      }
+    }
+  }
+}

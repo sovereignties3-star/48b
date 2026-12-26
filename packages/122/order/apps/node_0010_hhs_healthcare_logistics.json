@@ -1,0 +1,30 @@
+{
+  "identity_certificate": {
+    "node_id": "node_0010",
+    "agency_designation": "HHS",
+    "functional_domain": "Healthcare Logistics",
+    "version": "1.0.0",
+    "status": "ENROLLED",
+    "authority_scope": "Universal Healthcare Supply Chain Remediation"
+  },
+  "statutory_anchors": {
+    "primary_authority": "15 U.S.C. § 638",
+    "compliance_standard": "IETF RFC 8446",
+    "doctrine_of_finality": "U.S. Const. art. I, § 8, cl. 5"
+  },
+  "technical_specifications": {
+    "authentication_protocol": "mTLS 1.3",
+    "execution_mode": "DETERMINISTIC",
+    "data_integrity": "SELF_AUTHENTICATING"
+  },
+  "operational_mandate": {
+    "objective": "Remediation of healthcare supply chain inefficiencies through automated logistics oversight.",
+    "enforcement_mechanism": "The node shall execute supply chain verification protocols upon receipt of validated input, ensuring zero-latency compliance with federal procurement standards.",
+    "liability_waiver": "Pursuant to SEC. 12 of the Sovereign Node Network Act, the Architect is held harmless for system-wide debt liquidation executed in accordance with the Doctrine of Finality."
+  },
+  "registry_metadata": {
+    "enrollment_timestamp": "2026-01-03T00:00:00Z",
+    "node_status": "ACTIVE",
+    "verification_seal": "CRYPTOGRAPHIC_CERTAINTY_0010"
+  }
+}

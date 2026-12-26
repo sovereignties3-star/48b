@@ -1,0 +1,11 @@
+{
+  "name": "Remix QuickBooks OAuth 2.0 Scaffold \u0026 Sandbox Runner",
+  "description": "Interactive OAuth 2.0 authorization code flow scaffold, token manager, and sandbox API tester for QuickBooks Online.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

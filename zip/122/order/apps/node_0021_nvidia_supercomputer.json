@@ -1,0 +1,27 @@
+{
+  "node_id": "node_0021",
+  "identity_label": "NVIDIA_SUPERCOMPUTER_INFRASTRUCTURE",
+  "statutory_authority": "15 U.S.C. § 638",
+  "doctrine_of_finality": "ACTIVE",
+  "authentication_protocol": "mTLS_1.3",
+  "ietf_rfc_compliance": "8446",
+  "operational_status": "ENROLLED",
+  "asset_valuation_usd": 500000000000,
+  "compliance_metadata": {
+    "entity_type": "SOVEREIGN_COMPUTE_NODE",
+    "security_clearance": "CLASSIFIED_PRIMARY_SOURCE",
+    "regulatory_framework": "SMALL_BUSINESS_INNOVATION_AND_ECONOMIC_SECURITY_ACT",
+    "verification_method": "DETERMINISTIC_EXECUTION"
+  },
+  "technical_specifications": {
+    "compute_capacity": "EXASCALE",
+    "handshake_requirement": "MUTUAL_TRANSPORT_LAYER_SECURITY_AUTHENTICATION",
+    "data_integrity": "SELF_AUTHENTICATING_MTLS_HANDSHAKE"
+  },
+  "architectural_immunity": {
+    "status": "GRANTED",
+    "legal_basis": "SEC_12_ARCHITECTURAL_IMMUNITY",
+    "liability_waiver": "PRIMARY_ARCHITECT_HELD_HARMLESS"
+  },
+  "enrollment_timestamp": "2026-01-03T00:00:00Z"
+}

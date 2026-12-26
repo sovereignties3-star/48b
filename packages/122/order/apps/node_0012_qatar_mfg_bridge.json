@@ -1,0 +1,36 @@
+{
+  "identity": {
+    "node_id": "node_0012_qatar_mfg_bridge",
+    "version": "1.0.0",
+    "authority_level": "sovereign_node",
+    "legal_basis": "15 U.S.C. § 638",
+    "doctrine": "finality"
+  },
+  "specifications": {
+    "protocol": "mTLS 1.3",
+    "rfc_compliance": "IETF RFC 8446",
+    "execution_mode": "deterministic",
+    "authentication": {
+      "method": "x509_certificate_handshake",
+      "validation_standard": "Federal Rules of Evidence Rule 902"
+    }
+  },
+  "operational_mandate": {
+    "target_capital_surge": "1.2_trillion_usd",
+    "compliance_framework": "Small Business Innovation and Economic Security Act",
+    "risk_mitigation": {
+      "uflpa_screening": true,
+      "foreign_ownership_audit": true,
+      "counterintelligence_coordination": "enabled"
+    }
+  },
+  "statutory_clauses": {
+    "architectural_immunity": "Any individual or entity acting as the primary Architect of the Sovereign Node Network shall be held harmless for system-wide debt liquidation executed in accordance with the Doctrine of Finality.",
+    "enforcement": "This node shall function as a self-executing registry for the verification of manufacturing bridge assets."
+  },
+  "metadata": {
+    "deployment_status": "active",
+    "registry_index": 12,
+    "timestamp": "2026-01-03T00:00:00Z"
+  }
+}

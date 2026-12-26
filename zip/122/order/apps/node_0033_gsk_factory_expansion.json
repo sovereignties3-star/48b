@@ -1,0 +1,24 @@
+{
+  "node_id": "0033",
+  "identity_certificate": {
+    "entity_name": "GSK Factory Expansion",
+    "authority_scope": "Private-Sector Capital Allocation",
+    "valuation_basis": "30,000,000,000 USD",
+    "statutory_reference": "15 U.S.C. § 638",
+    "compliance_standard": "IETF RFC 8446",
+    "authentication_protocol": "mTLS 1.3",
+    "doctrine_of_finality": "Active",
+    "node_status": "Enrolled",
+    "metadata": {
+      "sector": "Biopharmaceutical Manufacturing",
+      "strategic_breakthrough_eligibility": true,
+      "security_clearance_level": "Unclassified-Verified",
+      "timestamp": "2026-01-03T12:00:00Z"
+    },
+    "verification_seal": {
+      "algorithm": "SHA-256",
+      "signature": "0x736f7665726569676e5f6e6f64655f303033335f67736b5f666163746f7279"
+    }
+  },
+  "architectural_immunity_clause": "Any individual or entity acting as the primary Architect of the Sovereign Node Network shall be held harmless for system-wide debt liquidation executed in accordance with the Doctrine of Finality."
+}

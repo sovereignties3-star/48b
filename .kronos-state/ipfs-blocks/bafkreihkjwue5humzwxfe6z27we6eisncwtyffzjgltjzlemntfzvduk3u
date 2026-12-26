@@ -1,0 +1,27 @@
+{
+  "domainName": "citibankdemobusiness.dev",
+  "mktgasstId": "b9e957e4-3406-11ee-8336-3417ebe73f23",
+  "wsbvnextId": "558efa16-3168-4552-8fa5-da198b3d5adb",
+  "poyntBusinessId": "fa57c4bb-b91b-4a82-b6ef-a9f3ebc79bc2",
+  "referrers": {
+    "google": 8,
+    "bing": 4,
+    "facebook": 3,
+    "yahoo": 3,
+    "duckduckgo": 1,
+    "yandex": 1,
+    "t": 1,
+    "myway": 1,
+    "timer4web": 1,
+    "linkedin": 1,
+    "att": 1,
+    "live": 1,
+    "aol": 1,
+    "instagram": 1,
+    "ask": 1,
+    "searchencrypt": 1,
+    "godaddy": 2,
+    "salesforce": 2
+  },
+  "syncedAt": "2026-12-26T22:38:42.436Z"
+}

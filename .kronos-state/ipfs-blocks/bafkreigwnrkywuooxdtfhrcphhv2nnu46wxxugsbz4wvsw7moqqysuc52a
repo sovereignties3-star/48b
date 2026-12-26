@@ -1,0 +1,12 @@
+{
+  "developerId": "158137",
+  "email": "diplomat@citibankdemobusiness.dev",
+  "projectId": "414808",
+  "projectName": "Quantum Bank Connect",
+  "authType": "OAUTH10A",
+  "apiType": "LoyaltyRewardsCatalog",
+  "serviceId": 1927,
+  "serviceName": "Traditional Fulfillment Service",
+  "status": "Approved",
+  "executedAt": "2026-12-26T22:38:42.708Z"
+}

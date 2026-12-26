@@ -1,0 +1,15 @@
+{
+  "companyId": "co-my50d2e2-36d8",
+  "name": "Heat Coalition Holdings LLC",
+  "ticker": "HEAT",
+  "sector": "Quantum Finance",
+  "domain": "heat.citibankdemobusiness.dev",
+  "headquarters": "Miami, FL 33132",
+  "founders": "James Burvelo O'Callaghan III & Founding Syndicate",
+  "initialValuationUsd": 50000000,
+  "ipoTargetUsd": 15000000,
+  "sharesAuthorized": 10000000,
+  "sharePriceUsd": 5,
+  "notes": "Onboarded via Kronos Self-Funding IPO & Company Launchpad",
+  "createdAt": "2026-12-26T22:45:50.042Z"
+}

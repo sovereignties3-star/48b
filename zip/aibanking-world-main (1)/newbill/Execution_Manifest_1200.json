@@ -1,0 +1,2515 @@
+{
+  "manifest_metadata": {
+    "document_name": "Execution_Manifest_1200",
+    "version": "4.0",
+    "classification": "Sovereign Vault - Top Secret",
+    "hardware_bound": true,
+    "irrevocable": true,
+    "activation_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "generated_by": "Sovereign Architecture Technical Arbitrator"
+  },
+  "single_pulse_parameters": {
+    "execution_timestamp_utc": "2026-03-17T12:00:00Z",
+    "sync_tolerance_milliseconds": 1,
+    "consensus_threshold_percent": 100,
+    "cryptographic_handshake": "mTLS 1.3+",
+    "fips_compliance_level": "FIPS 140-2 Level 3 HSM",
+    "deterministic_execution": true,
+    "rollback_permitted": false,
+    "initial_state": "STAGED",
+    "target_state": "LIVE"
+  },
+  "sovereign_vault_multisig_keys": {
+    "required_signatures": 3,
+    "keyholders": [
+      {
+        "role": "Secretary of the Treasury",
+        "key_id": "TREAS-ROOT-01",
+        "status": "VERIFIED"
+      },
+      {
+        "role": "Technical Arbitrator",
+        "key_id": "TECH-ARB-01",
+        "status": "VERIFIED"
+      },
+      {
+        "role": "Chief Justice of the United States",
+        "key_id": "SCOTUS-ROOT-01",
+        "status": "VERIFIED"
+      }
+    ]
+  },
+  "universal_utility_credit_valuation": {
+    "uuc_base_value": 1.0,
+    "fiat_peg_usd": 150.00,
+    "energy_equivalent": "1,000 kWh residential electricity",
+    "data_equivalent": "100 GB symmetrical broadband data"
+  },
+  "council_of_architects": {
+    "mandate_active": true,
+    "great_seal_integration": "Physical Root Certificate Embedded",
+    "oversight_status": "ACTIVE"
+  },
+  "applications_count": 1200,
+  "applications": [
+    {
+      "oidc_id": "007f68c9-c00c-44cc-89c4-d4b94e4014d9",
+      "app_name": "Device Registration Service",
+      "client_id": "351d42b6-f1b7-4ce2-a927-07e862777d1c",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/351d42b6-f1b7-4ce2-a927-07e862777d1c",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "009dff65-c321-496a-9d44-fa2f84edcc53",
+      "app_name": "Azure Windows VM Sign-In",
+      "client_id": "d9035e00-9327-4e8d-92b1-fb8fe33a21f6",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/d9035e00-9327-4e8d-92b1-fb8fe33a21f6",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "00d78b1c-c83a-4633-ae0b-ca5c6098cec0",
+      "app_name": "Microsoft App Access Panel",
+      "client_id": "0000000c-0000-0000-c000-000000000000",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/0000000c-0000-0000-c000-000000000000",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "00f8a893-b1bb-49f5-8967-f1e2ff9e800e",
+      "app_name": "Monitoring Account API",
+      "client_id": "be14bf7e-8ab4-49b0-9dc6-a0eddd6fa73e",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/be14bf7e-8ab4-49b0-9dc6-a0eddd6fa73e",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "010c6852-9156-4102-abe3-cd84d724956c",
+      "app_name": "Azure Arc Data Processing Services",
+      "client_id": "a12e8ccb-0fcd-46f8-b6a1-b9df7a9d7231",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/a12e8ccb-0fcd-46f8-b6a1-b9df7a9d7231",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "01746daa-ce22-44f5-a6f1-228a82ba156e",
+      "app_name": "Microsoft Monitoring Account Management",
+      "client_id": "e8f6b108-2097-46a3-b2fa-bff6343500a0",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/e8f6b108-2097-46a3-b2fa-bff6343500a0",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "01ae23ad-9c9a-4962-b98e-cea967f195b4",
+      "app_name": "Azure Arc Appliance Resource Provider",
+      "client_id": "8b4d71a4-9f99-4e5b-941f-fa6328568198",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/8b4d71a4-9f99-4e5b-941f-fa6328568198",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "01c559c2-ba82-4dbe-9f67-460da8072019",
+      "app_name": "Azure VMware Solution by CloudSimple",
+      "client_id": "aef6a24b-98e1-425d-b050-a87314facbff",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/aef6a24b-98e1-425d-b050-a87314facbff",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "02016352-3aba-4e07-8b78-242dedcf289b",
+      "app_name": "Office Online Unused API",
+      "client_id": "bda217ad-3928-4e24-a63c-1e48584eddc5",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/bda217ad-3928-4e24-a63c-1e48584eddc5",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "023b5cd2-2b30-4c28-80c0-c516aaed53f9",
+      "app_name": "Solutions2Share - Licensing",
+      "client_id": "33ad4d4d-524d-4579-b519-069f2ee675fa",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/33ad4d4d-524d-4579-b519-069f2ee675fa",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "0242d5b3-7701-491b-b1b9-25031b03b11e",
+      "app_name": "Azure Container Registry Application",
+      "client_id": "32b88019-def6-4ee7-b345-4569c5fc4ef6",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/32b88019-def6-4ee7-b345-4569c5fc4ef6",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "026fed97-3324-4483-bd8d-e2c251cac0af",
+      "app_name": "Windows Azure Active Directory",
+      "client_id": "70a3a2df-0f22-4339-bfcc-8cdd0858f03c",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/70a3a2df-0f22-4339-bfcc-8cdd0858f03c",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "027a3dd4-650c-4e85-8ea5-d1d51667d824",
+      "app_name": "Meru19 First Party App",
+      "client_id": "b53eb75b-708c-43ba-9a35-ecffa4cef7b6",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/b53eb75b-708c-43ba-9a35-ecffa4cef7b6",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "028595bc-0b42-4b26-8744-1854f3de2fb3",
+      "app_name": "M365 Admin Services",
+      "client_id": "04616dca-698d-4cbb-b6b1-ad4c6959a6f3",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/04616dca-698d-4cbb-b6b1-ad4c6959a6f3",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "028fc237-e2b2-4b89-a13d-f6e601eeab9b",
+      "app_name": "Azure SQL Virtual Network to Network Resource Provider",
+      "client_id": "76cd24bf-a9fc-4344-b1dc-908275de6d6d",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/76cd24bf-a9fc-4344-b1dc-908275de6d6d",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "02935dc1-4ec3-4d92-8168-cbceed00da3e",
+      "app_name": "Azure Virtual Desktop ARM Provider",
+      "client_id": "a4b6314e-9ba4-4450-a5a4-d13201e9d597",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/a4b6314e-9ba4-4450-a5a4-d13201e9d597",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "02daa09b-65e5-40a7-9cf4-5b4614933c8f",
+      "app_name": "Project Fidalgo",
+      "client_id": "2dc3760b-4713-48b1-a383-1dfe3e449ec2",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/2dc3760b-4713-48b1-a383-1dfe3e449ec2",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "02f449b7-17cd-4e94-9cbb-92344675f691",
+      "app_name": "Storage Resource Provider",
+      "client_id": "4c15ea09-bf71-46da-a089-48bf078be190",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/4c15ea09-bf71-46da-a089-48bf078be190",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "0326e60a-5f28-4c94-a879-54e24474c189",
+      "app_name": "Microsoft Exchange Online Protection",
+      "client_id": "63cc55c5-936f-4576-8683-17146c6d1399",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/63cc55c5-936f-4576-8683-17146c6d1399",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "0333e7c5-2572-44e1-b5a6-13bd267eee71",
+      "app_name": "Azure Bastion",
+      "client_id": "15e17560-7b3f-4560-843f-1908cf301b87",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/15e17560-7b3f-4560-843f-1908cf301b87",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "033f75b5-e446-4c01-afad-73b9724cf6ca",
+      "app_name": "Azure Cost Management Exports",
+      "client_id": "d75560d4-5eff-4308-863c-c0b42f8b28ec",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/d75560d4-5eff-4308-863c-c0b42f8b28ec",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "0385f43d-9b0f-432f-b65e-334203af514e",
+      "app_name": "O365 Secure Score",
+      "client_id": "1f24de77-f9d1-48af-a31a-580cfc8c024d",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/1f24de77-f9d1-48af-a31a-580cfc8c024d",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "03aa5dd7-2f30-4703-b83f-e8f7f6f0094a",
+      "app_name": "AzureDatabricks",
+      "client_id": "916f8ca4-f3ef-4e5c-92cd-3d5fd2e37ca9",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/916f8ca4-f3ef-4e5c-92cd-3d5fd2e37ca9",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "03aae9b8-1a6b-43d1-abd7-d38e4f03bd32",
+      "app_name": "Marketplace Reviews",
+      "client_id": "6eb23cd8-d01c-45e1-9034-2b3e3e34e41f",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/6eb23cd8-d01c-45e1-9034-2b3e3e34e41f",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "04167e6f-deee-4055-a630-6144e8d53b17",
+      "app_name": "AML Inferencing Frontdoor",
+      "client_id": "6608bce8-e060-4e82-bfd2-67ed4f60262f",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/6608bce8-e060-4e82-bfd2-67ed4f60262f",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "0477e9a0-4ebd-4e35-92d0-e3ca071c30b1",
+      "app_name": "Azure Container Registry - Dataplane",
+      "client_id": "693c8130-9a4b-453b-bdbe-dfe474c9fe20",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/693c8130-9a4b-453b-bdbe-dfe474c9fe20",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "04809a55-306c-4ff5-a14e-39b6c1bc7f63",
+      "app_name": "CPIM Service",
+      "client_id": "685f1bcc-b9bc-4a43-95f5-92886850069c",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/685f1bcc-b9bc-4a43-95f5-92886850069c",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "04944f1e-bc31-4430-9dac-3c9094addb57",
+      "app_name": "Microsoft Exchange Online Protection",
+      "client_id": "555098ab-87f0-471b-84af-a410627a9821",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/555098ab-87f0-471b-84af-a410627a9821",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "049488e2-2b7b-4b21-b9ca-a9d548b677a6",
+      "app_name": "Adobe Connect",
+      "client_id": "b667116a-3d09-4d2f-8786-fbf0bf81c1f1",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/b667116a-3d09-4d2f-8786-fbf0bf81c1f1",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "04e6c0f3-a6f9-4672-8e80-567d4acd5692",
+      "app_name": "Afdx Resource Provider",
+      "client_id": "34db77ba-1825-4a00-bd9a-892822153251",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/34db77ba-1825-4a00-bd9a-892822153251",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "04fbdd0d-b900-480f-83ce-6cdc42c43d0c",
+      "app_name": "Microsoft Graph Change Tracking",
+      "client_id": "094a4cbc-0437-4632-bfde-56da307c9653",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/094a4cbc-0437-4632-bfde-56da307c9653",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "05243689-6bb6-4048-af27-ecb6b6b93cda",
+      "app_name": "Azure Notification Service",
+      "client_id": "568f1fcd-7b39-4c8a-9a41-12ff20e601d6",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/568f1fcd-7b39-4c8a-9a41-12ff20e601d6",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "05273d2a-f0c0-4304-827e-d7841301cca3",
+      "app_name": "M365PurvieweDiscoveryService",
+      "client_id": "0d38933a-0bbd-41ca-9ebd-28c4b5ba7cb7",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/0d38933a-0bbd-41ca-9ebd-28c4b5ba7cb7",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "05af855f-2a57-48df-b8bc-95a556fbf703",
+      "app_name": "M365DataAtRestEncryption",
+      "client_id": "703b3837-3578-4018-a186-d9a6e4472154",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/703b3837-3578-4018-a186-d9a6e4472154",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "05beabb9-358d-4ab3-905b-ff7d3496b02e",
+      "app_name": "Azure OSSRDBMS MySQL Flexible Server BYOK",
+      "client_id": "cb43afba-eb6b-4cef-bf00-758b6c233beb",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/cb43afba-eb6b-4cef-bf00-758b6c233beb",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "05d8959e-ff03-4d29-b35f-1c97ee6672db",
+      "app_name": "all",
+      "client_id": "3c714129-2d73-44fd-8f81-0b1e19e55d54",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/3c714129-2d73-44fd-8f81-0b1e19e55d54",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "05fd37a9-f566-4da8-aeef-9cc0570fde2e",
+      "app_name": "Microsoft Cognitive Services",
+      "client_id": "6f924ab2-3b2a-4fef-b8bf-48103003d222",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/6f924ab2-3b2a-4fef-b8bf-48103003d222",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "0631720c-5436-406b-b043-4aa31e5e7305",
+      "app_name": "AADReporting",
+      "client_id": "077237d8-ebee-4e0b-a666-9b62ecf66fa9",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/077237d8-ebee-4e0b-a666-9b62ecf66fa9",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "0646a865-1d77-4232-ae22-633559b849a8",
+      "app_name": "Office 365 Information Protection",
+      "client_id": "af149e45-2192-48da-a3e0-c9b916f64e7c",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/af149e45-2192-48da-a3e0-c9b916f64e7c",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "06666581-7de4-4509-bbfa-838784cd58e6",
+      "app_name": "Bing",
+      "client_id": "f242e8f6-0ee0-4120-88aa-dee3d92ddf41",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/f242e8f6-0ee0-4120-88aa-dee3d92ddf41",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "066702a3-ee5c-436b-a0d1-6fc06ebe4de5",
+      "app_name": "Liftr-IN-FPA-ARM-AME",
+      "client_id": "d35bbfa0-74a7-4ce4-8bae-e47efada6960",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/d35bbfa0-74a7-4ce4-8bae-e47efada6960",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "069561df-1f75-4862-893c-0cffa4459c2f",
+      "app_name": "MicrosoftMigrateProject",
+      "client_id": "28d72df2-4518-4f28-ad19-142aca1e3082",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/28d72df2-4518-4f28-ad19-142aca1e3082",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "06d2ace8-8d7c-4db3-b015-bd6074d13b28",
+      "app_name": "Azure Container Registry",
+      "client_id": "6a0ec4d3-30cb-4a83-91c0-ae56bc0e3d26",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/6a0ec4d3-30cb-4a83-91c0-ae56bc0e3d26",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "06f65e48-0f36-4d69-a2d7-cdbe55d6f6a1",
+      "app_name": "Arc Public Cloud - Servers",
+      "client_id": "1a1647af-70dd-488e-9080-2c5964463a00",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/1a1647af-70dd-488e-9080-2c5964463a00",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "06f6752f-91dd-4c79-869c-c5488151cfac",
+      "app_name": "Liftr-LZ-FPA-ARM-AME",
+      "client_id": "58ec193d-4d05-4edf-9aea-121a3c976a5c",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/58ec193d-4d05-4edf-9aea-121a3c976a5c",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "071ff1ec-18d2-4093-91c8-24995b2f2103",
+      "app_name": "NULLBYTE",
+      "client_id": "45e04962-54f1-45b4-84ed-f76724b9bd7b",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/45e04962-54f1-45b4-84ed-f76724b9bd7b",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "0728512b-d1a4-4d25-bf97-ba2ada353ad8",
+      "app_name": "Azure SignalR Service Resource Provider",
+      "client_id": "370d5ab1-0344-4030-950d-4fec539228ca",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/370d5ab1-0344-4030-950d-4fec539228ca",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "072aaab8-ce44-4eae-b2c4-0a8c54a311f2",
+      "app_name": "LexisNexis Law Schools",
+      "client_id": "a2ba159a-ea98-4a68-99f5-f725e161c822",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/a2ba159a-ea98-4a68-99f5-f725e161c822",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "0749ce9a-13fd-4f4f-8843-79a4cd350135",
+      "app_name": "Azure Regional Service Manager",
+      "client_id": "4d452e2a-70ad-4b95-924a-e17be23df1e0",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/4d452e2a-70ad-4b95-924a-e17be23df1e0",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "07560bcc-7bf6-4f6b-977f-68a361780d2a",
+      "app_name": "Microsoft password reset service",
+      "client_id": "701f3f8a-611e-4c20-9437-9cdcbfb67aa3",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/701f3f8a-611e-4c20-9437-9cdcbfb67aa3",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "077294b5-2ee9-4f37-9dec-2741955e65bf",
+      "app_name": "Microsoft Graph",
+      "client_id": "5fef4d51-5dab-4c67-9933-bd14a58a98c3",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/5fef4d51-5dab-4c67-9933-bd14a58a98c3",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "07b4572d-1794-412f-946c-1f2e44c328d8",
+      "app_name": "Microsoft Visual Studio Codespaces API - Dev",
+      "client_id": "05dbea6c-8f13-4d04-a8ce-f38dadbe5d11",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/05dbea6c-8f13-4d04-a8ce-f38dadbe5d11",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "07c5375e-79c1-4f0c-b2f0-9970e3518734",
+      "app_name": "IAM Supportability",
+      "client_id": "a57aca87-cbc0-4f3c-8b9e-dc095fdc8978",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/a57aca87-cbc0-4f3c-8b9e-dc095fdc8978",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "08c5123c-396f-4e56-b6a8-8c950c44eddb",
+      "app_name": "Microsoft Intune",
+      "client_id": "3415d519-0df9-400d-9993-d777a7c2bf74",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/3415d519-0df9-400d-9993-d777a7c2bf74",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "08d3aebf-9f19-4881-b9ce-49f3e54c621a",
+      "app_name": "AzureAutomation",
+      "client_id": "bb0b3c94-7feb-4195-8f6e-1d8131715b38",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/bb0b3c94-7feb-4195-8f6e-1d8131715b38",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "090be13a-e1f7-4866-9793-19a980073ee2",
+      "app_name": "Azure Virtual Desktop ARM Provider",
+      "client_id": "75138515-3cff-4d00-a1a6-2df0fab6e111",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/75138515-3cff-4d00-a1a6-2df0fab6e111",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "09315d97-3d08-4e2e-9ffc-17810d4eb90f",
+      "app_name": "Compute Artifacts Publishing Service",
+      "client_id": "df9ca098-86d9-48af-b081-d34bc2e4da05",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/df9ca098-86d9-48af-b081-d34bc2e4da05",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "094a2bc4-0341-4e32-af97-e71b2c23272e",
+      "app_name": "Microsoft Azure Vnet Verifier",
+      "client_id": "6e02f8e9-db9b-4eb5-aa5a-7c8968375f68",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/6e02f8e9-db9b-4eb5-aa5a-7c8968375f68",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "09811623-1804-4faa-aaff-7f7fcf9f2a82",
+      "app_name": "OneProfile Service",
+      "client_id": "36d4b082-79e2-4122-b495-78b51d0b7dc3",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/36d4b082-79e2-4122-b495-78b51d0b7dc3",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "098f152a-d029-473f-b293-0a739a1b3fff",
+      "app_name": "Microsoft Azure Container Apps - Control Plane",
+      "client_id": "7e3bc4fd-85a3-4192-b177-5b8bfc87f42c",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/7e3bc4fd-85a3-4192-b177-5b8bfc87f42c",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "0a666b81-d4ac-4827-a161-9e7daeec582b",
+      "app_name": "Azure Regional Service Manager",
+      "client_id": "5e5e43d4-54da-4211-86a4-c6e7f3715801",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/5e5e43d4-54da-4211-86a4-c6e7f3715801",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "0a8bee40-b1db-4231-b42f-b9b1915637e2",
+      "app_name": "Azure Workloads Insight Service",
+      "client_id": "144427a1-b1ae-41ae-8a31-92e2105d72dc",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/144427a1-b1ae-41ae-8a31-92e2105d72dc",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "0ac858c7-3a0c-430a-9720-000d6991926b",
+      "app_name": "owners",
+      "client_id": "f2705115-0dfc-470e-8904-c120a9ca5f2b",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/f2705115-0dfc-470e-8904-c120a9ca5f2b",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "0ac85af1-5f63-4ca1-8472-7e14677dd589",
+      "app_name": "Microsoft Approval Management",
+      "client_id": "e0d5d50b-4508-496e-9334-85d87e5a302d",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/e0d5d50b-4508-496e-9334-85d87e5a302d",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "0af6de09-b97b-4566-8a34-d7e924661dc0",
+      "app_name": "Azure Container Registry Application",
+      "client_id": "76c92352-c057-4cc2-9b1e-f34c32bc58bd",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/76c92352-c057-4cc2-9b1e-f34c32bc58bd",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "0b092b3b-6782-4ccc-b926-86a7f2870f97",
+      "app_name": "O365 UAP Processor",
+      "client_id": "4d6073b5-a687-4194-bf8a-85a9be357792",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/4d6073b5-a687-4194-bf8a-85a9be357792",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "0b0a06b8-6c87-4385-997d-f7ca9c64da08",
+      "app_name": "Liftr-LZ-FPA-WW1-AME",
+      "client_id": "fd51a60b-4485-4d5c-8a17-51f328b7beb8",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/fd51a60b-4485-4d5c-8a17-51f328b7beb8",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "0b2a8685-9064-4798-93fc-e471f9e894bc",
+      "app_name": "AzureDatabricks",
+      "client_id": "35f7511d-8101-425e-8948-806c7c5de3b0",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/35f7511d-8101-425e-8948-806c7c5de3b0",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "0b2c5f6f-fc69-4bf2-8696-e08c95307f13",
+      "app_name": "frp-prod",
+      "client_id": "deeb21a9-7b8d-461b-88e7-2b4e76c5748f",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/deeb21a9-7b8d-461b-88e7-2b4e76c5748f",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "0b4b41c5-b9c8-464b-990e-aa3f03fe2de9",
+      "app_name": "Intune SidecarService ConfidentialClient",
+      "client_id": "91acc3de-73e6-466b-b1ca-c77c523c0b6f",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/91acc3de-73e6-466b-b1ca-c77c523c0b6f",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "0b5ba652-a5bf-4a77-803f-947ecd01c5c8",
+      "app_name": "Phznk",
+      "client_id": "6468ebf8-f9f5-4d78-af82-5ead494212cb",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/6468ebf8-f9f5-4d78-af82-5ead494212cb",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "0b61e358-2b40-42b5-9d83-09c68c012f7b",
+      "app_name": "Azure Virtual Desktop",
+      "client_id": "9cdead84-a844-4324-93f2-b2e6bb768d07",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/9cdead84-a844-4324-93f2-b2e6bb768d07",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "0b7468fb-1d9f-4649-8c4d-eb6d53e140fd",
+      "app_name": "Microsoft B2B Admin Worker",
+      "client_id": "4ed335e4-cff8-4f80-ac00-27dc1f2003c1",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/4ed335e4-cff8-4f80-ac00-27dc1f2003c1",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "0bb78928-b685-47d8-b7fc-c4a2d097d443",
+      "app_name": "Microsoft Remote Desktop",
+      "client_id": "e599475a-59dc-4288-84bd-a30b0be87687",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/e599475a-59dc-4288-84bd-a30b0be87687",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "0bf7d84a-638f-4a12-b16d-5ced6b446252",
+      "app_name": "Azure Cosmos DB",
+      "client_id": "d29ba186-91aa-415a-844d-8c0fb5467f1f",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/d29ba186-91aa-415a-844d-8c0fb5467f1f",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "0c243261-cad1-4420-87d2-acd15111ad3d",
+      "app_name": "DevCenter GenevaHost Surrogate Public",
+      "client_id": "afae6340-0477-417e-b571-9e7a8a752387",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/afae6340-0477-417e-b571-9e7a8a752387",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "0c337da8-cf8e-4d7d-9de9-77469b87712c",
+      "app_name": "Azure Key Vault",
+      "client_id": "cfa8b339-82a2-471a-a3c9-0fc0be7a4093",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/cfa8b339-82a2-471a-a3c9-0fc0be7a4093",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "0c342b93-aedb-4cbd-8c59-22901de1612e",
+      "app_name": "Microsoft.Azure.CertificateRegistration",
+      "client_id": "f3c21649-0979-4721-ac85-b0216b2cf413",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/f3c21649-0979-4721-ac85-b0216b2cf413",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "0c552603-58ea-43dd-988a-2afb21e68582",
+      "app_name": "Microsoft Windows AutoPilot Service API",
+      "client_id": "b537151f-f593-4d5c-ab79-cd9fe24d8164",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/b537151f-f593-4d5c-ab79-cd9fe24d8164",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "0c5c2a90-7180-4c09-8cb6-0a85947d5720",
+      "app_name": "Microsoft Visual Studio Codespaces API - Dev",
+      "client_id": "4c6ad3fa-39d3-4c9d-93bd-e0b8cb6a0bba",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/4c6ad3fa-39d3-4c9d-93bd-e0b8cb6a0bba",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "0c8742f5-8b2b-4267-99d4-4d969fa2a43c",
+      "app_name": "Azure Notification Service",
+      "client_id": "0126c646-e34d-4474-b6b2-78c46dcc62dd",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/0126c646-e34d-4474-b6b2-78c46dcc62dd",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "0cc3f6f2-36bf-4000-b406-fac373bab3ec",
+      "app_name": "Microsoft.EventHubs",
+      "client_id": "5f35c165-2139-436f-97d0-4c53295a105f",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/5f35c165-2139-436f-97d0-4c53295a105f",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "0ce56b95-51a5-4cd8-9102-ccfbb0ee75ad",
+      "app_name": "Office 365 SharePoint Online",
+      "client_id": "12c27be5-0e3e-4bb2-bba5-d30610c2ab78",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/12c27be5-0e3e-4bb2-bba5-d30610c2ab78",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "0d056d53-bd4a-471a-97a0-c55f39e188e3",
+      "app_name": "Microsoft.Azure.SyncFabric",
+      "client_id": "b9f13678-9cc3-4ee6-b323-11cbd7e4232f",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/b9f13678-9cc3-4ee6-b323-11cbd7e4232f",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "0d2d3ede-0848-4e7d-a12f-7ad1cbee0e8f",
+      "app_name": "Jarvis Transaction Service",
+      "client_id": "d24a31e1-30ef-4ce8-9a77-065910c8b945",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/d24a31e1-30ef-4ce8-9a77-065910c8b945",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "0d3f0158-dfb8-4aa4-a3d9-47cbe0acb189",
+      "app_name": "Azure AD Application Proxy",
+      "client_id": "1e61b3a1-8130-485c-a0fc-210f1aa116d5",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/1e61b3a1-8130-485c-a0fc-210f1aa116d5",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "0dcd6e20-797f-49d4-aa65-055ab0275114",
+      "app_name": "Azure Iot Hub Publisher App",
+      "client_id": "64f6fe4a-7c02-443c-b608-9f693461ead1",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/64f6fe4a-7c02-443c-b608-9f693461ead1",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "0dcf9d68-57f0-435a-9383-cd9b694ed7ca",
+      "app_name": "jocall3-13-325f9500-3bd3-48fe-b130-806f56e2e7cc",
+      "client_id": "efa04eef-cce3-4ed4-aa18-3a237ae399a7",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/efa04eef-cce3-4ed4-aa18-3a237ae399a7",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "0de8abe8-4290-4cb2-ba07-682d9722c6b7",
+      "app_name": "A",
+      "client_id": "dc9b9434-1708-4f6b-9903-57c79a4a5127",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/dc9b9434-1708-4f6b-9903-57c79a4a5127",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "0e01ded1-2969-485c-bd63-e73353bd8fa6",
+      "app_name": "Liftr-DT-FPA-ARM-AME",
+      "client_id": "dba650ed-9577-4bc0-9b5f-ef73e2d5bdfc",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/dba650ed-9577-4bc0-9b5f-ef73e2d5bdfc",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "0e27cdfb-5045-4994-986d-4c995c5197f5",
+      "app_name": "Azure Maps",
+      "client_id": "e893ee91-fc07-40ec-af18-883a733d17a1",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/e893ee91-fc07-40ec-af18-883a733d17a1",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "0e2c13ff-8a5d-4a12-b031-223a96ef87be",
+      "app_name": "OfficeServicesManager",
+      "client_id": "9e4a5442-a5c9-4f6f-b03f-5b9fcaaf24b1",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/9e4a5442-a5c9-4f6f-b03f-5b9fcaaf24b1",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "0e931af2-9548-44a4-8cde-706e87307bf6",
+      "app_name": "OMSAuthorizationServicePROD",
+      "client_id": "50d8616b-fd4f-4fac-a1c9-a6a9440d7fe0",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/50d8616b-fd4f-4fac-a1c9-a6a9440d7fe0",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "0eda2e0b-a830-4110-9c83-7b1c4a8e6e12",
+      "app_name": "ResourceHealthRP",
+      "client_id": "b93a7e1e-f556-4235-86f1-c59cd34be6c6",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/b93a7e1e-f556-4235-86f1-c59cd34be6c6",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "0edec093-5365-431c-9bc4-7f676558c909",
+      "app_name": "LexisNexis Corporate Affiliations",
+      "client_id": "740c270c-32b4-480d-a72d-2193b343c1a9",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/740c270c-32b4-480d-a72d-2193b343c1a9",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "0eea2040-6344-4bbc-a075-990f79aff5e0",
+      "app_name": "Office365 Zoom",
+      "client_id": "e1b686e6-156e-4945-aa97-bb425094a140",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/e1b686e6-156e-4945-aa97-bb425094a140",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "0ef3032a-9a6d-4390-ad4a-21f0f5d9b4de",
+      "app_name": "StorageDataScanner",
+      "client_id": "0b9f8ad4-3dbe-4b50-a16e-fc32677a8020",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/0b9f8ad4-3dbe-4b50-a16e-fc32677a8020",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "0efecb65-58dc-4931-ac18-557be35d6eba",
+      "app_name": "Azure DNS Managed Resolver",
+      "client_id": "5994d8e4-5590-4b2c-8e58-0605ff8785a9",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/5994d8e4-5590-4b2c-8e58-0605ff8785a9",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "0f43c568-cdce-4f8a-9994-134db1372503",
+      "app_name": "Azure PHP Workloads Management",
+      "client_id": "4bdbf4e1-9c9f-4ed2-93e4-be32683468c6",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/4bdbf4e1-9c9f-4ed2-93e4-be32683468c6",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "0f512958-951f-4bd1-80dd-4f602d3e15f8",
+      "app_name": "Office365 Shell WCSS-Server Default",
+      "client_id": "a01a739e-e839-441d-81d6-5312a5f38740",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/a01a739e-e839-441d-81d6-5312a5f38740",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "0fc5cdea-c2f9-45a1-92db-bd97bbace956",
+      "app_name": "Azure Orbital Resource Provider",
+      "client_id": "fa06503a-dd75-4d42-b73e-c32677340783",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/fa06503a-dd75-4d42-b73e-c32677340783",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "10871bae-0ae8-466c-9e30-2b2ad9acbc1e",
+      "app_name": "Office 365 Information Protection",
+      "client_id": "67c58c0f-86a9-4f92-a8ee-b4679a30e23b",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/67c58c0f-86a9-4f92-a8ee-b4679a30e23b",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "10ddce14-a38a-40d1-82b6-b0c87d292dec",
+      "app_name": "O365 Secure Score",
+      "client_id": "eb83e434-3279-4c92-bb92-3103cb61c2e8",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/eb83e434-3279-4c92-bb92-3103cb61c2e8",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "1109946d-0650-4373-98d7-c7cbe458773d",
+      "app_name": "Managed Service",
+      "client_id": "313f147f-e2d2-4828-b87d-bdd54f05a2b6",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/313f147f-e2d2-4828-b87d-bdd54f05a2b6",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "117dcaaa-227c-4341-b878-284bd51d05e0",
+      "app_name": "OMSAuthorizationServicePROD",
+      "client_id": "caac1fdc-c871-46a2-aed8-4f1266b9d71a",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/caac1fdc-c871-46a2-aed8-4f1266b9d71a",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "11851336-1cb9-499e-a11c-19ce6fff2abc",
+      "app_name": "Azure Advanced Threat Protection",
+      "client_id": "7b7531ad-5926-4f2d-8a1d-38495ad33e17",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/7b7531ad-5926-4f2d-8a1d-38495ad33e17",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "11f10218-067e-4238-840e-03391cb794d7",
+      "app_name": "Azure SQL Database",
+      "client_id": "d70748d0-b40a-4cb9-85f4-4b04569ab344",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/d70748d0-b40a-4cb9-85f4-4b04569ab344",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "12166962-118d-4233-abaa-9eaae3acdb1b",
+      "app_name": "Windows Store for Business",
+      "client_id": "45a330b1-b1ec-4cc1-9161-9f03992aa49f",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/45a330b1-b1ec-4cc1-9161-9f03992aa49f",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "12265eb8-e602-468f-a54c-aa641b02ccb8",
+      "app_name": "Microsoft Intune SCCM Connector",
+      "client_id": "63e61dc2-f593-4a6f-92b9-92e4d2c03d4f",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/63e61dc2-f593-4a6f-92b9-92e4d2c03d4f",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "12331a5d-248f-47ab-8f52-64a4b1b76de0",
+      "app_name": "Microsoft Information Protection Sync Service",
+      "client_id": "14a8162d-7d32-4f15-a093-6d7b9c64094c",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/14a8162d-7d32-4f15-a093-6d7b9c64094c",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "125e6cef-9d5d-41ae-967e-680b3ee26f99",
+      "app_name": "Azure Compute",
+      "client_id": "8c464613-b19a-4487-966f-e6b7f03c6c0b",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/8c464613-b19a-4487-966f-e6b7f03c6c0b",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "12aca95a-9765-4aff-8f4b-f43b02b1e8d4",
+      "app_name": "Office 365 Configure",
+      "client_id": "aa9ecb1e-fd53-4aaa-a8fe-7a54de2c1334",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/aa9ecb1e-fd53-4aaa-a8fe-7a54de2c1334",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "12b98afd-5082-4099-8ebd-d10e52539b81",
+      "app_name": "ACR-Tasks-Prod",
+      "client_id": "fe137d24-e075-4854-98c0-ffaec13a223b",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/fe137d24-e075-4854-98c0-ffaec13a223b",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "1301fa45-dc82-4727-a77d-35cf658775b9",
+      "app_name": "Azure SQL Virtual Network to Network Resource Provider",
+      "client_id": "213ff806-ddd9-418a-bbe6-c9f05d0cc667",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/213ff806-ddd9-418a-bbe6-c9f05d0cc667",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "144d48e6-a51a-4774-ab55-044bc91ff758",
+      "app_name": "ConfidentialLedger",
+      "client_id": "6dece42b-57ed-402b-a409-e14abf8bee6e",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/6dece42b-57ed-402b-a409-e14abf8bee6e",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "147454e8-d10f-4d7f-b5fa-c39fa1ea6be8",
+      "app_name": "Azure Arc Data Processing Services",
+      "client_id": "12d439be-fa09-4024-ac22-1dbd6a41a4b0",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/12d439be-fa09-4024-ac22-1dbd6a41a4b0",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "148ab735-15f5-4bc7-bb80-9623ad17e1e8",
+      "app_name": "Azure Service Deploy",
+      "client_id": "3eab4d8f-de26-48e6-8499-473e8776cb6a",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/3eab4d8f-de26-48e6-8499-473e8776cb6a",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "14d92cdb-78d6-4614-bccc-8954755af5fc",
+      "app_name": "AAD Lifecycle Management",
+      "client_id": "a130b74e-043a-47de-8972-c83d76e113f5",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/a130b74e-043a-47de-8972-c83d76e113f5",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "14e3c999-0133-4b96-904d-98738b4f77a9",
+      "app_name": "StoragePool Resource Provider",
+      "client_id": "0cc545dd-3d5d-4cdb-aa33-8a36e94a947b",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/0cc545dd-3d5d-4cdb-aa33-8a36e94a947b",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "150507a5-88bb-493e-b924-9924282df8ff",
+      "app_name": "Domain Controller Services",
+      "client_id": "2565bd9d-da50-47d4-8b85-4c97f669dc36",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/2565bd9d-da50-47d4-8b85-4c97f669dc36",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "1509f67d-0751-44b1-91e1-1303ae490e7c",
+      "app_name": "Meru19 MySQL First Party App",
+      "client_id": "e6f9f783-1fdb-4755-acaf-abed6c642885",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/e6f9f783-1fdb-4755-acaf-abed6c642885",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "151ae7a3-304a-421b-b1a4-68cf2980287c",
+      "app_name": "Microsoft Intune AndroidSync",
+      "client_id": "64cf1cdf-8de9-4cae-b37d-806228be7d73",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/64cf1cdf-8de9-4cae-b37d-806228be7d73",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "15216a66-b8ab-4ba2-bd07-05105baad99f",
+      "app_name": "WindowsDefenderATP",
+      "client_id": "fc780465-2017-40d4-a0c5-307022471b92",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/fc780465-2017-40d4-a0c5-307022471b92",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "158cafeb-1da7-4180-84b3-990ea94de7a4",
+      "app_name": "Microsoft Azure Policy Insights",
+      "client_id": "c2f9b481-98af-4b99-90bb-c341008e32f5",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/c2f9b481-98af-4b99-90bb-c341008e32f5",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "1596828f-334b-4e05-b4b3-1d61ff4b69a4",
+      "app_name": "Fidalgo Dataplane Public",
+      "client_id": "c5eb760f-fe68-45c3-abd9-21fedd4839dc",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/c5eb760f-fe68-45c3-abd9-21fedd4839dc",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "15ae9bdf-d552-4958-a262-4a4d6d344770",
+      "app_name": "AzureBackup_WBCM_Service",
+      "client_id": "6e912ec0-f909-4d15-b368-7ac92ef267c9",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/6e912ec0-f909-4d15-b368-7ac92ef267c9",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "15c139c1-36f5-42fa-892e-4affa777b769",
+      "app_name": "Bing Search APIs",
+      "client_id": "3b7c4156-32ef-4e20-ab37-0e62ac8c20a8",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/3b7c4156-32ef-4e20-ab37-0e62ac8c20a8",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "1635b536-e575-4ddb-a30c-93fa8a17943c",
+      "app_name": "MicrosoftGuestConfiguration",
+      "client_id": "930444f3-b714-4967-9051-a92a7ad820d9",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/930444f3-b714-4967-9051-a92a7ad820d9",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "167c748e-699c-48b3-bb06-83aaa13179c4",
+      "app_name": "EventGrid Data API",
+      "client_id": "7c6cf22f-3383-46d0-affd-69fb7b0bc5fe",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/7c6cf22f-3383-46d0-affd-69fb7b0bc5fe",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "16813974-9bbb-48ce-98c3-cbd14f81af69",
+      "app_name": "Marketplace Caps API",
+      "client_id": "467dc93e-13c7-45c8-ac04-8ad956a973df",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/467dc93e-13c7-45c8-ac04-8ad956a973df",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "16e82312-ddad-492e-bef1-8b660d37c35a",
+      "app_name": "My Apps",
+      "client_id": "e0597f20-d4ec-4b6b-8db8-35d1c502f1a6",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/e0597f20-d4ec-4b6b-8db8-35d1c502f1a6",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "16e9c0a3-22e0-4df5-84ee-8c4fa1f8f403",
+      "app_name": "Azure Arc Data Services",
+      "client_id": "bb55177b-a7d9-4939-a257-8ab53a3b2bc6",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/bb55177b-a7d9-4939-a257-8ab53a3b2bc6",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "1708f405-d0bb-4383-ad8e-59a7da947060",
+      "app_name": "Azure Container Registry",
+      "client_id": "b6ab1b84-0f67-47f1-8a4d-3753d4836810",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/b6ab1b84-0f67-47f1-8a4d-3753d4836810",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "1766c1e3-0231-47fa-ac87-c7d62f6c1f37",
+      "app_name": "ApplianceConnectAgentToDataPlane",
+      "client_id": "200e9663-5c16-41e8-b8b6-acfe4a49def7",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/200e9663-5c16-41e8-b8b6-acfe4a49def7",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "17c014e4-8928-495e-8120-89a3ea1b3a2c",
+      "app_name": "Microsoft Azure App Service",
+      "client_id": "abfa0a7c-a6b6-4736-8310-5855508787cd",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/abfa0a7c-a6b6-4736-8310-5855508787cd",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "17fba29f-ceac-4521-add6-e44cb0b8d2bb",
+      "app_name": "DoNotDelete-DataBoxEdgeNGatewayManagedApp",
+      "client_id": "f175c195-e443-4cd4-93a4-21f73c6ce185",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/f175c195-e443-4cd4-93a4-21f73c6ce185",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "181904bc-53fb-4161-944d-a103b9d4e91c",
+      "app_name": "Intune Partner Data Delivery Service",
+      "client_id": "370b45ca-153a-430e-9ae2-1087ad1105e9",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/370b45ca-153a-430e-9ae2-1087ad1105e9",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "183023dc-acb5-42ac-956d-645cda0c57df",
+      "app_name": "Azure PHP Workloads Management",
+      "client_id": "956d0409-2046-4490-bdaf-0fc63b3a4f62",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/956d0409-2046-4490-bdaf-0fc63b3a4f62",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "184c7175-7926-405e-87fd-12c5446572d6",
+      "app_name": "Azure DevOps",
+      "client_id": "499b84ac-1321-427f-aa17-267ca6975798",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/499b84ac-1321-427f-aa17-267ca6975798",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "186dd255-7853-43be-b273-0338b659e9ae",
+      "app_name": "Zapier",
+      "client_id": "af9f339d-848c-4c00-93fe-43034189ffcd",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/af9f339d-848c-4c00-93fe-43034189ffcd",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "18a0bfab-d92e-4e47-9c97-9e31ef29bdc8",
+      "app_name": "Azure Multi-Factor Auth Connector",
+      "client_id": "8acf1ed2-bed5-4412-a054-c9ff78811725",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/8acf1ed2-bed5-4412-a054-c9ff78811725",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "18a12c5f-2b5f-4f61-af0c-30d178762901",
+      "app_name": "Office365DirectorySynchronizationService",
+      "client_id": "18af356b-c4fd-4f52-9899-d09d21397ab7",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/18af356b-c4fd-4f52-9899-d09d21397ab7",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "18abccb3-8dae-4bb4-8668-f8b7960aad0d",
+      "app_name": "Networking-MNC",
+      "client_id": "4f41779f-4019-4d62-9b3c-4702d6e5083a",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/4f41779f-4019-4d62-9b3c-4702d6e5083a",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "18d93d82-589f-4736-a22c-65d8bf13b019",
+      "app_name": "Azure Addons Application",
+      "client_id": "592b4bb6-6801-4a0c-96d2-9ba69cf6a475",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/592b4bb6-6801-4a0c-96d2-9ba69cf6a475",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "18ef7319-4736-46d7-b6d0-365d695068bf",
+      "app_name": "Azns AAD Webhook",
+      "client_id": "d3640b62-626e-4e87-8e05-f937b356c8b0",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/d3640b62-626e-4e87-8e05-f937b356c8b0",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "19040023-a54a-458f-ac0d-210c0db00d02",
+      "app_name": "Microsoft Threat Protection",
+      "client_id": "58276c5d-db80-49ee-ae0c-2d4b16a91557",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/58276c5d-db80-49ee-ae0c-2d4b16a91557",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "1909eb0f-8053-4cdc-a973-1bd5d0824e68",
+      "app_name": "Microsoft.SMIT",
+      "client_id": "2edf7523-4f38-4771-886e-fa5a73fae7ad",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/2edf7523-4f38-4771-886e-fa5a73fae7ad",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "19205acc-fcc8-44ea-855d-9dc34e532c98",
+      "app_name": "Private Mobile Network",
+      "client_id": "803b3551-2cdb-4ba9-9fa4-8204b9fef3d7",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/803b3551-2cdb-4ba9-9fa4-8204b9fef3d7",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "192261a5-c96c-4080-990e-69fc0fd57308",
+      "app_name": "Intune Grouping and Targeting Client Prod",
+      "client_id": "39e79150-e7c6-4dbf-a3b1-1cc0ac9910a9",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/39e79150-e7c6-4dbf-a3b1-1cc0ac9910a9",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "192c9ab9-612f-4797-bc01-9acd603f2c23",
+      "app_name": "Azure Credential Configuration Endpoint Service",
+      "client_id": "e540267f-73b5-427e-9afd-118164dd4fc7",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/e540267f-73b5-427e-9afd-118164dd4fc7",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "195a766d-2a06-470d-ba44-0d9f63ff0767",
+      "app_name": "workspace/computes/james2",
+      "client_id": "c89f8db6-fa91-4972-9d99-26a0395b2cfa",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/c89f8db6-fa91-4972-9d99-26a0395b2cfa",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "1965ee46-2128-4570-81b7-ddd5074f741a",
+      "app_name": "ResourceHealthRP",
+      "client_id": "8bdebf23-c0fe-4187-a378-717ad86f6a53",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/8bdebf23-c0fe-4187-a378-717ad86f6a53",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "19bf0f8c-9091-4a9b-becf-8424d005fdae",
+      "app_name": "Domain Controller Services",
+      "client_id": "d87dcbc6-a371-462e-88e3-28ad15ec4e64",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/d87dcbc6-a371-462e-88e3-28ad15ec4e64",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "19dc39de-9a6b-48b4-a9de-632369e92660",
+      "app_name": "Azure Workloads Connector Service",
+      "client_id": "ccd9bd98-a2a4-4486-893a-3c624b1b7d2d",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/ccd9bd98-a2a4-4486-893a-3c624b1b7d2d",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "19ed6e7d-143d-430b-8a5e-62dbfafb9c6f",
+      "app_name": "AD Hybrid Health",
+      "client_id": "6d9e6422-1e6b-4bdd-af4a-a81771bc4d1c",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/6d9e6422-1e6b-4bdd-af4a-a81771bc4d1c",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "1a073f1a-4cf3-4cbc-8314-50074ab21cd2",
+      "app_name": "Demeter.WorkerRole",
+      "client_id": "4c460752-8ca2-46c6-9b98-f16be385e7c4",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/4c460752-8ca2-46c6-9b98-f16be385e7c4",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "1a1a3c27-53b3-4616-a3cb-216a89d9dfef",
+      "app_name": "Azure Maps",
+      "client_id": "570cba61-83cf-4e4f-9230-589bb8bf8385",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/570cba61-83cf-4e4f-9230-589bb8bf8385",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "1a248809-f44a-42c2-9a7b-1e0ea746b456",
+      "app_name": "Windows Azure Service Management API",
+      "client_id": "7a2bd543-1a51-402b-9614-c37a8b631024",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/7a2bd543-1a51-402b-9614-c37a8b631024",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "1a3bf41b-94d2-497e-a99a-3837907cb908",
+      "app_name": "Microsoft Azure Alerts Management",
+      "client_id": "07aebf4c-ec6f-44a5-873e-97d76dc39af1",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/07aebf4c-ec6f-44a5-873e-97d76dc39af1",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "1a50fa75-e1aa-4cd2-a338-076ca53cc338",
+      "app_name": "Microsoft.IntelligentITDigitalTwin",
+      "client_id": "cd929fcb-cd60-4c6b-88ff-270a9ef90020",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/cd929fcb-cd60-4c6b-88ff-270a9ef90020",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "1a6c7cb4-1e17-4c5c-b83c-c2198d745c3a",
+      "app_name": "Azure SAP Workloads Management",
+      "client_id": "ea21b132-560f-4b0b-9876-903b6bca7b9d",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/ea21b132-560f-4b0b-9876-903b6bca7b9d",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "1a7b565e-1da2-48e4-89e3-0a317eccdc85",
+      "app_name": "Azure Managed HSM RP",
+      "client_id": "1341df96-0b28-43da-ba24-7a6ce39be816",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/1341df96-0b28-43da-ba24-7a6ce39be816",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "1a85769e-5177-4480-9af9-caa1acd6dfe1",
+      "app_name": "Microsoft Device Management Checkin",
+      "client_id": "fec8215c-3122-443a-857e-715979944531",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/fec8215c-3122-443a-857e-715979944531",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "1a8711e8-b364-4132-a5c2-aa44e329d2ac",
+      "app_name": "Microsoft Graph",
+      "client_id": "753654f2-a6d0-40b4-8123-fdc71cbea1a0",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/753654f2-a6d0-40b4-8123-fdc71cbea1a0",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "1ac07ebf-1efc-4c08-b953-12269ee02b3d",
+      "app_name": "Pciroot0x0",
+      "client_id": "2204ea4e-dc6c-419d-b351-985126ace9e7",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/2204ea4e-dc6c-419d-b351-985126ace9e7",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "1ac64aaa-64da-414b-8e1a-f2dada090c78",
+      "app_name": "CosmosDBMongoClusterPrivateEndpoint",
+      "client_id": "e95a6071-4f90-4971-84e2-492d9323345b",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/e95a6071-4f90-4971-84e2-492d9323345b",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "1b1a80ac-c82c-4a03-8502-d07cbded1624",
+      "app_name": "CABProvisioning",
+      "client_id": "5da7367f-09c8-493e-8fd4-638089cddec3",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/5da7367f-09c8-493e-8fd4-638089cddec3",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "1b2568e6-1488-4843-a3ad-bf1a3c792f9f",
+      "app_name": "Azure Machine Learning Services",
+      "client_id": "b81589da-26c9-4b42-abdc-cbc98c0feecc",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/b81589da-26c9-4b42-abdc-cbc98c0feecc",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "1b4547b4-81bc-4b0b-9e6f-bedc2de6855a",
+      "app_name": "Microsoft Cognitive Services",
+      "client_id": "7ebb0a2d-2cbb-4ccf-985b-94b47ba87d8d",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/7ebb0a2d-2cbb-4ccf-985b-94b47ba87d8d",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "1b6c9d22-40bd-4f07-b42c-a93616eae8d6",
+      "app_name": "Substrate Instant Revocation Pipeline",
+      "client_id": "32f22cfe-be6b-4935-b49e-df2b538ec301",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/32f22cfe-be6b-4935-b49e-df2b538ec301",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "1b808f55-ec34-4559-8566-3a7b8e0d4125",
+      "app_name": "AML Inferencing Frontdoor",
+      "client_id": "20437225-bfe6-4643-b582-f01972f7818d",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/20437225-bfe6-4643-b582-f01972f7818d",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "1b824f88-2188-47ab-80e3-c07aed0f5266",
+      "app_name": "Intune CMDeviceService",
+      "client_id": "14452459-6fa6-4ec0-bc50-1528a1a06bf0",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/14452459-6fa6-4ec0-bc50-1528a1a06bf0",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "1ba77b0d-f6c3-40b0-adb4-3b38accd8684",
+      "app_name": "Azure Monitor for SAP Solutions",
+      "client_id": "39495caf-cc21-4d03-b6b0-8c4a973cf213",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/39495caf-cc21-4d03-b6b0-8c4a973cf213",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "1bc3ef9e-5fba-4539-a5ef-e293938edfe8",
+      "app_name": "admin",
+      "client_id": "ae3dca17-184a-4da6-92c6-a0567df39576",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/ae3dca17-184a-4da6-92c6-a0567df39576",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "1bd67629-99c0-42cd-a839-ca6880103f53",
+      "app_name": "Azure Spring Cloud Service Runtime Auth",
+      "client_id": "c9d55b2b-ebfd-49af-9118-ac09f2017662",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/c9d55b2b-ebfd-49af-9118-ac09f2017662",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "1be6c4b8-64a9-43c3-8784-1d752a861409",
+      "app_name": "Microsoft Graph Connectors Core",
+      "client_id": "f8f7a2aa-e116-4ba6-8aea-ca162cfa310d",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/f8f7a2aa-e116-4ba6-8aea-ca162cfa310d",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "1c1fe189-4ac5-482f-bc1e-a6bab506256c",
+      "app_name": "Azure Machine Learning Singularity",
+      "client_id": "5f7b0235-8f09-4067-a438-d1c3f6db0c9c",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/5f7b0235-8f09-4067-a438-d1c3f6db0c9c",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "1c2aa31b-78b9-4030-afe4-d18c6ce6efd9",
+      "app_name": "Marketplace SaaS v2",
+      "client_id": "5b712e99-51a3-41ce-86ff-046e0081c5c0",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/5b712e99-51a3-41ce-86ff-046e0081c5c0",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "1c2e1268-9567-4dea-8dc3-3a7c98d7b644",
+      "app_name": "AzureAutomation",
+      "client_id": "fc75330b-179d-49af-87dd-3b1acf6827fa",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/fc75330b-179d-49af-87dd-3b1acf6827fa",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "1c414298-7fb7-4787-80e3-0eea35e54e38",
+      "app_name": "Groupies Web Service",
+      "client_id": "d2a8a553-eba5-4225-b783-72571c944158",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/d2a8a553-eba5-4225-b783-72571c944158",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "1c4d53eb-dd75-45a7-9a6c-4b0a005f1b6a",
+      "app_name": "asmcontainerimagescanner",
+      "client_id": "41d4ae65-78f9-4ee3-b7bb-0b5f25e77622",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/41d4ae65-78f9-4ee3-b7bb-0b5f25e77622",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "1c669968-ea29-45cc-8db4-a4b478c7d452",
+      "app_name": "AzureBackupReporting",
+      "client_id": "3b2fa68d-a091-48c9-95be-88d572e08fb7",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/3b2fa68d-a091-48c9-95be-88d572e08fb7",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "1c80fc5d-395d-4e7a-88b4-9664b92da891",
+      "app_name": "AzNet Security Guard",
+      "client_id": "1e0bfe93-1b16-4ca8-b161-8dab8d5a824a",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/1e0bfe93-1b16-4ca8-b161-8dab8d5a824a",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "1c911f81-7dc3-47d6-a2a2-f5c069133659",
+      "app_name": "Meru19 MySQL First Party App",
+      "client_id": "678ae231-c753-4236-9c87-1a3c7134bd2e",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/678ae231-c753-4236-9c87-1a3c7134bd2e",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "1ca4b65a-ae47-4678-91b9-1e4273ff1fdd",
+      "app_name": "Azure Reserved Instance Application",
+      "client_id": "dca290e5-ba91-45a1-9517-2d3833735e49",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/dca290e5-ba91-45a1-9517-2d3833735e49",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "1cd58fd1-3897-4aae-9c01-0dd134807068",
+      "app_name": "Microsoft_Azure_Support",
+      "client_id": "75b368b5-b401-4efb-8bf7-ebfad200d084",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/75b368b5-b401-4efb-8bf7-ebfad200d084",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "1ced5899-0a72-40c6-864f-6d15098d840c",
+      "app_name": "Azure Maps Resource Provider",
+      "client_id": "daa3c97a-1c39-40d8-af37-d78da23a29ae",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/daa3c97a-1c39-40d8-af37-d78da23a29ae",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "1d06bdfc-c2f9-4296-9804-4ec751c38cb5",
+      "app_name": "Microsoft.SecurityDevOps Resource Provider",
+      "client_id": "f1450a30-6e97-46d2-ab71-21d049756bf4",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/f1450a30-6e97-46d2-ab71-21d049756bf4",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "1d0bbfa2-0c91-45f9-9ba9-3b3e2dc7c389",
+      "app_name": "Microsoft Service Trust",
+      "client_id": "d6fdaa33-e821-4211-83d0-cf74736489e1",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/d6fdaa33-e821-4211-83d0-cf74736489e1",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "1d0c7ce6-5684-46bf-bb35-1eb1d66ce7e1",
+      "app_name": "ConnectedClusterIdentityForHIS",
+      "client_id": "b318191c-e36b-481a-9262-029e3f0c0cda",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/b318191c-e36b-481a-9262-029e3f0c0cda",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "1d0f5e8a-c45b-44df-b426-def3f2ed4b0c",
+      "app_name": "Azure Cost Management Scheduled Actions",
+      "client_id": "55c883d7-d7de-4335-9b0b-b015a6a43ed1",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/55c883d7-d7de-4335-9b0b-b015a6a43ed1",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "1d5317a4-1be3-446f-ab42-abc9cadfd2dd",
+      "app_name": "swissfranc",
+      "client_id": "d472e698-1734-435a-a3b8-1c48bf7f76ca",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/d472e698-1734-435a-a3b8-1c48bf7f76ca",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "1d718a9d-062a-4512-9a55-1920eba4da92",
+      "app_name": "Azure Windows VM Sign-In",
+      "client_id": "c68ad5da-a188-4d41-befa-093ee0f4131f",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/c68ad5da-a188-4d41-befa-093ee0f4131f",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "1da9fa0f-265e-4467-8de2-84f386718907",
+      "app_name": "ProductsLifecycleApp",
+      "client_id": "f5c19bb6-0624-4fa3-99d3-57bb097bb49a",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/f5c19bb6-0624-4fa3-99d3-57bb097bb49a",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "1dd0b77d-2e26-46f0-99dc-95c0ec2841f2",
+      "app_name": "Microsoft.SMIT",
+      "client_id": "38daa0b3-5999-4701-8e28-e4c170d82d3f",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/38daa0b3-5999-4701-8e28-e4c170d82d3f",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "1debb35e-f917-4bff-9549-0c3dd0e5bb96",
+      "app_name": "Enterprise File Sync Admin Service",
+      "client_id": "c03594ff-1168-40fb-aef7-eb9f1edf7278",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/c03594ff-1168-40fb-aef7-eb9f1edf7278",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "1e77d72e-5382-4e9f-8b86-f2c3605a784f",
+      "app_name": "Microsoft Device Management EMM API",
+      "client_id": "8ae6a0b1-a07f-4ec9-927a-afb8d39da81c",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/8ae6a0b1-a07f-4ec9-927a-afb8d39da81c",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "1ea745f5-018a-4724-ab5b-aa81136a3c84",
+      "app_name": "Hyper-V Recovery Manager",
+      "client_id": "b8340c3b-9267-498f-b21a-15d5547fd85e",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/b8340c3b-9267-498f-b21a-15d5547fd85e",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "1f4bc0d4-69df-41ac-b8c3-3b01473be40e",
+      "app_name": "Compute Recommendation Service",
+      "client_id": "b9a92e36-2cf8-4f4e-bcb3-9d99e00e14ab",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/b9a92e36-2cf8-4f4e-bcb3-9d99e00e14ab",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "1f50202c-5faa-4d57-b8ee-96f71ccf7044",
+      "app_name": "Azure Kubernetes Service AAD Server",
+      "client_id": "533a6461-763b-4902-a5c9-32275d2a5b31",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/533a6461-763b-4902-a5c9-32275d2a5b31",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "1f9a485b-059f-4070-aea1-2edcaedba745",
+      "app_name": "Azure Spring Cloud Marketplace Integration",
+      "client_id": "797c65e7-17ef-4b82-bc08-57887cab8007",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/797c65e7-17ef-4b82-bc08-57887cab8007",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "1fb33ca4-62cd-436a-a203-ec72f1d8769b",
+      "app_name": "MicrosoftGuestConfiguration",
+      "client_id": "70a4bce2-9d62-473c-a178-ef6714743a5b",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/70a4bce2-9d62-473c-a178-ef6714743a5b",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "1fc5e612-9ba8-4804-99a1-659ef14f62f8",
+      "app_name": "Service Encryption",
+      "client_id": "d77df0a0-c33b-4ed1-b29b-d4659f4301b0",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/d77df0a0-c33b-4ed1-b29b-d4659f4301b0",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "1fda397d-b3de-48c0-be9f-b1958deb6e9f",
+      "app_name": "Azure Management Groups",
+      "client_id": "362b5d12-879f-413d-bb68-26ec19b6eae4",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/362b5d12-879f-413d-bb68-26ec19b6eae4",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "1fe3ee64-ac63-4806-ba57-1a9d8f7bc7a2",
+      "app_name": "ClusterConfigToAKS",
+      "client_id": "580aecea-b17e-49dd-935a-16e09cdb5af6",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/580aecea-b17e-49dd-935a-16e09cdb5af6",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "1ff2da31-08dd-42c7-91bc-da5818fc056d",
+      "app_name": "Office 365 Exchange Online",
+      "client_id": "00000002-0000-0ff1-ce00-000000000000",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/00000002-0000-0ff1-ce00-000000000000",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "200347dc-b577-40bd-909b-27e7569915b9",
+      "app_name": "CCM TAGS",
+      "client_id": "cd3c7949-3a17-41bc-8069-825fc5af5dd7",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/cd3c7949-3a17-41bc-8069-825fc5af5dd7",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "2016c6f6-9922-4c6a-a2ad-faed2b6e4462",
+      "app_name": "Microsoft Service Trust",
+      "client_id": "cc888415-eaa0-4d15-b3e8-0a575bf3c121",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/cc888415-eaa0-4d15-b3e8-0a575bf3c121",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "20959602-ee99-41bb-be9c-c61b0518b684",
+      "app_name": "AzureUpdateCenter",
+      "client_id": "07f851e8-2423-4e3d-aa45-50dff77f4f45",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/07f851e8-2423-4e3d-aa45-50dff77f4f45",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "20c90825-f736-4907-8b74-236009605935",
+      "app_name": "Microsoft People Cards Service",
+      "client_id": "394866fc-eedb-4f01-8536-3ff84b16be2a",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/394866fc-eedb-4f01-8536-3ff84b16be2a",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "211c9b24-ca6b-45ef-a258-22b6efaab46c",
+      "app_name": "AzureSupportCenter",
+      "client_id": "37182072-3c9c-4f6a-a4b3-b3f91cacffce",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/37182072-3c9c-4f6a-a4b3-b3f91cacffce",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "2151b1c4-57a4-42df-99a5-9a41285a1c6d",
+      "app_name": "Microsoft Graph",
+      "client_id": "5c2bbe19-6aca-4300-ab77-69c3aedb1353",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/5c2bbe19-6aca-4300-ab77-69c3aedb1353",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "216d7e83-1b39-4b2c-aadf-c0392be0afe1",
+      "app_name": "AzureBackup_WBCM_Service",
+      "client_id": "c505e273-0ba0-47e7-a0bd-f48042b4524d",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/c505e273-0ba0-47e7-a0bd-f48042b4524d",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "216df1b0-f177-4b35-ab03-9a53de2af1a6",
+      "app_name": "Azure Container Scale Sets - CS2",
+      "client_id": "9e7be1bc-559e-4294-9bf6-20b46a7393f5",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/9e7be1bc-559e-4294-9bf6-20b46a7393f5",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "2175a73a-995d-4428-b20b-aa512fa3d395",
+      "app_name": "VPN Server",
+      "client_id": "1e2b0502-7759-4900-8c99-3b47b802691f",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/1e2b0502-7759-4900-8c99-3b47b802691f",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "21825fbd-49dd-4652-93a4-041cc2cf4a64",
+      "app_name": "Microsoft Graph Change Tracking",
+      "client_id": "656a86c3-8f37-41d8-a91c-7ed124dd9889",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/656a86c3-8f37-41d8-a91c-7ed124dd9889",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "21ac617f-f786-4199-9ce6-6f48b6bd7c49",
+      "app_name": "IDML Graph Resolver Service and CAD",
+      "client_id": "d70b4dc2-94dc-419c-9074-3cefdbfc8359",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/d70b4dc2-94dc-419c-9074-3cefdbfc8359",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "221a066c-291f-43fd-a883-0eeb918233ce",
+      "app_name": "Azure Advisor",
+      "client_id": "dc549daa-2578-4a85-afcf-4790f00ad613",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/dc549daa-2578-4a85-afcf-4790f00ad613",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "22aba6e1-fdcc-4076-9765-0e476d4443eb",
+      "app_name": "Azure Region Move Orchestrator Application",
+      "client_id": "f36beba1-89a8-4f71-b9ce-6a125e61cb24",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/f36beba1-89a8-4f71-b9ce-6a125e61cb24",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "22da7427-876d-48b9-a8ce-d837672b97ee",
+      "app_name": "Microsoft Intune Service Discovery",
+      "client_id": "41ad0c7e-911e-4564-8e1c-13e78c586452",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/41ad0c7e-911e-4564-8e1c-13e78c586452",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "231b486e-9896-4e82-8955-a4df7f259d07",
+      "app_name": "Marketplace SaaS v2",
+      "client_id": "267dd9f8-59ea-4f59-8d54-4cb3a97a3769",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/267dd9f8-59ea-4f59-8d54-4cb3a97a3769",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "2330a9d3-230f-4003-857e-d6cad977dc00",
+      "app_name": "AzureDnsFrontendApp",
+      "client_id": "a0be0c72-870e-46f0-9c49-c98333a996f7",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/a0be0c72-870e-46f0-9c49-c98333a996f7",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "234dae6f-9fa1-41b0-bec0-d3100dbe9d42",
+      "app_name": "ProductsLifecycleApp",
+      "client_id": "c09dc6d6-3bff-482b-8e40-68b3ad65f3fa",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/c09dc6d6-3bff-482b-8e40-68b3ad65f3fa",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "234ebb5a-f6ba-4325-9094-37e9ec17cd07",
+      "app_name": "IAMTenantCrawler",
+      "client_id": "66244124-575c-4284-92bc-fdd00e669cea",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/66244124-575c-4284-92bc-fdd00e669cea",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "2367b8ce-6b70-49c8-a262-d447705ab934",
+      "app_name": "Microsoft Device Management Checkin",
+      "client_id": "68ae8a96-8e10-4153-9005-8b2d8f6b0024",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/68ae8a96-8e10-4153-9005-8b2d8f6b0024",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "23c294fe-6ca3-481e-a001-a55057529f24",
+      "app_name": "Azure HDInsight Cluster API",
+      "client_id": "46270623-7eba-43d3-a74a-44762023690c",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/46270623-7eba-43d3-a74a-44762023690c",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "23c539ad-e070-4c03-bcf2-d129932a0688",
+      "app_name": "Domain Controller Services",
+      "client_id": "0a747e75-6b9d-464b-baa3-b22723693fce",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/0a747e75-6b9d-464b-baa3-b22723693fce",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "23ec3e76-2677-4b02-a37f-3229dc192bbf",
+      "app_name": "Cortana at Work Service",
+      "client_id": "a966abdb-6cf3-4e02-9553-e3d68dfd7931",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/a966abdb-6cf3-4e02-9553-e3d68dfd7931",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "24297649-ae52-4608-9a5f-6d6e325f092b",
+      "app_name": "Azure Compute",
+      "client_id": "579d9c9d-4c83-4efc-8124-7eba65ed3356",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/579d9c9d-4c83-4efc-8124-7eba65ed3356",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "246d3d65-2c6b-4efb-a836-a7e79dd7926d",
+      "app_name": "NFV Resource Provider",
+      "client_id": "05c52e4f-b783-4f92-ae33-20edf6593785",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/05c52e4f-b783-4f92-ae33-20edf6593785",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "249c939d-bd00-44dc-99fc-97a9ff022070",
+      "app_name": "Azure ESTS Service",
+      "client_id": "c3b116cb-b643-4e8a-96cf-8ba2f63e3d31",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/c3b116cb-b643-4e8a-96cf-8ba2f63e3d31",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "25144850-c6a2-4d4c-be31-a6ed64e4ebcf",
+      "app_name": "IPSubstrate",
+      "client_id": "2205fff2-3f76-4fa8-a8da-3f8e06ee4f28",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/2205fff2-3f76-4fa8-a8da-3f8e06ee4f28",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "251a1cee-72fc-4352-91bd-1be3b1d7288d",
+      "app_name": "GatewayRP",
+      "client_id": "5dcb322c-3998-487c-94e4-47ab82878c02",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/5dcb322c-3998-487c-94e4-47ab82878c02",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "25285151-f49f-4ef6-a9ad-fd35ff96a487",
+      "app_name": "GatewayRP",
+      "client_id": "486c78bf-a0f7-45f1-92fd-37215929e116",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/486c78bf-a0f7-45f1-92fd-37215929e116",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "255f5299-9bcb-44e1-803a-109165fea1b9",
+      "app_name": "Dynamic Alerts",
+      "client_id": "17d8e27d-1e26-49a7-a39a-c0af2af003bf",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/17d8e27d-1e26-49a7-a39a-c0af2af003bf",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "25be28a9-31d5-41f3-b708-1c4a22bce416",
+      "app_name": "Microsoft.ConnectedVMwarevSphere Resource Provider",
+      "client_id": "5a29e8ad-977c-434a-ab55-d182f0160834",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/5a29e8ad-977c-434a-ab55-d182f0160834",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "2619b541-fa7d-4fd2-b493-07747fc7c1ea",
+      "app_name": "Azure Multi-Factor Auth Client",
+      "client_id": "981f26a1-7f43-403b-a875-f8b09b8cd720",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/981f26a1-7f43-403b-a875-f8b09b8cd720",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "2627c40e-5e31-489f-b53f-abb1df5b20a9",
+      "app_name": "IAM Supportability",
+      "client_id": "9df037cc-72cc-4a05-b281-2aa94e4440a5",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/9df037cc-72cc-4a05-b281-2aa94e4440a5",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "26291a0a-bf83-488c-845d-023f9e43808a",
+      "app_name": "Azure SQL Managed Instance to Microsoft.Network",
+      "client_id": "6e536bfd-6504-4797-81e7-04a5bf67eded",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/6e536bfd-6504-4797-81e7-04a5bf67eded",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "264388e5-cc08-4d3b-9ed2-c2c6f020eab0",
+      "app_name": "Office 365 SharePoint Online",
+      "client_id": "079467d1-6d49-45ec-9e1e-7c84aa427487",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/079467d1-6d49-45ec-9e1e-7c84aa427487",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "264d9cac-5206-4212-bc7d-5db84fdf3d66",
+      "app_name": "RPSaaS MetaRP for Wandisco.Fusion",
+      "client_id": "5c49ba46-c5d3-4c2e-ab34-70d643ed274d",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/5c49ba46-c5d3-4c2e-ab34-70d643ed274d",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "266613f3-85da-4184-b57b-6dcd2e77c8da",
+      "app_name": "Microsoft password reset service",
+      "client_id": "19d8ac77-70fa-4b8c-9137-ecba142f692b",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/19d8ac77-70fa-4b8c-9137-ecba142f692b",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "269d3034-0e06-42f1-8fb2-10dfb55de731",
+      "app_name": "Azure DNS",
+      "client_id": "19947cfd-0303-466c-ac3c-fcc19a7a1570",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/19947cfd-0303-466c-ac3c-fcc19a7a1570",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "26a831c0-4145-4a54-a814-1578f3dfa128",
+      "app_name": "OfficeClientService",
+      "client_id": "1c7e451a-3951-42ac-a8a7-44c3a80f0391",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/1c7e451a-3951-42ac-a8a7-44c3a80f0391",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "26b06514-251e-4dc1-829f-49dd4b360f37",
+      "app_name": "Substrate Instant Revocation Pipeline",
+      "client_id": "1003ced0-fe81-4133-ba28-82fef567e037",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/1003ced0-fe81-4133-ba28-82fef567e037",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "27668aab-e1d0-44d7-97a4-57ab3e4b3796",
+      "app_name": "Azure MFA StrongAuthenticationService",
+      "client_id": "10362207-5834-484b-abff-46a65a5759b6",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/10362207-5834-484b-abff-46a65a5759b6",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "2774ac7f-a1de-43fd-8198-c83d69e0939f",
+      "app_name": "Managed Service",
+      "client_id": "66c6d0d1-f2e7-4a18-97a9-ed10f3347016",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/66c6d0d1-f2e7-4a18-97a9-ed10f3347016",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "278a3ad3-1481-4b1f-be30-13f496eadaf4",
+      "app_name": "Azure Graph",
+      "client_id": "f69ca18c-b378-4276-9b81-8e948c63f01d",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/f69ca18c-b378-4276-9b81-8e948c63f01d",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "27a06199-93b9-4931-b1a2-855f2d42f2e3",
+      "app_name": "WindowsUpdate-Service",
+      "client_id": "eff9b764-c4a1-4a0c-86fd-d81c119979ed",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/eff9b764-c4a1-4a0c-86fd-d81c119979ed",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "27a88d67-ada9-4846-9b05-d8684a88e1cf",
+      "app_name": "Microsoft Graph",
+      "client_id": "00000003-0000-0000-c000-000000000000",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/00000003-0000-0000-c000-000000000000",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "2832c7ad-8883-432f-8ff1-cfc27ea644d4",
+      "app_name": "Microsoft Container Registry",
+      "client_id": "a2c52df3-cc14-4297-adc7-32eb79c9882c",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/a2c52df3-cc14-4297-adc7-32eb79c9882c",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "289be8b0-a5f3-4817-b7c0-abe8facbd321",
+      "app_name": "Microsoft.MileIQ.RESTService",
+      "client_id": "330e198b-630f-4830-a5fe-0ec92b179756",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/330e198b-630f-4830-a5fe-0ec92b179756",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "28b1e393-0816-4e94-aab3-f5a6f93a430e",
+      "app_name": "Azure Search Management",
+      "client_id": "408992c7-2af6-4ff1-92e3-65b73d2b5092",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/408992c7-2af6-4ff1-92e3-65b73d2b5092",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "291afb3d-f19e-4dee-bcc5-94d0fe7be213",
+      "app_name": "12",
+      "client_id": "bad90dcc-0470-4243-9742-bb573e59048d",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/bad90dcc-0470-4243-9742-bb573e59048d",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "2926c3e6-60ac-40e1-a9a4-9dfbc65913c5",
+      "app_name": "Microsoft Substrate Management",
+      "client_id": "4c9bf263-eba1-4516-9f87-cac1c13a5330",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/4c9bf263-eba1-4516-9f87-cac1c13a5330",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "295aee71-22e0-40bf-9359-dd425fb11591",
+      "app_name": "Default-f6h4xq6s6wcla-vm",
+      "client_id": "5aa3ab3d-48da-469b-a43f-9999b18c388d",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/5aa3ab3d-48da-469b-a43f-9999b18c388d",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "29762fcb-eaa1-40e0-b3e4-d53e604926fb",
+      "app_name": "Event Hub MSI App",
+      "client_id": "ed757aee-de1c-48d1-b21b-697259e87934",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/ed757aee-de1c-48d1-b21b-697259e87934",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "299c3b7b-1e54-4c54-ab26-208bbe666640",
+      "app_name": "Azure SQL Managed Instance to Azure AD Resource Provider",
+      "client_id": "7de090a4-0445-445a-af56-d90f5d06205e",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/7de090a4-0445-445a-af56-d90f5d06205e",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "29e375e8-3989-4476-8d2d-f935568e1b34",
+      "app_name": "Compute Recommendation Service",
+      "client_id": "e990c6fe-9073-45f4-a283-19c6c63cdd0c",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/e990c6fe-9073-45f4-a283-19c6c63cdd0c",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "2a19db6f-40e2-4349-a222-74ffad485366",
+      "app_name": "Backup Management Service",
+      "client_id": "262044b1-e2ce-469f-a196-69ab7ada62d3",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/262044b1-e2ce-469f-a196-69ab7ada62d3",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "2a209073-6a49-4f1f-b76d-040b881f1da0",
+      "app_name": "Azure Smart Alerts",
+      "client_id": "3af5a1e8-2459-45cb-8683-bcd6cccbcc13",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/3af5a1e8-2459-45cb-8683-bcd6cccbcc13",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "2a24c308-5534-428c-95aa-06c3a0be3eb7",
+      "app_name": "Lexis.com",
+      "client_id": "24d43a38-175e-414d-b343-c01d89cad783",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/24d43a38-175e-414d-b343-c01d89cad783",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "2a27dadc-e3e8-4fea-b99e-dc51818d6ee1",
+      "app_name": "Storage Resource Provider",
+      "client_id": "a6aa9161-5291-40bb-8c5c-923b567bee3b",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/a6aa9161-5291-40bb-8c5c-923b567bee3b",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "2a3d25ca-b669-40ed-97b0-28d0e1e8e6c0",
+      "app_name": "Microsoft Azure AD Identity Protection",
+      "client_id": "a3dfc3c6-2c7d-4f42-aeec-b2877f9bce97",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/a3dfc3c6-2c7d-4f42-aeec-b2877f9bce97",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "2a99a091-efb6-42a1-a432-4517a9f7f5f9",
+      "app_name": "Windows Azure Security Resource Provider",
+      "client_id": "4f4b3f31-6b86-42d7-89b5-74a14b64f415",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/4f4b3f31-6b86-42d7-89b5-74a14b64f415",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "2aadada3-6e2b-4836-bb4e-37f54aac44fb",
+      "app_name": "GitHub Actions API",
+      "client_id": "4435c199-c3da-46b9-a61d-76de3f2c9f82",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/4435c199-c3da-46b9-a61d-76de3f2c9f82",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "2abfbf51-0e94-487b-a3ae-349c1f46af71",
+      "app_name": "Azuresicks",
+      "client_id": "9eed7ef2-ace8-4c4c-b32a-07bbb6f257ff",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/9eed7ef2-ace8-4c4c-b32a-07bbb6f257ff",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "2ad2ec5e-141d-4a17-b6d9-a9671b6a4c55",
+      "app_name": "Office365 Shell WCSS-Server Default",
+      "client_id": "a68e1e61-ad4f-45b6-897d-0a1ea8786345",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/a68e1e61-ad4f-45b6-897d-0a1ea8786345",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "2ae24700-c95d-471a-aa23-dd4a3d5bbb33",
+      "app_name": "workspace",
+      "client_id": "e0a4a73d-a887-4cca-9902-06df55e0e325",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/e0a4a73d-a887-4cca-9902-06df55e0e325",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "2b23f240-e6d8-45aa-8d4b-83ccafbb74fc",
+      "app_name": "Microsoft.ExtensibleRealUserMonitoring",
+      "client_id": "43a7aab6-e774-4cbc-b184-1182c89ea556",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/43a7aab6-e774-4cbc-b184-1182c89ea556",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "2bdf3830-435d-492d-a46a-cb0ae219a424",
+      "app_name": "Azure Container Scale Sets - CS2",
+      "client_id": "971e5d8f-2462-4f22-b16d-0428ccdf17ce",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/971e5d8f-2462-4f22-b16d-0428ccdf17ce",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "2c0b51a2-a004-4abe-8754-6f8d893f105f",
+      "app_name": "businessaccess",
+      "client_id": "bb513511-a190-47cc-8f2a-299d876e4e49",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/bb513511-a190-47cc-8f2a-299d876e4e49",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "2c0e69d9-6b4d-4239-ad4f-11b61b22d534",
+      "app_name": "Office365 Shell SS-Server",
+      "client_id": "e8bdeda8-b4a3-4eed-b307-5e2456238a77",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/e8bdeda8-b4a3-4eed-b307-5e2456238a77",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "2c5d9fbb-6c85-4203-a386-88953c81087e",
+      "app_name": "Microsoft Office 365 Portal",
+      "client_id": "e9874966-7dd2-4ad2-928c-c518490bb5d3",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/e9874966-7dd2-4ad2-928c-c518490bb5d3",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "2c6e4dd9-a4b0-4d80-ae64-c7431fb7467f",
+      "app_name": "Azure Machine Learning Services Asset Notification",
+      "client_id": "818a8c03-18ff-4723-9fd5-11104505a5c5",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/818a8c03-18ff-4723-9fd5-11104505a5c5",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "2ca64f19-a09e-444d-b858-51d7db6a2f7b",
+      "app_name": "Linkedin",
+      "client_id": "3a28f479-c904-46e0-93a2-08bbc66fd993",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/3a28f479-c904-46e0-93a2-08bbc66fd993",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "2cc16d9b-6f77-4ec0-a9f2-9cde3b8de4c6",
+      "app_name": "MDATPNetworkScanAgent",
+      "client_id": "8da6c3c3-2415-4e89-b5a6-d82078aff81e",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/8da6c3c3-2415-4e89-b5a6-d82078aff81e",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "2cdd7ec1-5a21-42fd-9350-6aab10542d0b",
+      "app_name": "Azure Cognitive Search",
+      "client_id": "45ccef87-78d2-4ca1-ad79-d8ccf009c1de",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/45ccef87-78d2-4ca1-ad79-d8ccf009c1de",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "2cdd9734-654c-4776-a237-64ef487bbc68",
+      "app_name": "Azure Guest Container Update Manager",
+      "client_id": "60e01ed1-d628-4c46-9031-44ac8b95ccc9",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/60e01ed1-d628-4c46-9031-44ac8b95ccc9",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "2cf7ac9d-d1b6-4b99-91e5-97644ee6a088",
+      "app_name": "Azns AAD Webhook",
+      "client_id": "461e8683-5575-4561-ac7f-899cc907d62a",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/461e8683-5575-4561-ac7f-899cc907d62a",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "2d0abee7-67e1-4cf9-b88f-d7d23d300f0e",
+      "app_name": "Hyper-V Recovery Manager",
+      "client_id": "74e1eeb9-5a7c-41ae-9e74-b793855f85e1",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/74e1eeb9-5a7c-41ae-9e74-b793855f85e1",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "2d0d7531-3a8a-4cc6-bc56-8891754bd8e0",
+      "app_name": "Liftr Datadog RPaaS",
+      "client_id": "00514e87-7f17-4c05-b91b-90fe133e849f",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/00514e87-7f17-4c05-b91b-90fe133e849f",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "2d290efd-ef67-4501-85fd-35951737d279",
+      "app_name": "Azure Compute",
+      "client_id": "95253ab7-71d6-4e08-a31a-f829cf831b47",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/95253ab7-71d6-4e08-a31a-f829cf831b47",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "2d2b442b-9015-4d17-9884-93ff9c52ce8b",
+      "app_name": "Quickbooks Other Intuit Services TurboTax",
+      "client_id": "d5335b4f-2182-4170-938a-c47176faa222",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/d5335b4f-2182-4170-938a-c47176faa222",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "2d5025a7-a7a4-4c9f-9e18-bd3b52154402",
+      "app_name": "Autonomous Development Platform",
+      "client_id": "f2d395a2-78c8-4670-9e5d-bdf04d6c4b54",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/f2d395a2-78c8-4670-9e5d-bdf04d6c4b54",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "2d94c8ed-9ca1-45bf-9f1a-f7231af5150e",
+      "app_name": "Liftr-DT-FPA-ARM-AME",
+      "client_id": "ac2bca53-3965-411c-a3d3-cf0d432a275f",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/ac2bca53-3965-411c-a3d3-cf0d432a275f",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "2da5144c-4423-485e-961c-df6b63659ad4",
+      "app_name": "Microsoft Monitoring Account Management",
+      "client_id": "af53b171-08d6-464a-8663-e40a5c44eafa",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/af53b171-08d6-464a-8663-e40a5c44eafa",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "2df4cf4d-3549-4311-9365-ebc1c93f24b6",
+      "app_name": "ViewPoint",
+      "client_id": "4f867550-58ec-4344-9c2e-d5e66c483aac",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/4f867550-58ec-4344-9c2e-d5e66c483aac",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "2e004ba9-e8c9-4058-9517-fbc0b8da6a36",
+      "app_name": "Azure Edge Zones storage backend",
+      "client_id": "05d97c70-cb7c-4e66-8138-d5ca7c59d206",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/05d97c70-cb7c-4e66-8138-d5ca7c59d206",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "2e1d0592-fb66-4d0e-835f-854bbc69d83b",
+      "app_name": "Azure AD Identity Governance - Directory Management",
+      "client_id": "f6d351d9-3030-4a3e-9288-1a44fce54dcd",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/f6d351d9-3030-4a3e-9288-1a44fce54dcd",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "2e7caee3-a90f-4c2e-8bc6-fe4dd333a104",
+      "app_name": "K8 Bridge",
+      "client_id": "319f651f-7ddb-4fc6-9857-7aef9250bd05",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/319f651f-7ddb-4fc6-9857-7aef9250bd05",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "2e8dbdba-1f00-473f-b643-669b921cb3d3",
+      "app_name": "Azure Data Warehouse Polybase",
+      "client_id": "7b952e04-3f7a-4fd3-b839-03ffd2ecb1bf",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/7b952e04-3f7a-4fd3-b839-03ffd2ecb1bf",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "2e9d5459-4a06-4ccb-9d79-e4f594f6e881",
+      "app_name": "AAD Request Verification Service - PROD",
+      "client_id": "532932c3-2cda-44f3-98e1-d49941f497f6",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/532932c3-2cda-44f3-98e1-d49941f497f6",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "2ea3a9c8-18c5-4370-8fa1-25a6b6fdd584",
+      "app_name": "Azure Management Groups",
+      "client_id": "f2c304cf-8e7e-4c3f-8164-16299ad9d272",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/f2c304cf-8e7e-4c3f-8164-16299ad9d272",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "2ebdf722-2eaa-4bd1-9c43-69fadc3c7f8c",
+      "app_name": "Application Assessment",
+      "client_id": "32abb148-9710-4bc5-a650-be0228733979",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/32abb148-9710-4bc5-a650-be0228733979",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "2ec986fd-70c2-4a9e-9287-534e051ab2c7",
+      "app_name": "M365 Admin Services",
+      "client_id": "6b91db1b-f05b-405a-a0b2-e3f60b28d645",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/6b91db1b-f05b-405a-a0b2-e3f60b28d645",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "2ecb9ea4-8394-4b3d-9ef8-3046e2ec0c8b",
+      "app_name": "EventGrid Data API",
+      "client_id": "be71ee66-1a3e-4dbc-b65d-81d0e935a98e",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/be71ee66-1a3e-4dbc-b65d-81d0e935a98e",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "2eeefab8-e363-45b3-8d00-03d579f990c5",
+      "app_name": "Microsoft Intune IW Service",
+      "client_id": "855b46b2-2c30-4810-96a3-2950e49fd270",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/855b46b2-2c30-4810-96a3-2950e49fd270",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "2ef16743-c7e7-4bb8-b592-577e18448757",
+      "app_name": "Azure Key Vault Managed HSM Key Governance Service",
+      "client_id": "658bc1d0-03a3-4a8a-9899-fbe0e28e0a0f",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/658bc1d0-03a3-4a8a-9899-fbe0e28e0a0f",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "2f46f9d4-fbee-4493-b35a-8ffb70b2371c",
+      "app_name": "Microsoft Mixed Reality",
+      "client_id": "4450615f-ed28-4751-9801-e44ae4761aa6",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/4450615f-ed28-4751-9801-e44ae4761aa6",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "2f5052ad-7f7b-4968-b0ad-938de2aec209",
+      "app_name": "ADP",
+      "client_id": "ffaed797-2d95-47e8-adb4-7b09bd456e3a",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/ffaed797-2d95-47e8-adb4-7b09bd456e3a",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "2f7a8fe6-d467-40dc-baaa-869fdbf0d3ef",
+      "app_name": "console-m365d",
+      "client_id": "b9a35640-8443-47f9-a132-5f2116a926fa",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/b9a35640-8443-47f9-a132-5f2116a926fa",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "2f817854-f2e4-43c0-95a3-eb210d543aa1",
+      "app_name": "Billing RP",
+      "client_id": "80dbdb39-4f33-4799-8b6f-711b5e3e61b6",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/80dbdb39-4f33-4799-8b6f-711b5e3e61b6",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "2ff0e74c-1030-4feb-8120-bc48145a0c04",
+      "app_name": "azscsp-1688038210495",
+      "client_id": "25361c9b-387e-4173-8652-002ef4d0bff0",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/25361c9b-387e-4173-8652-002ef4d0bff0",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "2ff1563e-0b61-453f-8f0e-1df4141c453d",
+      "app_name": "Microsoft Visual Studio Services API",
+      "client_id": "c94c3dd8-3365-4a40-9c14-26cf4d62352d",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/c94c3dd8-3365-4a40-9c14-26cf4d62352d",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "301cf706-3608-4f55-a1d1-0933e5d179dc",
+      "app_name": "Azure Machine Learning Services Asset Notification",
+      "client_id": "8bf357d0-461c-41c2-a6bc-56fcaf027fe2",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/8bf357d0-461c-41c2-a6bc-56fcaf027fe2",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "30b47c74-1097-4adc-8730-715b7389fd51",
+      "app_name": "OMSAuthorizationServicePROD",
+      "client_id": "696d3ca3-408c-4487-9e3d-885d242a479b",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/696d3ca3-408c-4487-9e3d-885d242a479b",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "30c3b959-0fe8-41e1-9ad3-44e7f1009a5d",
+      "app_name": "Vault",
+      "client_id": "994e04e6-df11-4792-925e-1c199642f93f",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/994e04e6-df11-4792-925e-1c199642f93f",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "30d88658-0fb7-49c9-b3f3-2c81ede7aa1d",
+      "app_name": "Azure SQL Database",
+      "client_id": "cba2561d-6f26-4347-a7f6-42ee7e36dc90",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/cba2561d-6f26-4347-a7f6-42ee7e36dc90",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "310a6222-5927-4449-9c80-1ed548e50b83",
+      "app_name": "Hybrid Connectivity RP",
+      "client_id": "e18cedde-9458-482f-9dd1-558c597ac42e",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/e18cedde-9458-482f-9dd1-558c597ac42e",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "310b5505-fda0-43e5-8366-091beb14f934",
+      "app_name": "O365 Demeter",
+      "client_id": "d3bb437f-d2bd-4e20-8c3a-a84c806b1911",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/d3bb437f-d2bd-4e20-8c3a-a84c806b1911",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "314c9315-ed50-4a87-b737-a49d2d2bfb5b",
+      "app_name": "Azure AD Application Proxy",
+      "client_id": "0ad7573b-ebb4-4b6f-9f59-e9641488f437",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/0ad7573b-ebb4-4b6f-9f59-e9641488f437",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "318e07c1-da91-4480-8a3f-9f75b32c9deb",
+      "app_name": "Audit GraphAPI Application",
+      "client_id": "4f8a3af9-d3da-4531-94aa-124e9794cddb",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/4f8a3af9-d3da-4531-94aa-124e9794cddb",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "31e1a4d8-6608-4220-a370-d9a526387c67",
+      "app_name": "Log Analytics API",
+      "client_id": "ca7f3f0b-7d91-482c-8e09-c5d840d0eac5",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/ca7f3f0b-7d91-482c-8e09-c5d840d0eac5",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "31e2c8a8-3f17-4b70-a520-c176dd5c5f7b",
+      "app_name": "Microsoft Azure Log Search Alerts",
+      "client_id": "d54c0091-2dcc-4c92-8c0f-86e163445407",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/d54c0091-2dcc-4c92-8c0f-86e163445407",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "320403c7-26f1-4903-8000-b5862ed87a63",
+      "app_name": "Microsoft.CustomProviders RP",
+      "client_id": "e86d396c-30b5-45cf-a2df-4815424d1903",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/e86d396c-30b5-45cf-a2df-4815424d1903",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "32249ff5-6965-4def-8d72-e25b1f0bea4e",
+      "app_name": "Azure Backup NRP Application",
+      "client_id": "48c0cc08-8a2f-4349-886d-bafe0e26005e",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/48c0cc08-8a2f-4349-886d-bafe0e26005e",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "323164c2-00ff-44a0-8fe5-74ddc7a74b3d",
+      "app_name": "Office 365 Configure",
+      "client_id": "ba277803-fbdf-4844-b406-a3f904265656",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/ba277803-fbdf-4844-b406-a3f904265656",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "323af725-4808-4898-976b-9732fb91afea",
+      "app_name": "Azure Spring Cloud Resource Provider",
+      "client_id": "c3394b3d-491c-4db3-8b22-7dfad6ac50f6",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/c3394b3d-491c-4db3-8b22-7dfad6ac50f6",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "325584a5-724a-4ba9-b17c-6991a2174855",
+      "app_name": "Intuit Online Payroll",
+      "client_id": "958d2f19-e453-47d8-bd89-7f6ed9f61880",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/958d2f19-e453-47d8-bd89-7f6ed9f61880",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "3261b2a9-5ea7-49af-9442-dd7799c333b9",
+      "app_name": "Microsoft Azure Container Apps - Data Plane",
+      "client_id": "d3d2296f-425b-4ae4-9b59-62ec0468836b",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/d3d2296f-425b-4ae4-9b59-62ec0468836b",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "32881ee0-6d67-40c2-a566-31edf752d833",
+      "app_name": "Centralized Deployment",
+      "client_id": "4b7b5809-5309-4f44-92a2-6c349093db97",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/4b7b5809-5309-4f44-92a2-6c349093db97",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "32bff6ae-9e39-4ecb-9c8b-6b358de4c8f5",
+      "app_name": "Microsoft_Azure_Support",
+      "client_id": "09a8af9b-5d87-43dd-8b6d-676f79f3614b",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/09a8af9b-5d87-43dd-8b6d-676f79f3614b",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "32c6d10a-2f0f-4d21-8ac4-c625cd658450",
+      "app_name": "Office 365 SharePoint Online",
+      "client_id": "ea379c04-926f-46d4-b3f1-3755b13b2835",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/ea379c04-926f-46d4-b3f1-3755b13b2835",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "32d986ca-e532-476c-b5f7-6c2329ad3d47",
+      "app_name": "AzureQuantum",
+      "client_id": "41d863de-8768-442a-8da1-d9a5c8588cfa",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/41d863de-8768-442a-8da1-d9a5c8588cfa",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "330fdb7b-33db-48d5-b267-c3317dbddc43",
+      "app_name": "Azure AD Identity Governance - Entitlement Management",
+      "client_id": "810dcf14-1858-4bf2-8134-4c369fa3235b",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/810dcf14-1858-4bf2-8134-4c369fa3235b",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "33565fd0-af62-4766-9c33-933294589643",
+      "app_name": "Exchange Office Graph Client for AAD - Noninteractive",
+      "client_id": "a7e9c98b-4b0a-41be-a6dc-6d40c0c8a557",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/a7e9c98b-4b0a-41be-a6dc-6d40c0c8a557",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "336d28fe-5379-43f4-8918-043b7dadb16d",
+      "app_name": "Metrics Monitor API",
+      "client_id": "8cc12e9d-91aa-4258-810a-08a8ffb680f3",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/8cc12e9d-91aa-4258-810a-08a8ffb680f3",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "33823d66-cbc9-4613-baeb-1bfcf8a74c06",
+      "app_name": "Azure Credential Configuration Endpoint Service",
+      "client_id": "6f1cd867-63f9-4edd-8f47-d0f19734b352",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/6f1cd867-63f9-4edd-8f47-d0f19734b352",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "33e95467-deff-4b61-a0be-83d601f1fb78",
+      "app_name": "MarketplaceAPI ISV",
+      "client_id": "01c46ed1-156b-4a63-8899-fb207a53d3f9",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/01c46ed1-156b-4a63-8899-fb207a53d3f9",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "3415238a-2ac3-46ae-904d-30450fdd734f",
+      "app_name": "HIS AAD Private Clouds App",
+      "client_id": "df5d4ff0-69a4-4956-a015-c5e14c62a00d",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/df5d4ff0-69a4-4956-a015-c5e14c62a00d",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "34532b88-a038-432e-a597-2a10e18764b7",
+      "app_name": "AzNet Security Guard",
+      "client_id": "367d1639-8b02-4e39-b215-ae7b79075ff2",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/367d1639-8b02-4e39-b215-ae7b79075ff2",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "34618f80-986b-462e-aea6-082b8ec152e8",
+      "app_name": "Microsoft Device Management Checkin",
+      "client_id": "ca0a114d-6fbc-46b3-90fa-2ec954794ddb",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/ca0a114d-6fbc-46b3-90fa-2ec954794ddb",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "349ea92d-b41c-4938-9e08-f33e805d8cf2",
+      "app_name": "Microsoft Office 365 Portal",
+      "client_id": "00000006-0000-0ff1-ce00-000000000000",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/00000006-0000-0ff1-ce00-000000000000",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "34f92e52-7c33-49aa-a95c-700bc316fe5b",
+      "app_name": "Azure Device Update",
+      "client_id": "7a60c6ad-c8d4-470c-aa50-f15da39a641d",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/7a60c6ad-c8d4-470c-aa50-f15da39a641d",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "3565370b-068c-4537-baa0-5aa99fd5e429",
+      "app_name": "Compute Artifacts Publishing Service",
+      "client_id": "caaee48e-caa0-47f4-9875-81eb838d38ed",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/caaee48e-caa0-47f4-9875-81eb838d38ed",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "3570f8fe-79f0-435e-a5e1-bb6e30b850d9",
+      "app_name": "Compute Usage Provider",
+      "client_id": "a303894e-f1d8-4a37-bf10-67aa654a0596",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/a303894e-f1d8-4a37-bf10-67aa654a0596",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "357ace20-210d-4114-b717-6da1e31d7b8d",
+      "app_name": "Microsoft Cloud App Security",
+      "client_id": "8446158a-a89e-4328-8465-98c82e78656a",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/8446158a-a89e-4328-8465-98c82e78656a",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "358ad374-c290-4192-bf3d-1e747dcdd8f2",
+      "app_name": "Azure Maps Resource Provider",
+      "client_id": "608f6f31-fed0-4f7b-809f-90f6c9b3de78",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/608f6f31-fed0-4f7b-809f-90f6c9b3de78",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "35dd85f8-50a2-46da-9e09-abae43d1af77",
+      "app_name": "workspace",
+      "client_id": "53ad8a64-bcd1-4c96-9cd5-45d5a891d7d2",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/53ad8a64-bcd1-4c96-9cd5-45d5a891d7d2",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "35fba203-22a3-4f15-b407-92651253bba0",
+      "app_name": "Azure Machine Learning OpenAI",
+      "client_id": "3d5fe3ec-8e44-46cd-b65b-2da429ac8cad",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/3d5fe3ec-8e44-46cd-b65b-2da429ac8cad",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "36271e13-a556-4235-ad11-734968b7349c",
+      "app_name": "Liftr-SW-FPA-WW1-AME",
+      "client_id": "1d2aa03b-849a-4fd4-8c53-a868349311ad",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/1d2aa03b-849a-4fd4-8c53-a868349311ad",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "36430e6c-51e9-4574-a3db-bef473a9fcc1",
+      "app_name": "Microsoft Partner",
+      "client_id": "b4c499bf-a977-44d6-a097-66c136f8c092",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/b4c499bf-a977-44d6-a097-66c136f8c092",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "366a9dd9-2158-45bb-b738-7b8de0c8f599",
+      "app_name": "Microsoft Mobile Application Management Backend",
+      "client_id": "354b5b6d-abd6-4736-9f51-1be80049b91f",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/354b5b6d-abd6-4736-9f51-1be80049b91f",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "369c0b2e-dc8e-4828-8056-5a7a0576fb0b",
+      "app_name": "Azure Time Series Insights",
+      "client_id": "3a881107-0ad0-4826-b288-451f829bd625",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/3a881107-0ad0-4826-b288-451f829bd625",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "36c9a385-5b1d-462b-90dd-435db774739e",
+      "app_name": "Microsoft.Azure.DomainRegistration",
+      "client_id": "e44f4544-cc6b-4aee-aa33-a491da5e4c3c",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/e44f4544-cc6b-4aee-aa33-a491da5e4c3c",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "36fa1b47-aa17-4526-98ce-4525a9def05d",
+      "app_name": "Azure Hilo cluster API access",
+      "client_id": "5ddf5f64-9135-47e8-ab25-12cf18804b0c",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/5ddf5f64-9135-47e8-ab25-12cf18804b0c",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "3705de64-6e1a-4b4e-9acd-65e054dc4e3f",
+      "app_name": "Azure AD Application Proxy",
+      "client_id": "47ee738b-3f1a-4fc7-ab11-37e4822b007e",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/47ee738b-3f1a-4fc7-ab11-37e4822b007e",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "37120dd1-e140-47ab-93bb-fb4df86ccd54",
+      "app_name": "Azure Key Vault Managed HSM",
+      "client_id": "5c1a28de-14f1-49c4-980a-f0ac20de1cfa",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/5c1a28de-14f1-49c4-980a-f0ac20de1cfa",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "3720f0f1-6326-4af5-8348-8a0bea41d64c",
+      "app_name": "Enterprise File Sync Service",
+      "client_id": "d9ea037c-d3cb-4057-a87d-1b880cbaa6ba",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/d9ea037c-d3cb-4057-a87d-1b880cbaa6ba",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "37270fae-cfa4-4f80-842b-8c628f1911c7",
+      "app_name": "Site-reco-q49-asr-automationaccount",
+      "client_id": "176f7d3e-3f2b-4a02-8fca-8ab80a0d9b22",
+      "mtls_endpoint": "https://node.sovereign.gov/api/v1/auth/176f7d3e-3f2b-4a02-8fca-8ab80a0d9b22",
+      "target_state": "LIVE"
+    },
+    {
+      "oidc_id": "374655fc-82f0-4adb-8e46-271ab556ca43",
+      "app_name": "Microsoft Substrate Management",
+      "client_id": "cdf47814-cad7-41

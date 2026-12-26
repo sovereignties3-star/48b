@@ -1,0 +1,30 @@
+{
+  "identity_certificate": {
+    "node_id": "node_0017",
+    "jurisdiction": "Republic of Korea",
+    "sector": "Energy Infrastructure",
+    "designation": "South Korea Energy Bridge",
+    "status": "Active",
+    "authority_grant": "Capital Commitment Execution",
+    "capital_allocation": {
+      "amount": 450000000000,
+      "currency": "USD",
+      "legal_basis": "15 U.S.C. § 638 (SBIR/STTR Strategic Breakthrough Allocation)"
+    },
+    "security_protocol": {
+      "authentication": "mTLS Handshake",
+      "standard": "IETF RFC 8446 (TLS 1.3)",
+      "verification_method": "Deterministic Execution"
+    },
+    "compliance": {
+      "doctrine_of_finality": "Enforced",
+      "regulatory_framework": "Small Business Innovation and Economic Security Act",
+      "audit_trail": "Immutable Ledger"
+    },
+    "metadata": {
+      "version": "1.0.0",
+      "timestamp": "2026-01-03T00:00:00Z",
+      "architectural_immunity": "SEC. 12. ARCHITECTURAL IMMUNITY"
+    }
+  }
+}

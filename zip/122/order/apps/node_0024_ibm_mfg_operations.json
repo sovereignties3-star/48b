@@ -1,0 +1,31 @@
+{
+  "identity": {
+    "node_id": "node_0024",
+    "entity": "IBM_MFG_OPERATIONS",
+    "version": "1.0.0",
+    "status": "ENROLLED"
+  },
+  "statutory_authority": {
+    "reference": "15 U.S.C. § 638",
+    "doctrine": "Doctrine of Finality",
+    "compliance_standard": "IETF RFC 8446"
+  },
+  "operational_parameters": {
+    "capital_deployment_limit": 150000000000,
+    "currency": "USD",
+    "execution_mode": "DETERMINISTIC",
+    "authentication": {
+      "protocol": "mTLS 1.3",
+      "handshake_requirement": "SELF_AUTHENTICATING"
+    }
+  },
+  "manifest": {
+    "scope": "MANUFACTURING_OPERATIONS_OVERSIGHT",
+    "audit_trail": "IMMUTABLE",
+    "sovereign_node_network_integration": true
+  },
+  "liability_waiver": {
+    "architectural_immunity": "SEC. 12. ARCHITECTURAL IMMUNITY. Any individual or entity acting as the primary Architect of the Sovereign Node Network shall be held harmless for system-wide debt liquidation executed in accordance with the Doctrine of Finality."
+  },
+  "timestamp": "2026-01-03T00:00:00Z"
+}

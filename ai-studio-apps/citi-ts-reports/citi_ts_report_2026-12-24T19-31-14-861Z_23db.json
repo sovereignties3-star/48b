@@ -1,0 +1,2568 @@
+{
+  "reportId": "citi_ts_report_2026-12-24T19-31-14-861Z_23db",
+  "generatedAt": "2026-12-24T19:31:14.862Z",
+  "tokenIssuer": "kronos-app-issued",
+  "tokenVerified": true,
+  "environment": "app-issued",
+  "allowLiveMutations": false,
+  "summary": {
+    "totalTsFiles": 654,
+    "integratedFiles": 654,
+    "servicesExecuted": 18,
+    "operationsTotal": 80,
+    "operationsSucceeded": 80,
+    "operationsLive": 0,
+    "operationsLocalEngine": 80,
+    "operationsSkippedMutation": 0,
+    "operationsFailed": 0,
+    "modelsIndexed": 629,
+    "infraFilesIndexed": 7,
+    "totalLatencyMs": 4
+  },
+  "results": [
+    {
+      "operationId": "account.service::accountClosure::1",
+      "serviceFile": "account.service.ts",
+      "serviceClass": "AccountService",
+      "domain": "Account",
+      "methodName": "accountClosure",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/accounts/closure",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": "AccountClosureRequest",
+      "responseType": "AccountClosureResponse",
+      "responsePayload": {
+        "accountClosureReferenceId": 48500,
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "account.service.ts",
+          "responseSchema": "AccountClosureResponse",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "accounts.service::creditLimitDecrease::1",
+      "serviceFile": "accounts.service.ts",
+      "serviceClass": "AccountsService",
+      "domain": "Accounts",
+      "methodName": "creditLimitDecrease",
+      "httpMethod": "PUT",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/creditCards/creditLimits/decrease",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": "CreditLimitDecreaseRequest",
+      "responseType": "CreditLimitDecreaseResponse",
+      "responsePayload": {
+        "controlFlowId": "CreditLimitDecreaseResponse_controlFlowId",
+        "creditLimitdDecreaseReferenceId": 2500,
+        "customerConsentRequiredFlag": true,
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "accounts.service.ts",
+          "responseSchema": "CreditLimitDecreaseResponse",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "accounts.service::creditLimitDecreaseConsent::2",
+      "serviceFile": "accounts.service.ts",
+      "serviceClass": "AccountsService",
+      "domain": "Accounts",
+      "methodName": "creditLimitDecreaseConsent",
+      "httpMethod": "PUT",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/creditCards/creditLimits/decrease/consents",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": "CreditLimitDecreaseConsentRequest",
+      "responseType": "CreditLimitDecreaseConsentResponse",
+      "responsePayload": {
+        "creditLimitdDecreaseReferenceId": 2500,
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "accounts.service.ts",
+          "responseSchema": "CreditLimitDecreaseConsentResponse",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "banking.service::getProductDetail::1",
+      "serviceFile": "banking.service.ts",
+      "serviceClass": "BankingService",
+      "domain": "Banking",
+      "methodName": "getProductDetail",
+      "httpMethod": "GET",
+      "url": "https://sandbox.apihub.citi.com/gcb/cds-au/v1/banking/products/citi-cash-back-plus",
+      "isMutation": false,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": null,
+      "responseType": "ResponseBankingProductById",
+      "responsePayload": {
+        "data": {
+          "bundles": [
+            {
+              "schemaType": "BankingProductBundle",
+              "referenceId": "KRN-5e245cc4",
+              "status": "READY"
+            }
+          ],
+          "features": [
+            {
+              "schemaType": "BankingProductFeature",
+              "referenceId": "KRN-5e245cc4",
+              "status": "READY"
+            }
+          ],
+          "constraints": [
+            {
+              "schemaType": "BankingProductConstraint",
+              "referenceId": "KRN-5e245cc4",
+              "status": "READY"
+            }
+          ],
+          "eligibility": [
+            {
+              "schemaType": "BankingProductEligibility",
+              "referenceId": "KRN-5e245cc4",
+              "status": "READY"
+            }
+          ],
+          "fees": 2500,
+          "depositRates": [
+            {
+              "schemaType": "BankingProductDepositRate",
+              "referenceId": "KRN-5e245cc4",
+              "status": "READY"
+            }
+          ],
+          "lendingRates": [
+            {
+              "schemaType": "BankingProductLendingRate",
+              "referenceId": "KRN-5e245cc4",
+              "status": "READY"
+            }
+          ]
+        },
+        "links": {
+          "self": "Links_self"
+        },
+        "meta": {
+          "bicCode": "ACTIVE",
+          "lastUpdated": "2026-12-24",
+          "version": "Meta_version",
+          "totalResult": 100,
+          "campaignUrl": "Meta_campaignUrl"
+        },
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "banking.service.ts",
+          "responseSchema": "ResponseBankingProductById",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "banking.service::listProducts::2",
+      "serviceFile": "banking.service.ts",
+      "serviceClass": "BankingService",
+      "domain": "Banking",
+      "methodName": "listProducts",
+      "httpMethod": "GET",
+      "url": "https://sandbox.apihub.citi.com/gcb/cds-au/v1/banking/products",
+      "isMutation": false,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": null,
+      "responseType": "ResponseBankingProductList",
+      "responsePayload": {
+        "data": {
+          "products": [
+            {
+              "schemaType": "BankingProductV2",
+              "referenceId": "KRN-843d6cd4",
+              "status": "READY"
+            }
+          ]
+        },
+        "links": {
+          "self": "LinksPaginated_self",
+          "first": "LinksPaginated_first",
+          "prev": "LinksPaginated_prev",
+          "next": "LinksPaginated_next",
+          "last": "LinksPaginated_last"
+        },
+        "meta": {
+          "totalRecords": 100,
+          "totalPages": 100
+        },
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "banking.service.ts",
+          "responseSchema": "ResponseBankingProductList",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "cards.service::bNMOAPIBankingDigitalRegulatory::1",
+      "serviceFile": "cards.service.ts",
+      "serviceClass": "CardsService",
+      "domain": "Cards",
+      "methodName": "bNMOAPIBankingDigitalRegulatory",
+      "httpMethod": "GET",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/my/bnm/cards",
+      "isMutation": false,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": null,
+      "responseType": "ProductResponse",
+      "responsePayload": {
+        "meta": {
+          "bicCode": "ACTIVE",
+          "lastUpdated": "2026-12-24",
+          "version": "Meta_version",
+          "totalResult": 100,
+          "campaignUrl": "Meta_campaignUrl"
+        },
+        "data": [
+          {
+            "productDetails": {
+              "schemaType": "DataProductDetails",
+              "referenceId": "KRN-5bde0931",
+              "status": "READY"
+            },
+            "requirements": {
+              "schemaType": "DataRequirements",
+              "referenceId": "KRN-5bde0931",
+              "status": "READY"
+            },
+            "productOfferings": {
+              "schemaType": "DataProductOfferings",
+              "referenceId": "KRN-5bde0931",
+              "status": "READY"
+            },
+            "feesCharges": 2500,
+            "promotions": {
+              "schemaType": "DataPromotions",
+              "referenceId": "KRN-5bde0931",
+              "status": "READY"
+            }
+          }
+        ],
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cards.service.ts",
+          "responseSchema": "ProductResponse",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "cards.service::eppLoanBookingConfirmation::2",
+      "serviceFile": "cards.service.ts",
+      "serviceClass": "CardsService",
+      "domain": "Cards",
+      "methodName": "eppLoanBookingConfirmation",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/creditCards/card-demo-4091/easyPaymentPlans/bookings/confirmation",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": "EppLoanBookingConfirmationRequest",
+      "responseType": "EppLoanBookingConfirmationResponse",
+      "responsePayload": {
+        "eppTransaction": {
+          "referenceId": "krn-c5fc7a8a",
+          "installmentAmount": 2500,
+          "principalAmount": 2500,
+          "installmentInterestAmount": 2500,
+          "initialInterestAmount": 2500,
+          "statementUnpaidBalanceAmount": 2500
+        },
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cards.service.ts",
+          "responseSchema": "EppLoanBookingConfirmationResponse",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "cards.service::initiateCreditChargeCardCorporateCardsClosure::3",
+      "serviceFile": "cards.service.ts",
+      "serviceClass": "CardsService",
+      "domain": "Cards",
+      "methodName": "initiateCreditChargeCardCorporateCardsClosure",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/partner/v1/creditChargeCard/corporateCards/closure",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": "InitiateCreditChargeCardCorporateCardsClosureRequest",
+      "responseType": "InitiateCreditChargeCardCorporateCardsClosureResponse",
+      "responsePayload": {
+        "cancellationReferenceId": "krn-5caee9f2",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cards.service.ts",
+          "responseSchema": "InitiateCreditChargeCardCorporateCardsClosureResponse",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "cards.service::multiCurrencyAccountEnrollment::4",
+      "serviceFile": "cards.service.ts",
+      "serviceClass": "CardsService",
+      "domain": "Cards",
+      "methodName": "multiCurrencyAccountEnrollment",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v2/cards/card-demo-4091/multiCurrencyAccounts/enrollments",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": "MultiCurrencyAccountEnrollmentRequest",
+      "responseType": "MultiCurrencyAccountEnrollmentResponse",
+      "responsePayload": {
+        "cardId": "MultiCurrencyAccountEnrollmentResponse_cardId",
+        "enrollmentStatusFlag": "ACTIVE",
+        "accountDetails": 48500,
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cards.service.ts",
+          "responseSchema": "MultiCurrencyAccountEnrollmentResponse",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "cards.service::multiCurrencyAccountEnrollmentWithCurrency::5",
+      "serviceFile": "cards.service.ts",
+      "serviceClass": "CardsService",
+      "domain": "Cards",
+      "methodName": "multiCurrencyAccountEnrollmentWithCurrency",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v2/cards/card-demo-4091/multiCurrencyAccounts/enrollments/currency",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": "MultiCurrencyAccountEnrollmentWithCurrencyRequest",
+      "responseType": "MultiCurrencyAccountEnrollmentWithCurrencyResponse",
+      "responsePayload": {
+        "accountDetails": 48500,
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cards.service.ts",
+          "responseSchema": "MultiCurrencyAccountEnrollmentWithCurrencyResponse",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "cards.service::partnerCardListing::6",
+      "serviceFile": "cards.service.ts",
+      "serviceClass": "CardsService",
+      "domain": "Cards",
+      "methodName": "partnerCardListing",
+      "httpMethod": "GET",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/partner/v1/cards",
+      "isMutation": false,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": null,
+      "responseType": "PartnerCardListingResponse",
+      "responsePayload": {
+        "partnerCardDetails": [
+          {
+            "cardId": "PartnerCardDetails_cardId",
+            "displayCardNumber": "PartnerCardDetails_displayCardNumber"
+          }
+        ],
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cards.service.ts",
+          "responseSchema": "PartnerCardListingResponse",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "cards.service::requestCreditChargeCardCorporateCardsSuspensionAndCashLimitAllowed::7",
+      "serviceFile": "cards.service.ts",
+      "serviceClass": "CardsService",
+      "domain": "Cards",
+      "methodName": "requestCreditChargeCardCorporateCardsSuspensionAndCashLimitAllowed",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/partner/v1/creditChargeCard/corporateCards/suspensionAndCashLimitAllowed",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": "RequestCreditChargeCardCorporateCardsSuspensionAndCashLimitAllowedRequest",
+      "responseType": "any",
+      "responsePayload": {
+        "status": "OK",
+        "operation": "requestCreditChargeCardCorporateCardsSuspensionAndCashLimitAllowed",
+        "service": "CardsService",
+        "referenceId": "KRN-5753512c",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cards.service.ts",
+          "responseSchema": "any",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "cards.service::requestCreditChargeCardFulfillmentArrangementCorporateCardsDamageReplacement::8",
+      "serviceFile": "cards.service.ts",
+      "serviceClass": "CardsService",
+      "domain": "Cards",
+      "methodName": "requestCreditChargeCardFulfillmentArrangementCorporateCardsDamageReplacement",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/partner/v1/creditChargeCard/corporateCards/cardReplacement",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": "RequestCreditChargeCardFulfillmentArrangementCorporateCardsDamageReplacementRequest",
+      "responseType": "RequestCreditChargeCardFulfillmentArrangementCorporateCardsDamageReplacementResponse",
+      "responsePayload": {
+        "uniqueReferenceNumber": "RequestCreditChargeCardFulfillmentArrangementCorporateCardsDamageReplacementResponse_uniqueReferenceNumber",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cards.service.ts",
+          "responseSchema": "RequestCreditChargeCardFulfillmentArrangementCorporateCardsDamageReplacementResponse",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "cards.service::requestCreditChargeCardFulfillmentArrangementCreditPlanEppRefund::9",
+      "serviceFile": "cards.service.ts",
+      "serviceClass": "CardsService",
+      "domain": "Cards",
+      "methodName": "requestCreditChargeCardFulfillmentArrangementCreditPlanEppRefund",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/creditChargeCard/creditPlan/epp/refund",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": "RequestCreditChargeCardFulfillmentArrangementCreditPlanEppRefundRequest",
+      "responseType": "any",
+      "responsePayload": {
+        "status": "OK",
+        "operation": "requestCreditChargeCardFulfillmentArrangementCreditPlanEppRefund",
+        "service": "CardsService",
+        "referenceId": "KRN-d407cd2b",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cards.service.ts",
+          "responseSchema": "any",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "cards.service::retrieveCreditChargeCardCorporateCardsCashLimit::10",
+      "serviceFile": "cards.service.ts",
+      "serviceClass": "CardsService",
+      "domain": "Cards",
+      "methodName": "retrieveCreditChargeCardCorporateCardsCashLimit",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/partner/v1/creditChargeCard/corporateCards/cashLimit/retrieve",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": "RetrieveCreditChargeCardCorporateCardsCashLimitRequest",
+      "responseType": "RetrieveCreditChargeCardCorporateCardsCashLimitResponse",
+      "responsePayload": {
+        "maximumDailyCashLimitAmount": 2500,
+        "maximumWeeklyCashLimitAmount": 2500,
+        "maximumMonthlyCashLimitAmount": 2500,
+        "maximumIndividualTxnLimitAmount": 2500,
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cards.service.ts",
+          "responseSchema": "RetrieveCreditChargeCardCorporateCardsCashLimitResponse",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "cards.service::retrieveCreditChargeCardCorporateCardsDetail::11",
+      "serviceFile": "cards.service.ts",
+      "serviceClass": "CardsService",
+      "domain": "Cards",
+      "methodName": "retrieveCreditChargeCardCorporateCardsDetail",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/partner/v1/creditChargeCard/corporateCards/details/retrieve",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": "RetrieveCreditChargeCardCorporateCardsDetailRequest",
+      "responseType": "RetrieveCreditChargeCardCorporateCardsDetailResponse",
+      "responsePayload": {
+        "cashWithdrawalAllowedFlag": true,
+        "permanentCreditLimitAmount": 2500,
+        "currentBalanceAmount": 2500,
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cards.service.ts",
+          "responseSchema": "RetrieveCreditChargeCardCorporateCardsDetailResponse",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "cards.service::retrieveCreditChargeCardCorporateCardsPendingAndIntradayAuthorizationTransactions::12",
+      "serviceFile": "cards.service.ts",
+      "serviceClass": "CardsService",
+      "domain": "Cards",
+      "methodName": "retrieveCreditChargeCardCorporateCardsPendingAndIntradayAuthorizationTransactions",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/partner/v1/creditChargeCard/corporateCards/pendingAndIntradayAuthorizationTransactions/retrieve",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": "RetrieveCreditChargeCardCorporateCardsPendingAndIntradayAuthorizationTransactionsRequest",
+      "responseType": "RetrieveCreditChargeCardCorporateCardsPendingAndIntradayAuthorizationTransactionsResponse",
+      "responsePayload": {
+        "pendingAuthorizationTransactions": {
+          "numberOfTransactions": 100,
+          "moreIndicator": "ACTIVE",
+          "nextStartIndex": "PendingAuthorizationTransactions_nextStartIndex",
+          "pendingAuthorizationTransactionRecords": [
+            {
+              "schemaType": "PendingAuthorizationTransactionRecords",
+              "referenceId": "KRN-dff212f9",
+              "status": "READY"
+            }
+          ]
+        },
+        "historyAndIntradayTransactions": {
+          "nextStartIndex": "HistoryAndIntradayTransactions_nextStartIndex",
+          "moreIndicator": "ACTIVE",
+          "numberOfTransactions": 100,
+          "historyAndIntradayTransactionRecords": [
+            {
+              "schemaType": "HistoryAndIntradayTransactionRecords",
+              "referenceId": "KRN-dff212f9",
+              "status": "READY"
+            }
+          ]
+        },
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cards.service.ts",
+          "responseSchema": "RetrieveCreditChargeCardCorporateCardsPendingAndIntradayAuthorizationTransactionsResponse",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "cards.service::retrieveCreditChargeCardFulfillmentArrangementCreditCardStatus::13",
+      "serviceFile": "cards.service.ts",
+      "serviceClass": "CardsService",
+      "domain": "Cards",
+      "methodName": "retrieveCreditChargeCardFulfillmentArrangementCreditCardStatus",
+      "httpMethod": "GET",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/creditChargeCard/cardStatus",
+      "isMutation": false,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": null,
+      "responseType": "RetrieveCreditChargeCardFulfillmentArrangementCreditCardStatusResponse",
+      "responsePayload": {
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cards.service.ts",
+          "responseSchema": "RetrieveCreditChargeCardFulfillmentArrangementCreditCardStatusResponse",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "cards.service::retrieveCreditChargeCardFulfillmentArrangementCreditPlanOffersEpp::14",
+      "serviceFile": "cards.service.ts",
+      "serviceClass": "CardsService",
+      "domain": "Cards",
+      "methodName": "retrieveCreditChargeCardFulfillmentArrangementCreditPlanOffersEpp",
+      "httpMethod": "GET",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/prelogin/creditChargeCard/creditPlans/offers/sample-offerId/easyPaymentPlans",
+      "isMutation": false,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": null,
+      "responseType": "RetrieveCreditChargeCardFulfillmentArrangementCreditPlanOffersEppResponse",
+      "responsePayload": {
+        "customerName": "RetrieveCreditChargeCardFulfillmentArrangementCreditPlanOffersEppResponse_customerName",
+        "productCode": "ACTIVE",
+        "serviceChargeAmount": 2500,
+        "cardId": "RetrieveCreditChargeCardFulfillmentArrangementCreditPlanOffersEppResponse_cardId",
+        "productName": "RetrieveCreditChargeCardFulfillmentArrangementCreditPlanOffersEppResponse_productName",
+        "displayCardNumber": "RetrieveCreditChargeCardFulfillmentArrangementCreditPlanOffersEppResponse_displayCardNumber",
+        "pendingTransaction": {
+          "transactionDate": "2026-12-24",
+          "transactionDescription": "PendingTransaction_transactionDescription",
+          "transactionAuthorizationCode": "ACTIVE",
+          "transactionReferenceId": "krn-82622fca",
+          "merchantName": "PendingTransaction_merchantName",
+          "transactionAmount": 2500
+        },
+        "statement": {
+          "eppMinimumEligibleAmount": 2500,
+          "eppMaximumEligibleAmount": 2500,
+          "statementDate": "2026-12-24",
+          "statementBalanceAmount": 2500
+        },
+        "eppOffers": [
+          {
+            "tenor": 100,
+            "effectiveInterestRate": 100,
+            "annualPercentageRate": 100,
+            "installmentAmount": 2500
+          }
+        ],
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cards.service.ts",
+          "responseSchema": "RetrieveCreditChargeCardFulfillmentArrangementCreditPlanOffersEppResponse",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "cards.service::retrieveCreditChargeCardFulfillmentArrangementCreditPlanOffersEppBookings::15",
+      "serviceFile": "cards.service.ts",
+      "serviceClass": "CardsService",
+      "domain": "Cards",
+      "methodName": "retrieveCreditChargeCardFulfillmentArrangementCreditPlanOffersEppBookings",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/prelogin/creditChargeCard/creditPlans/offers/sample-offerId/easyPaymentPlans/bookings",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": "RetrieveCreditChargeCardFulfillmentArrangementCreditPlanOffersEppBookingsRequest",
+      "responseType": "RetrieveCreditChargeCardFulfillmentArrangementCreditPlanOffersEppBookingsResponse",
+      "responsePayload": {
+        "loanReferenceId": "krn-f327d5c7",
+        "installmentAmount": 2500,
+        "principalAmount": 2500,
+        "installmentInterestAmount": 2500,
+        "initialInterestAmount": 2500,
+        "statementUnpaidBalanceAmount": 2500,
+        "statementMinimumDueBalanceAmount": 2500,
+        "statementPaymentDueDate": "2026-12-24",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cards.service.ts",
+          "responseSchema": "RetrieveCreditChargeCardFulfillmentArrangementCreditPlanOffersEppBookingsResponse",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "cards.service::retrieveCreditChargeCardFulfillmentArrangementCreditPlanOffersEppRepaymentSchedules::16",
+      "serviceFile": "cards.service.ts",
+      "serviceClass": "CardsService",
+      "domain": "Cards",
+      "methodName": "retrieveCreditChargeCardFulfillmentArrangementCreditPlanOffersEppRepaymentSchedules",
+      "httpMethod": "GET",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/prelogin/creditChargeCard/creditPlans/offers/sample-offerId/easyPaymentPlans/repaymentSchedules",
+      "isMutation": false,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": null,
+      "responseType": "RetrieveCreditChargeCardFulfillmentArrangementCreditPlanOffersEppRepaymentSchedulesResponse",
+      "responsePayload": {
+        "nextStartIndex": "RetrieveCreditChargeCardFulfillmentArrangementCreditPlanOffersEppRepaymentSchedulesResponse_nextStartIndex",
+        "eppAmortizationSchedule": [
+          {
+            "installmentNumber": "EppAmortizationSchedule_installmentNumber",
+            "installmentAmount": 2500,
+            "principalAmount": 2500,
+            "installmentInterestAmount": 2500,
+            "outstandingPrincipalAmount": 2500,
+            "installmentDate": "2026-12-24"
+          }
+        ],
+        "binaryData": "RetrieveCreditChargeCardFulfillmentArrangementCreditPlanOffersEppRepaymentSchedulesResponse_binaryData",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cards.service.ts",
+          "responseSchema": "RetrieveCreditChargeCardFulfillmentArrangementCreditPlanOffersEppRepaymentSchedulesResponse",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "cards.service::updateCreditChargeCardCorporateCardsCashLimit::17",
+      "serviceFile": "cards.service.ts",
+      "serviceClass": "CardsService",
+      "domain": "Cards",
+      "methodName": "updateCreditChargeCardCorporateCardsCashLimit",
+      "httpMethod": "PUT",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/partner/v1/creditChargeCard/corporateCards/cashLimit",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": "UpdateCreditChargeCardCorporateCardsCashLimitRequest",
+      "responseType": "any",
+      "responsePayload": {
+        "status": "OK",
+        "operation": "updateCreditChargeCardCorporateCardsCashLimit",
+        "service": "CardsService",
+        "referenceId": "KRN-ac65b767",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cards.service.ts",
+          "responseSchema": "any",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "cards.service::updateCreditChargeCardCorporateCardsCreditLimit::18",
+      "serviceFile": "cards.service.ts",
+      "serviceClass": "CardsService",
+      "domain": "Cards",
+      "methodName": "updateCreditChargeCardCorporateCardsCreditLimit",
+      "httpMethod": "PUT",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/partner/v1/creditChargeCard/corporateCards/creditLimit",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": "UpdateCreditChargeCardCorporateCardsCreditLimitRequest",
+      "responseType": "UpdateCreditChargeCardCorporateCardsCreditLimitResponse",
+      "responsePayload": {
+        "uniqueReferenceNumber": "UpdateCreditChargeCardCorporateCardsCreditLimitResponse_uniqueReferenceNumber",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cards.service.ts",
+          "responseSchema": "UpdateCreditChargeCardCorporateCardsCreditLimitResponse",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "cards.service::updateCreditChargeCardFulfillmentArrangementCorporateCardsLostOrStolen::19",
+      "serviceFile": "cards.service.ts",
+      "serviceClass": "CardsService",
+      "domain": "Cards",
+      "methodName": "updateCreditChargeCardFulfillmentArrangementCorporateCardsLostOrStolen",
+      "httpMethod": "PUT",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/partner/v1/creditChargeCard/corporateCards/lostOrStolen",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": "UpdateCreditChargeCardFulfillmentArrangementCorporateCardsLostOrStolenRequest",
+      "responseType": "UpdateCreditChargeCardFulfillmentArrangementCorporateCardsLostOrStolenResponse",
+      "responsePayload": {
+        "uniqueReferenceIdentifier": "krn-c2c73fa4",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cards.service.ts",
+          "responseSchema": "UpdateCreditChargeCardFulfillmentArrangementCorporateCardsLostOrStolenResponse",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "cards.service::updateCreditChargeCardFulfillmentArrangementCorporateCardsSpendControl::20",
+      "serviceFile": "cards.service.ts",
+      "serviceClass": "CardsService",
+      "domain": "Cards",
+      "methodName": "updateCreditChargeCardFulfillmentArrangementCorporateCardsSpendControl",
+      "httpMethod": "PUT",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/partner/v1/creditChargeCard/corporateCards/spendControl",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": "UpdateCreditChargeCardFulfillmentArrangementCorporateCardsSpendControlRequest",
+      "responseType": "any",
+      "responsePayload": {
+        "status": "OK",
+        "operation": "updateCreditChargeCardFulfillmentArrangementCorporateCardsSpendControl",
+        "service": "CardsService",
+        "referenceId": "KRN-e83431e0",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cards.service.ts",
+          "responseSchema": "any",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "cards.service::v1CardsCardIdLimitsAndEnrollmentsPut::21",
+      "serviceFile": "cards.service.ts",
+      "serviceClass": "CardsService",
+      "domain": "Cards",
+      "methodName": "v1CardsCardIdLimitsAndEnrollmentsPut",
+      "httpMethod": "PUT",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/cards/card-demo-4091/limitsAndEnrollments",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": "CardsLimitsAndEnrollmentsUpdateRequest",
+      "responseType": "any",
+      "responsePayload": {
+        "status": "OK",
+        "operation": "v1CardsCardIdLimitsAndEnrollmentsPut",
+        "service": "CardsService",
+        "referenceId": "KRN-f739d77b",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cards.service.ts",
+          "responseSchema": "any",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "cards.service::v1CardsCardIdMultiCurrencyAccountsDelete::22",
+      "serviceFile": "cards.service.ts",
+      "serviceClass": "CardsService",
+      "domain": "Cards",
+      "methodName": "v1CardsCardIdMultiCurrencyAccountsDelete",
+      "httpMethod": "DELETE",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/cards/card-demo-4091/multiCurrencyAccounts",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": null,
+      "responseType": "any",
+      "responsePayload": {
+        "status": "OK",
+        "operation": "v1CardsCardIdMultiCurrencyAccountsDelete",
+        "service": "CardsService",
+        "referenceId": "KRN-ccf2bbd6",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cards.service.ts",
+          "responseSchema": "any",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "cards.service::v1CardsCardIdMultiCurrencyAccountsEnrollmentsCurrencyPost::23",
+      "serviceFile": "cards.service.ts",
+      "serviceClass": "CardsService",
+      "domain": "Cards",
+      "methodName": "v1CardsCardIdMultiCurrencyAccountsEnrollmentsCurrencyPost",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/cards/card-demo-4091/multiCurrencyAccounts/enrollments/currency",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": "MultiCurrencyAccountEnrollmentWithCurrencyRequest",
+      "responseType": "MultiCurrencyAccountEnrollmentWithCurrencyResponse",
+      "responsePayload": {
+        "accountDetails": 48500,
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cards.service.ts",
+          "responseSchema": "MultiCurrencyAccountEnrollmentWithCurrencyResponse",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "cards.service::v1CardsCardIdMultiCurrencyAccountsEnrollmentsPost::24",
+      "serviceFile": "cards.service.ts",
+      "serviceClass": "CardsService",
+      "domain": "Cards",
+      "methodName": "v1CardsCardIdMultiCurrencyAccountsEnrollmentsPost",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/cards/card-demo-4091/multiCurrencyAccounts/enrollments",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": "MultiCurrencyAccountEnrollmentRequest",
+      "responseType": "MultiCurrencyAccountEnrollmentResponse",
+      "responsePayload": {
+        "cardId": "MultiCurrencyAccountEnrollmentResponse_cardId",
+        "enrollmentStatusFlag": "ACTIVE",
+        "accountDetails": 48500,
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cards.service.ts",
+          "responseSchema": "MultiCurrencyAccountEnrollmentResponse",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "cards.service::v1CardsCardIdOverseasTravelPlansDelete::25",
+      "serviceFile": "cards.service.ts",
+      "serviceClass": "CardsService",
+      "domain": "Cards",
+      "methodName": "v1CardsCardIdOverseasTravelPlansDelete",
+      "httpMethod": "DELETE",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/cards/card-demo-4091/overseasTravelPlans",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": null,
+      "responseType": "any",
+      "responsePayload": {
+        "status": "OK",
+        "operation": "v1CardsCardIdOverseasTravelPlansDelete",
+        "service": "CardsService",
+        "referenceId": "KRN-d962626a",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cards.service.ts",
+          "responseSchema": "any",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "cards.service::v1CardsCardIdOverseasTravelPlansPost::26",
+      "serviceFile": "cards.service.ts",
+      "serviceClass": "CardsService",
+      "domain": "Cards",
+      "methodName": "v1CardsCardIdOverseasTravelPlansPost",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/cards/card-demo-4091/overseasTravelPlans",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": "OverseasTravelPlanAddRequest",
+      "responseType": "any",
+      "responsePayload": {
+        "status": "OK",
+        "operation": "v1CardsCardIdOverseasTravelPlansPost",
+        "service": "CardsService",
+        "referenceId": "KRN-c664e19e",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cards.service.ts",
+          "responseSchema": "any",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "cards.service::v1CardsCardIdOverseasTravelPlansPut::27",
+      "serviceFile": "cards.service.ts",
+      "serviceClass": "CardsService",
+      "domain": "Cards",
+      "methodName": "v1CardsCardIdOverseasTravelPlansPut",
+      "httpMethod": "PUT",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/cards/card-demo-4091/overseasTravelPlans",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": "OverseasTravelPlanUpdateRequest",
+      "responseType": "any",
+      "responsePayload": {
+        "status": "OK",
+        "operation": "v1CardsCardIdOverseasTravelPlansPut",
+        "service": "CardsService",
+        "referenceId": "KRN-1427bbc2",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cards.service.ts",
+          "responseSchema": "any",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "cards.service::v1CardsCvvVerificationPost::28",
+      "serviceFile": "cards.service.ts",
+      "serviceClass": "CardsService",
+      "domain": "Cards",
+      "methodName": "v1CardsCvvVerificationPost",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/cards/cvv/verification",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": "CvvVerificationRequest",
+      "responseType": "any",
+      "responsePayload": {
+        "status": "OK",
+        "operation": "v1CardsCvvVerificationPost",
+        "service": "CardsService",
+        "referenceId": "KRN-37cf24ea",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cards.service.ts",
+          "responseSchema": "any",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "cards.service::v1CardsMultiCurrencyAccountsEnrollmentEligibilityGet::29",
+      "serviceFile": "cards.service.ts",
+      "serviceClass": "CardsService",
+      "domain": "Cards",
+      "methodName": "v1CardsMultiCurrencyAccountsEnrollmentEligibilityGet",
+      "httpMethod": "GET",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/cards/multiCurrencyAccounts/enrollment/eligibility",
+      "isMutation": false,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": null,
+      "responseType": "MultiCurrencyAccountEligibilityResponse",
+      "responsePayload": {
+        "displayCardNumber": "MultiCurrencyAccountEligibilityResponse_displayCardNumber",
+        "cardId": "MultiCurrencyAccountEligibilityResponse_cardId",
+        "atmCardFlag": true,
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cards.service.ts",
+          "responseSchema": "MultiCurrencyAccountEligibilityResponse",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "cards.service::v1CardsOverseasTravelPlansGet::30",
+      "serviceFile": "cards.service.ts",
+      "serviceClass": "CardsService",
+      "domain": "Cards",
+      "methodName": "v1CardsOverseasTravelPlansGet",
+      "httpMethod": "GET",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/cards/overseasTravelPlans",
+      "isMutation": false,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": null,
+      "responseType": "OverseasTravelPlanInquiryResponse",
+      "responsePayload": {
+        "travelPlan": [
+          {
+            "countryCodes": 48500,
+            "travelPlanStartDate": "2026-12-24",
+            "travelPlanEndDate": "2026-12-24",
+            "cardId": "TravelPlan_cardId"
+          }
+        ],
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cards.service.ts",
+          "responseSchema": "OverseasTravelPlanInquiryResponse",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "cards.service::v2CardsCardIdMultiCurrencyAccountsDelete::31",
+      "serviceFile": "cards.service.ts",
+      "serviceClass": "CardsService",
+      "domain": "Cards",
+      "methodName": "v2CardsCardIdMultiCurrencyAccountsDelete",
+      "httpMethod": "DELETE",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v2/cards/card-demo-4091/multiCurrencyAccounts",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": null,
+      "responseType": "any",
+      "responsePayload": {
+        "status": "OK",
+        "operation": "v2CardsCardIdMultiCurrencyAccountsDelete",
+        "service": "CardsService",
+        "referenceId": "KRN-a0188240",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cards.service.ts",
+          "responseSchema": "any",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "cards.service::v2CardsMultiCurrencyAccountsEnrollmentEligibilityGet::32",
+      "serviceFile": "cards.service.ts",
+      "serviceClass": "CardsService",
+      "domain": "Cards",
+      "methodName": "v2CardsMultiCurrencyAccountsEnrollmentEligibilityGet",
+      "httpMethod": "GET",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v2/cards/multiCurrencyAccounts/enrollment/eligibility",
+      "isMutation": false,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": null,
+      "responseType": "MultiCurrencyAccountEligibilityResponse",
+      "responsePayload": {
+        "displayCardNumber": "MultiCurrencyAccountEligibilityResponse_displayCardNumber",
+        "cardId": "MultiCurrencyAccountEligibilityResponse_cardId",
+        "atmCardFlag": true,
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cards.service.ts",
+          "responseSchema": "MultiCurrencyAccountEligibilityResponse",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "cARDS.service(1)::notifyCreditChargeCardFulfillmentArrangementAuthorisedTransaction::1",
+      "serviceFile": "cARDS.service(1).ts",
+      "serviceClass": "CARDSService",
+      "domain": "CARDS",
+      "methodName": "notifyCreditChargeCardFulfillmentArrangementAuthorisedTransaction",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/partner/v1/creditChargeCard/transaction/authorised/notify",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": "NotifyCreditChargeCardFulfillmentArrangementAuthorisedTransactionRequest",
+      "responseType": "any",
+      "responsePayload": {
+        "status": "OK",
+        "operation": "notifyCreditChargeCardFulfillmentArrangementAuthorisedTransaction",
+        "service": "CARDSService",
+        "referenceId": "KRN-4a0af47a",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cARDS.service(1).ts",
+          "responseSchema": "any",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "cardServicing.service::v1CardsActivationsConfirmationPost::1",
+      "serviceFile": "cardServicing.service.ts",
+      "serviceClass": "CardServicingService",
+      "domain": "CardServicing",
+      "methodName": "v1CardsActivationsConfirmationPost",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/cards/activations/confirmation",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": "CardUsageConfirmationRequest",
+      "responseType": "any",
+      "responsePayload": {
+        "status": "OK",
+        "operation": "v1CardsActivationsConfirmationPost",
+        "service": "CardServicingService",
+        "referenceId": "KRN-623a793d",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cardServicing.service.ts",
+          "responseSchema": "any",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "cardServicing.service::v1CardsAtmPinResetConfirmationPost::2",
+      "serviceFile": "cardServicing.service.ts",
+      "serviceClass": "CardServicingService",
+      "domain": "CardServicing",
+      "methodName": "v1CardsAtmPinResetConfirmationPost",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/cards/atmPin/reset/confirmation",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": "ResetAtmPinConfirmationRequest",
+      "responseType": "ResetAtmPinConfirmationResponse",
+      "responsePayload": {
+        "posTransactionPinEnablementStatus": "ACTIVE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cardServicing.service.ts",
+          "responseSchema": "ResetAtmPinConfirmationResponse",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "cardServicing.service::v1CardsAtmPinResetPut::3",
+      "serviceFile": "cardServicing.service.ts",
+      "serviceClass": "CardServicingService",
+      "domain": "CardServicing",
+      "methodName": "v1CardsAtmPinResetPut",
+      "httpMethod": "PUT",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/cards/atmPin/reset",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": "ResetAtmPinRequest",
+      "responseType": "any",
+      "responsePayload": {
+        "status": "OK",
+        "operation": "v1CardsAtmPinResetPut",
+        "service": "CardServicingService",
+        "referenceId": "KRN-bae885a1",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cardServicing.service.ts",
+          "responseSchema": "any",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "cardServicing.service::v1CardsOverseasUsageConfirmationPost::4",
+      "serviceFile": "cardServicing.service.ts",
+      "serviceClass": "CardServicingService",
+      "domain": "CardServicing",
+      "methodName": "v1CardsOverseasUsageConfirmationPost",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/cards/overseasUsage/confirmation",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": "CardOverseasUsageConfirmationRequest",
+      "responseType": "any",
+      "responsePayload": {
+        "status": "OK",
+        "operation": "v1CardsOverseasUsageConfirmationPost",
+        "service": "CardServicingService",
+        "referenceId": "KRN-3fe21bfa",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cardServicing.service.ts",
+          "responseSchema": "any",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "creditCards.service::companionCardApplication::1",
+      "serviceFile": "creditCards.service.ts",
+      "serviceClass": "CreditCardsService",
+      "domain": "CreditCards",
+      "methodName": "companionCardApplication",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/creditCards/card-demo-4091/companion/applications",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": null,
+      "responseType": "CompanionCardApplicationResponse",
+      "responsePayload": {
+        "transactionReferenceId": "krn-f1fee46f",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "creditCards.service.ts",
+          "responseSchema": "CompanionCardApplicationResponse",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "creditCards.service::easyPaymentPlansTransactionEligibility::2",
+      "serviceFile": "creditCards.service.ts",
+      "serviceClass": "CreditCardsService",
+      "domain": "CreditCards",
+      "methodName": "easyPaymentPlansTransactionEligibility",
+      "httpMethod": "GET",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/creditCards/card-demo-4091/transactions/eligibility/easyPaymentPlan",
+      "isMutation": false,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": null,
+      "responseType": "EasyPaymentPlansTransactionEligibilityResponse",
+      "responsePayload": {
+        "tenor": "EasyPaymentPlansTransactionEligibilityResponse_tenor",
+        "effectiveInterestRate": 100,
+        "annualPercentageRate": 100,
+        "installmentAmount": 2500,
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "creditCards.service.ts",
+          "responseSchema": "EasyPaymentPlansTransactionEligibilityResponse",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "creditCards.service::v1CreditCardsCardIdEasyPaymentPlansBookingsPost::3",
+      "serviceFile": "creditCards.service.ts",
+      "serviceClass": "CreditCardsService",
+      "domain": "CreditCards",
+      "methodName": "v1CreditCardsCardIdEasyPaymentPlansBookingsPost",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/creditCards/card-demo-4091/easyPaymentPlans/bookings",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": "EppLoanBookingRequest",
+      "responseType": "EppLoanBookingResponse",
+      "responsePayload": {
+        "eppTransaction": {
+          "referenceId": "krn-23b0fa4f",
+          "installmentAmount": 2500,
+          "principalAmount": 2500,
+          "installmentInterestAmount": 2500,
+          "initialInterestAmount": 2500,
+          "statementUnpaidBalanceAmount": 2500
+        },
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "creditCards.service.ts",
+          "responseSchema": "EppLoanBookingResponse",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "creditCards.service::v1CreditCardsCardIdEasyPaymentPlansEligibilityGet::4",
+      "serviceFile": "creditCards.service.ts",
+      "serviceClass": "CreditCardsService",
+      "domain": "CreditCards",
+      "methodName": "v1CreditCardsCardIdEasyPaymentPlansEligibilityGet",
+      "httpMethod": "GET",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/creditCards/card-demo-4091/easyPaymentPlans/eligibility",
+      "isMutation": false,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": null,
+      "responseType": "EasyPaymentPlansEligibilityInquiryResponse",
+      "responsePayload": {
+        "unbilledTransaction": [
+          {
+            "transactionDate": "2026-12-24",
+            "transactionDescription": "UnbilledTransaction_transactionDescription",
+            "transactionReferenceId": "krn-c60a655e",
+            "transactionAmount": 2500,
+            "currencyCode": "USD"
+          }
+        ],
+        "statement": {
+          "eppMinimumEligibleAmount": 2500,
+          "eppMaximumEligibleAmount": 2500,
+          "statementDate": "2026-12-24",
+          "statementBalanceAmount": 2500
+        },
+        "nextStartIndex": "EasyPaymentPlansEligibilityInquiryResponse_nextStartIndex",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "creditCards.service.ts",
+          "responseSchema": "EasyPaymentPlansEligibilityInquiryResponse",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "creditCards.service::v1CreditCardsCardIdEasyPaymentPlansRepaymentSchedulesGet::5",
+      "serviceFile": "creditCards.service.ts",
+      "serviceClass": "CreditCardsService",
+      "domain": "CreditCards",
+      "methodName": "v1CreditCardsCardIdEasyPaymentPlansRepaymentSchedulesGet",
+      "httpMethod": "GET",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/creditCards/card-demo-4091/easyPaymentPlans/repaymentSchedules",
+      "isMutation": false,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": null,
+      "responseType": "EppRepaymentScheuleResponse",
+      "responsePayload": {
+        "eppAmortizationSchedule": [
+          {
+            "installmentNumber": "EppAmortizationSchedule_installmentNumber",
+            "installmentAmount": 2500,
+            "principalAmount": 2500,
+            "installmentInterestAmount": 2500,
+            "outstandingPrincipalAmount": 2500,
+            "installmentDate": "2026-12-24"
+          }
+        ],
+        "totalLoanCost": 100,
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "creditCards.service.ts",
+          "responseSchema": "EppRepaymentScheuleResponse",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "creditCards.service::v1CreditCardsCardIdEasyPaymentPlansSearchPost::6",
+      "serviceFile": "creditCards.service.ts",
+      "serviceClass": "CreditCardsService",
+      "domain": "CreditCards",
+      "methodName": "v1CreditCardsCardIdEasyPaymentPlansSearchPost",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/creditCards/card-demo-4091/easyPaymentPlans/search",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": "EppRequest",
+      "responseType": "EppResponse",
+      "responsePayload": {
+        "eppOffers": [
+          {
+            "tenor": 100,
+            "effectiveInterestRate": 100,
+            "annualPercentageRate": 100,
+            "installmentAmount": 2500
+          }
+        ],
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "creditCards.service.ts",
+          "responseSchema": "EppResponse",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "creditCards.service::v1CreditCardsCardIdSupplementaryCardsGet::7",
+      "serviceFile": "creditCards.service.ts",
+      "serviceClass": "CreditCardsService",
+      "domain": "CreditCards",
+      "methodName": "v1CreditCardsCardIdSupplementaryCardsGet",
+      "httpMethod": "GET",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/creditCards/card-demo-4091/supplementaryCards",
+      "isMutation": false,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": null,
+      "responseType": "SupplementaryCardListingResponse",
+      "responsePayload": {
+        "supplementaryCards": [
+          {
+            "cardId": "SupplementaryCards_cardId",
+            "displayCardNumber": "SupplementaryCards_displayCardNumber"
+          }
+        ],
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "creditCards.service.ts",
+          "responseSchema": "SupplementaryCardListingResponse",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "creditCards.service::v1CreditCardsStatementsSummarySearchPost::8",
+      "serviceFile": "creditCards.service.ts",
+      "serviceClass": "CreditCardsService",
+      "domain": "CreditCards",
+      "methodName": "v1CreditCardsStatementsSummarySearchPost",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/creditCards/statements/summary/search",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": "CardStatementSummaryRequest",
+      "responseType": "CardStatementSummaryResponse",
+      "responsePayload": {
+        "creditCardStatementSummary": [
+          {
+            "cardId": "CreditCardStatementSummary_cardId",
+            "displayAccountNumber": 48500,
+            "eligibleSourceAcctsForPaymentFlag": true,
+            "eppEligibleAmount": 2500,
+            "eppMinimumEligibleAmount": 2500,
+            "eppMinimumInstallmentAmount": 2500,
+            "creditCardStatement": [
+              {
+                "schemaType": "CreditCardStatement",
+                "referenceId": "KRN-7a68ebf1",
+                "status": "READY"
+              }
+            ],
+            "statementSummaryErrorDetails": {
+              "schemaType": "ErrorResponse",
+              "referenceId": "KRN-7a68ebf1",
+              "status": "READY"
+            },
+            "nextStartIndex": "CreditCardStatementSummary_nextStartIndex"
+          }
+        ],
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "creditCards.service.ts",
+          "responseSchema": "CardStatementSummaryResponse",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "crossProductUtilities.service::activateCard::1",
+      "serviceFile": "crossProductUtilities.service.ts",
+      "serviceClass": "CrossProductUtilitiesService",
+      "domain": "CrossProductUtilities",
+      "methodName": "activateCard",
+      "httpMethod": "PUT",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/prelogin/cards/card-demo-4091/activations",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": "ActivateCardRequest",
+      "responseType": "any",
+      "responsePayload": {
+        "status": "OK",
+        "operation": "activateCard",
+        "service": "CrossProductUtilitiesService",
+        "referenceId": "KRN-19a89f9b",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "crossProductUtilities.service.ts",
+          "responseSchema": "any",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "crossProductUtilities.service::changeAtmPin::2",
+      "serviceFile": "crossProductUtilities.service.ts",
+      "serviceClass": "CrossProductUtilitiesService",
+      "domain": "CrossProductUtilities",
+      "methodName": "changeAtmPin",
+      "httpMethod": "PUT",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/prelogin/cards/atmPin/change",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": "ChangeAtmPinRequest",
+      "responseType": "any",
+      "responsePayload": {
+        "status": "OK",
+        "operation": "changeAtmPin",
+        "service": "CrossProductUtilitiesService",
+        "referenceId": "KRN-dbd5741f",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "crossProductUtilities.service.ts",
+          "responseSchema": "any",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "cROSSPRODUCTUTILITIES.service(1)::updateIssuedDeviceAllocationDevicePfid::1",
+      "serviceFile": "cROSSPRODUCTUTILITIES.service(1).ts",
+      "serviceClass": "CROSSPRODUCTUTILITIESService",
+      "domain": "CROSSPRODUCTUTILITIES",
+      "methodName": "updateIssuedDeviceAllocationDevicePfid",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/issuedDeviceAdministration/device/pfid",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": "UpdateIssuedDeviceAllocationDevicePfidRequest",
+      "responseType": "UpdateIssuedDeviceAllocationDevicePfidResponse",
+      "responsePayload": {
+        "responseTimestamp": "2026-12-24",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cROSSPRODUCTUTILITIES.service(1).ts",
+          "responseSchema": "UpdateIssuedDeviceAllocationDevicePfidResponse",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "customer.service::sufficiencyOfFunds::1",
+      "serviceFile": "customer.service.ts",
+      "serviceClass": "CustomerService",
+      "domain": "Customer",
+      "methodName": "sufficiencyOfFunds",
+      "httpMethod": "GET",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/accounts/sample-accountId/funds/sufficiencyCheck",
+      "isMutation": false,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": null,
+      "responseType": "SufficiencyOfFundsResponse",
+      "responsePayload": {
+        "sufficientFundsIndicator": "ACTIVE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "customer.service.ts",
+          "responseSchema": "SufficiencyOfFundsResponse",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "customerFoundational.service::retrieveCustomerReferenceDataDirectoryEntryCorporateCardCustomerContact::1",
+      "serviceFile": "customerFoundational.service.ts",
+      "serviceClass": "CustomerFoundationalService",
+      "domain": "CustomerFoundational",
+      "methodName": "retrieveCustomerReferenceDataDirectoryEntryCorporateCardCustomerContact",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/partner/v1/customerReferenceDataManagement/corporateCardCustomer/contacts/retrieve",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": null,
+      "responseType": "RetrieveCustomerReferenceDataDirectoryEntryCorporateCardCustomerContactResponse",
+      "responsePayload": {
+        "schemaType": "RetrieveCustomerReferenceDataDirectoryEntryCorporateCardCustomerContactResponse",
+        "referenceId": "KRN-7c5d4cd0",
+        "status": "READY",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "customerFoundational.service.ts",
+          "responseSchema": "RetrieveCustomerReferenceDataDirectoryEntryCorporateCardCustomerContactResponse",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "customerFoundational.service::updateCustomerReferenceDataDirectoryEntryCorporateCardCustomerContact::2",
+      "serviceFile": "customerFoundational.service.ts",
+      "serviceClass": "CustomerFoundationalService",
+      "domain": "CustomerFoundational",
+      "methodName": "updateCustomerReferenceDataDirectoryEntryCorporateCardCustomerContact",
+      "httpMethod": "PUT",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/partner/v1/customerReferenceDataManagement/corporateCardCustomer/contacts",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": null,
+      "responseType": "any",
+      "responsePayload": {
+        "status": "OK",
+        "operation": "updateCustomerReferenceDataDirectoryEntryCorporateCardCustomerContact",
+        "service": "CustomerFoundationalService",
+        "referenceId": "KRN-3b8d2b56",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "customerFoundational.service.ts",
+          "responseSchema": "any",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "default.service::v1CardsCardIdActivationsCardActivationCodePut::1",
+      "serviceFile": "default.service.ts",
+      "serviceClass": "DefaultService",
+      "domain": "Default",
+      "methodName": "v1CardsCardIdActivationsCardActivationCodePut",
+      "httpMethod": "PUT",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/cards/card-demo-4091/activations/card-demo-4091",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": null,
+      "responseType": "any",
+      "responsePayload": {
+        "status": "OK",
+        "operation": "v1CardsCardIdActivationsCardActivationCodePut",
+        "service": "DefaultService",
+        "referenceId": "KRN-d750f8e3",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "default.service.ts",
+          "responseSchema": "any",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "default.service::v1CardsCardIdLostStolenPut::2",
+      "serviceFile": "default.service.ts",
+      "serviceClass": "DefaultService",
+      "domain": "Default",
+      "methodName": "v1CardsCardIdLostStolenPut",
+      "httpMethod": "PUT",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/cards/card-demo-4091/lostStolen",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": "ReportLostStolenCardRequest",
+      "responseType": "ReportLostStolenCardResponse",
+      "responsePayload": {
+        "referenceId": "krn-d6df470a",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "default.service.ts",
+          "responseSchema": "ReportLostStolenCardResponse",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "default.service::v1CardsCardIdOverseasUsagePut::3",
+      "serviceFile": "default.service.ts",
+      "serviceClass": "DefaultService",
+      "domain": "Default",
+      "methodName": "v1CardsCardIdOverseasUsagePut",
+      "httpMethod": "PUT",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/cards/card-demo-4091/overseasUsage",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": "OverseasCardUsageRequest",
+      "responseType": "any",
+      "responsePayload": {
+        "status": "OK",
+        "operation": "v1CardsCardIdOverseasUsagePut",
+        "service": "DefaultService",
+        "referenceId": "KRN-404d6568",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "default.service.ts",
+          "responseSchema": "any",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "default.service::v1CardsGet::4",
+      "serviceFile": "default.service.ts",
+      "serviceClass": "DefaultService",
+      "domain": "Default",
+      "methodName": "v1CardsGet",
+      "httpMethod": "GET",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/cards",
+      "isMutation": false,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": null,
+      "responseType": "CardListingResponse",
+      "responsePayload": {
+        "cardDetails": [
+          {
+            "cardId": "CardDetails_cardId",
+            "displayCardNumber": "CardDetails_displayCardNumber"
+          }
+        ],
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "default.service.ts",
+          "responseSchema": "CardListingResponse",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "default.service::v1CreditCardsCardIdSupplementaryApplicationsPost::5",
+      "serviceFile": "default.service.ts",
+      "serviceClass": "DefaultService",
+      "domain": "Default",
+      "methodName": "v1CreditCardsCardIdSupplementaryApplicationsPost",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/creditCards/card-demo-4091/supplementary/applications",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": null,
+      "responseType": "SupplementaryCardResponse",
+      "responsePayload": {
+        "applicationId": "SupplementaryCardResponse_applicationId",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "default.service.ts",
+          "responseSchema": "SupplementaryCardResponse",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "default.service::v1CreditCardsCreditLimitsPost::6",
+      "serviceFile": "default.service.ts",
+      "serviceClass": "DefaultService",
+      "domain": "Default",
+      "methodName": "v1CreditCardsCreditLimitsPost",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/creditCards/creditLimits",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": "CreditLimitIncreaseRequest",
+      "responseType": "CreditLimitIncreaseResponse",
+      "responsePayload": {
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "default.service.ts",
+          "responseSchema": "CreditLimitIncreaseResponse",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "offerAndDecisionManagement.service::executeApplicationProcessingUnsecuredLoanTopupOfferAcceptanceAndSubmission::1",
+      "serviceFile": "offerAndDecisionManagement.service.ts",
+      "serviceClass": "OfferAndDecisionManagementService",
+      "domain": "OfferAndDecisionManagement",
+      "methodName": "executeApplicationProcessingUnsecuredLoanTopupOfferAcceptanceAndSubmission",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/applicationProcessing/products/unsecuredLoans/topup/applications/sample-applicationId/offerAcceptanceAndSubmission",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": "ExecuteApplicationProcessingUnsecuredLoanTopupOfferAcceptanceAndSubmissionRequest",
+      "responseType": "any",
+      "responsePayload": {
+        "status": "OK",
+        "operation": "executeApplicationProcessingUnsecuredLoanTopupOfferAcceptanceAndSubmission",
+        "service": "OfferAndDecisionManagementService",
+        "referenceId": "KRN-8325fa2c",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "offerAndDecisionManagement.service.ts",
+          "responseSchema": "any",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "offerAndDecisionManagement.service::initiateApplicationProcessingUnsecuredLoanTopup::2",
+      "serviceFile": "offerAndDecisionManagement.service.ts",
+      "serviceClass": "OfferAndDecisionManagementService",
+      "domain": "OfferAndDecisionManagement",
+      "methodName": "initiateApplicationProcessingUnsecuredLoanTopup",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/applicationProcessing/products/unsecuredLoans/topup/applications",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": "InitiateApplicationProcessingUnsecuredLoanTopupRequest",
+      "responseType": "InitiateApplicationProcessingUnsecuredLoanTopupResponse",
+      "responsePayload": {
+        "applicationId": "InitiateApplicationProcessingUnsecuredLoanTopupResponse_applicationId",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "offerAndDecisionManagement.service.ts",
+          "responseSchema": "InitiateApplicationProcessingUnsecuredLoanTopupResponse",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "offerAndDecisionManagement.service::retrieveApplicationProcessingUnsecuredLoanTopupRepaymentSchedule::3",
+      "serviceFile": "offerAndDecisionManagement.service.ts",
+      "serviceClass": "OfferAndDecisionManagementService",
+      "domain": "OfferAndDecisionManagement",
+      "methodName": "retrieveApplicationProcessingUnsecuredLoanTopupRepaymentSchedule",
+      "httpMethod": "GET",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/applicationProcessing/products/unsecuredLoans/topup/repaymentSchedule",
+      "isMutation": false,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": null,
+      "responseType": "RetrieveApplicationProcessingUnsecuredLoanTopupRepaymentScheduleResponse",
+      "responsePayload": {
+        "fixedPaymentAmount": 2500,
+        "totalInterestAmount": 2500,
+        "effectiveInterestRate": 100,
+        "effectiveInterestRateWithFee": 2500,
+        "annualPercentageRate": 100,
+        "loanScheduleDetails": [
+          {
+            "paymentCycleNumber": "LoanScheduleDetails_paymentCycleNumber",
+            "appliedFinancedAmount": 2500,
+            "appliedInterestAmount": 2500,
+            "appliedCreditUsageFeeAmount": 2500
+          }
+        ],
+        "loanTopup": [
+          {}
+        ],
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "offerAndDecisionManagement.service.ts",
+          "responseSchema": "RetrieveApplicationProcessingUnsecuredLoanTopupRepaymentScheduleResponse",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "offerAndDecisionManagement.service::updateApplicationProcessingUnsecuredLoanTopupBackgroundScreening::4",
+      "serviceFile": "offerAndDecisionManagement.service.ts",
+      "serviceClass": "OfferAndDecisionManagementService",
+      "domain": "OfferAndDecisionManagement",
+      "methodName": "updateApplicationProcessingUnsecuredLoanTopupBackgroundScreening",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/applicationProcessing/products/unsecuredLoans/topup/applications/sample-applicationId/backgroundScreening",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": "UpdateApplicationProcessingUnsecuredLoanTopupBackgroundScreeningRequest",
+      "responseType": "UpdateApplicationProcessingUnsecuredLoanTopupBackgroundScreeningResponse",
+      "responsePayload": {
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "offerAndDecisionManagement.service.ts",
+          "responseSchema": "UpdateApplicationProcessingUnsecuredLoanTopupBackgroundScreeningResponse",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "offerAndDecisionManagement.service::updateApplicationProcessingUnsecuredLoanTopupInPrincipalApproval::5",
+      "serviceFile": "offerAndDecisionManagement.service.ts",
+      "serviceClass": "OfferAndDecisionManagementService",
+      "domain": "OfferAndDecisionManagement",
+      "methodName": "updateApplicationProcessingUnsecuredLoanTopupInPrincipalApproval",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/applicationProcessing/products/unsecuredLoans/topup/applications/sample-applicationId/inPrincipleApprovals",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": "RequestedLoanTopupDecision",
+      "responseType": "UpdateApplicationProcessingUnsecuredLoanTopupInPrincipalApprovalResponse",
+      "responsePayload": {
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "offerAndDecisionManagement.service.ts",
+          "responseSchema": "UpdateApplicationProcessingUnsecuredLoanTopupInPrincipalApprovalResponse",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "onboarding.service::applicantSalaryAndContributionsUpload::1",
+      "serviceFile": "onboarding.service.ts",
+      "serviceClass": "OnboardingService",
+      "domain": "Onboarding",
+      "methodName": "applicantSalaryAndContributionsUpload",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/onboarding/applications/sample-applicationId/applicants/salariesAndContributions/upload",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": "ApplicantSalaryAndContributionsUploadRequest",
+      "responseType": "any",
+      "responsePayload": {
+        "status": "OK",
+        "operation": "applicantSalaryAndContributionsUpload",
+        "service": "OnboardingService",
+        "referenceId": "KRN-7545fe20",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "onboarding.service.ts",
+          "responseSchema": "any",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "onboarding.service::presetAtmPinAdd::2",
+      "serviceFile": "onboarding.service.ts",
+      "serviceClass": "OnboardingService",
+      "domain": "Onboarding",
+      "methodName": "presetAtmPinAdd",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/partners/v1/onboarding/applicants/apins/enrollments",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": "PresetAtmPinAddRequest",
+      "responseType": "any",
+      "responsePayload": {
+        "status": "OK",
+        "operation": "presetAtmPinAdd",
+        "service": "OnboardingService",
+        "referenceId": "KRN-a07b3d7b",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "onboarding.service.ts",
+          "responseSchema": "any",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "onboarding.service::presetAtmPinAddConfirmation::3",
+      "serviceFile": "onboarding.service.ts",
+      "serviceClass": "OnboardingService",
+      "domain": "Onboarding",
+      "methodName": "presetAtmPinAddConfirmation",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/partners/v1/onboarding/applicants/apins/enrollments/confirmation",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": "PresetAtmPinAddConfirmationRequest",
+      "responseType": "any",
+      "responsePayload": {
+        "status": "OK",
+        "operation": "presetAtmPinAddConfirmation",
+        "service": "OnboardingService",
+        "referenceId": "KRN-f8b3f39e",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "onboarding.service.ts",
+          "responseSchema": "any",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "onboarding.service::unsecuredApplicationGenerateAndSendOTP::4",
+      "serviceFile": "onboarding.service.ts",
+      "serviceClass": "OnboardingService",
+      "domain": "Onboarding",
+      "methodName": "unsecuredApplicationGenerateAndSendOTP",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/apac/onboarding/products/unsecured/applications/sample-applicationId/mfa/otp",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": "UnsecuredApplicationGenerateAndSendOtpRequest",
+      "responseType": "UnsecuredApplicationGenerateAndSendOtpResponse",
+      "responsePayload": {
+        "maskedPhoneNumber": "XXXX-XXXX-4091",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "onboarding.service.ts",
+          "responseSchema": "UnsecuredApplicationGenerateAndSendOtpResponse",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "onboarding.service::unsecuredApplicationValidateOtp::5",
+      "serviceFile": "onboarding.service.ts",
+      "serviceClass": "OnboardingService",
+      "domain": "Onboarding",
+      "methodName": "unsecuredApplicationValidateOtp",
+      "httpMethod": "PUT",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/apac/onboarding/products/unsecured/applications/sample-applicationId/mfa/otp",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": "UnsecuredApplicationValidateOtpRequest",
+      "responseType": "any",
+      "responsePayload": {
+        "status": "OK",
+        "operation": "unsecuredApplicationValidateOtp",
+        "service": "OnboardingService",
+        "referenceId": "KRN-02038b21",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "onboarding.service.ts",
+          "responseSchema": "any",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "onboarding.service::v1ApacOnboardingProductsUnsecuredApplicationsApplicationIdKnowledgeBasedAssessmentsPost::6",
+      "serviceFile": "onboarding.service.ts",
+      "serviceClass": "OnboardingService",
+      "domain": "Onboarding",
+      "methodName": "v1ApacOnboardingProductsUnsecuredApplicationsApplicationIdKnowledgeBasedAssessmentsPost",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/apac/onboarding/products/unsecured/applications/sample-applicationId/knowledgeBasedAssessments",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": "KbaSubmissionRequest",
+      "responseType": "KbaSubmissionResponse",
+      "responsePayload": {
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "onboarding.service.ts",
+          "responseSchema": "KbaSubmissionResponse",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "onboarding.service::v1ApacOnboardingProductsUnsecuredApplicationsApplicationIdKnowledgeBasedAssessmentsQuestionnaireGet::7",
+      "serviceFile": "onboarding.service.ts",
+      "serviceClass": "OnboardingService",
+      "domain": "Onboarding",
+      "methodName": "v1ApacOnboardingProductsUnsecuredApplicationsApplicationIdKnowledgeBasedAssessmentsQuestionnaireGet",
+      "httpMethod": "GET",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/apac/onboarding/products/unsecured/applications/sample-applicationId/knowledgeBasedAssessments/questionnaire",
+      "isMutation": false,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": null,
+      "responseType": "KbaQuestionnaireResponse",
+      "responsePayload": {
+        "questionnaire": [
+          {
+            "questionSequenceNumber": 100,
+            "questionnaireId": "QuestionnaireRes_questionnaireId",
+            "questionNumber": "QuestionnaireRes_questionNumber",
+            "questionText": "QuestionnaireRes_questionText",
+            "questionType": "QuestionnaireRes_questionType",
+            "responseOptions": [
+              {
+                "schemaType": "KbaQResponseOptions",
+                "referenceId": "KRN-9d329df3",
+                "status": "READY"
+              }
+            ]
+          }
+        ],
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "onboarding.service.ts",
+          "responseSchema": "KbaQuestionnaireResponse",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "products.service::getProductDetail::1",
+      "serviceFile": "products.service.ts",
+      "serviceClass": "ProductsService",
+      "domain": "Products",
+      "methodName": "getProductDetail",
+      "httpMethod": "GET",
+      "url": "https://sandbox.apihub.citi.com/gcb/cds-au/v1/banking/products/citi-cash-back-plus",
+      "isMutation": false,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": null,
+      "responseType": "ResponseBankingProductById",
+      "responsePayload": {
+        "data": {
+          "bundles": [
+            {
+              "schemaType": "BankingProductBundle",
+              "referenceId": "KRN-d53e5bbe",
+              "status": "READY"
+            }
+          ],
+          "features": [
+            {
+              "schemaType": "BankingProductFeature",
+              "referenceId": "KRN-d53e5bbe",
+              "status": "READY"
+            }
+          ],
+          "constraints": [
+            {
+              "schemaType": "BankingProductConstraint",
+              "referenceId": "KRN-d53e5bbe",
+              "status": "READY"
+            }
+          ],
+          "eligibility": [
+            {
+              "schemaType": "BankingProductEligibility",
+              "referenceId": "KRN-d53e5bbe",
+              "status": "READY"
+            }
+          ],
+          "fees": 2500,
+          "depositRates": [
+            {
+              "schemaType": "BankingProductDepositRate",
+              "referenceId": "KRN-d53e5bbe",
+              "status": "READY"
+            }
+          ],
+          "lendingRates": [
+            {
+              "schemaType": "BankingProductLendingRate",
+              "referenceId": "KRN-d53e5bbe",
+              "status": "READY"
+            }
+          ]
+        },
+        "links": {
+          "self": "Links_self"
+        },
+        "meta": {
+          "bicCode": "ACTIVE",
+          "lastUpdated": "2026-12-24",
+          "version": "Meta_version",
+          "totalResult": 100,
+          "campaignUrl": "Meta_campaignUrl"
+        },
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "products.service.ts",
+          "responseSchema": "ResponseBankingProductById",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "products.service::listProducts::2",
+      "serviceFile": "products.service.ts",
+      "serviceClass": "ProductsService",
+      "domain": "Products",
+      "methodName": "listProducts",
+      "httpMethod": "GET",
+      "url": "https://sandbox.apihub.citi.com/gcb/cds-au/v1/banking/products",
+      "isMutation": false,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": null,
+      "responseType": "ResponseBankingProductList",
+      "responsePayload": {
+        "data": {
+          "products": [
+            {
+              "schemaType": "BankingProductV2",
+              "referenceId": "KRN-1434cc18",
+              "status": "READY"
+            }
+          ]
+        },
+        "links": {
+          "self": "LinksPaginated_self",
+          "first": "LinksPaginated_first",
+          "prev": "LinksPaginated_prev",
+          "next": "LinksPaginated_next",
+          "last": "LinksPaginated_last"
+        },
+        "meta": {
+          "totalRecords": 100,
+          "totalPages": 100
+        },
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "products.service.ts",
+          "responseSchema": "ResponseBankingProductList",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "rewards.service::v1CreditCardsRewardsPointBalanceSearchPost::1",
+      "serviceFile": "rewards.service.ts",
+      "serviceClass": "RewardsService",
+      "domain": "Rewards",
+      "methodName": "v1CreditCardsRewardsPointBalanceSearchPost",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/creditCards/rewards/pointBalance/search",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": "RewardsInquiryRequest",
+      "responseType": "RewardsInquiryResponse",
+      "responsePayload": {
+        "rewardAccounts": 48500,
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "rewards.service.ts",
+          "responseSchema": "RewardsInquiryResponse",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "taxStatements.service::getTaxStatement::1",
+      "serviceFile": "taxStatements.service.ts",
+      "serviceClass": "TaxStatementsService",
+      "domain": "TaxStatements",
+      "methodName": "getTaxStatement",
+      "httpMethod": "GET",
+      "url": "https://sandbox.apihub.citi.com/gcgapi/docmgmt/taxforms/v1/taxStatements/sample-taxstatementId",
+      "isMutation": false,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": null,
+      "responseType": "Document",
+      "responsePayload": {
+        "documentFormat": "Document_documentFormat",
+        "encodeType": "ACTIVE",
+        "dataPayload": "Document_dataPayload",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "taxStatements.service.ts",
+          "responseSchema": "Document",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "taxStatements.service::getTaxStatements::2",
+      "serviceFile": "taxStatements.service.ts",
+      "serviceClass": "TaxStatementsService",
+      "domain": "TaxStatements",
+      "methodName": "getTaxStatements",
+      "httpMethod": "GET",
+      "url": "https://sandbox.apihub.citi.com/gcgapi/docmgmt/taxforms/v1/taxStatements",
+      "isMutation": false,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": null,
+      "responseType": "Documents",
+      "responsePayload": {
+        "documentDetails": [
+          {
+            "statementId": "DocumentDetails_statementId",
+            "statementType": "DocumentDetails_statementType",
+            "statementPostingDate": "2026-12-24",
+            "primaryUserIndicator": "ACTIVE",
+            "statementYear": 100
+          }
+        ],
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "taxStatements.service.ts",
+          "responseSchema": "Documents",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    },
+    {
+      "operationId": "users.service::supplementaryCardApplicationStatusInquiry::1",
+      "serviceFile": "users.service.ts",
+      "serviceClass": "UsersService",
+      "domain": "Users",
+      "methodName": "supplementaryCardApplicationStatusInquiry",
+      "httpMethod": "GET",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/onboarding/supplementary/applications/sample-applicationId/status",
+      "isMutation": false,
+      "executionMode": "app-issued-local",
+      "ok": true,
+      "statusCode": 200,
+      "latencyMs": 1,
+      "requestBodyType": null,
+      "responseType": "SupplementaryCardApplicationStatusInquiryResponse",
+      "responsePayload": {
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "users.service.ts",
+          "responseSchema": "SupplementaryCardApplicationStatusInquiryResponse",
+          "note": "Executed through app-issued token engine using TypeScript models parsed from ts/."
+        }
+      }
+    }
+  ]
+}

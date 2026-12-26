@@ -1,0 +1,25 @@
+{
+  "orderId": "ord-my5045nz-f9e5",
+  "perkId": "perk-godaddy-poynt-store",
+  "brand": "GoDaddy Poynt POS",
+  "title": "$22.00 Zero-Fee Storefront & In-Person Merchant Credit",
+  "fulfillmentMode": "digital",
+  "storeName": "citibankdemobusiness.dev Online Store",
+  "customizations": "Standard Combo · Verified Data Dividend Pass",
+  "voucherCode": "GODA-040068",
+  "costJoc3": 22,
+  "outOfPocketUsd": 0,
+  "retailSavedUsd": 22,
+  "qboJournalDraft": {
+    "source": "Kronos CRM Data-to-Crypto Redemption",
+    "brand": "GoDaddy Poynt POS",
+    "item": "$22.00 Zero-Fee Storefront & In-Person Merchant Credit",
+    "retailValueUsd": 22,
+    "userOutOfPocketUsd": 0,
+    "settledVia": "22 JOC3 (IPFS Data Dividend)",
+    "voucherCode": "GODA-040068",
+    "memo": "GoDaddy Poynt POS $22.00 Zero-Fee Storefront & In-Person Merchant Credit claimed via IPFS-monetized form yield",
+    "date": "2026-12-26"
+  },
+  "createdAt": "2026-12-26T22:38:54.383Z"
+}

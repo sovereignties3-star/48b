@@ -1,0 +1,22 @@
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+sqlalchemy==2.0.30
+psycopg2-binary==2.9.9
+alembic==1.33.3
+pydantic==2.7.1
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+spacy==3.7.4
+en-core-web-sm==3.7.1
+# Research sources:
+# - HOLC Guide to Legislative Drafting (provided in prompt)
+# - FastAPI documentation: https://fastapi.tiangolo.com/
+# - Uvicorn documentation: https://www.uvicorn.org/
+# - SQLAlchemy documentation: https://www.sqlalchemy.org/
+# - Psycopg2 documentation: https://www.psycopg2.org/
+# - Alembic documentation: https://alembic.sqlalchemy.org/
+# - Pydantic documentation: https://docs.pydantic.dev/
+# - Python-Jose documentation: https://python-jose.readthedocs.io/
+# - Passlib documentation: https://passlib.readthedocs.io/
+# - spaCy documentation: https://spacy.io/
+# - en_core_web_sm model documentation: https://spacy.io/models/en

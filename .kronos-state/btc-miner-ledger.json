@@ -1,0 +1,28 @@
+{
+  "blocks": [
+    {
+      "id": "blk_3f9bc739068a",
+      "height": 981149,
+      "blockHash": "00031f6451b1cf8f618607d4734a516a4b707517f181b4a9b9ad39f2412e74ab",
+      "prevBlockHash": "0000000000000000000149272081ebdf1cfa87d74fc87c239035beae04617b00",
+      "merkleRoot": "a41b7e4e97a8f17415769f3678bda5ea60917d1dc7bc6d0940649c51cf4e928c",
+      "version": 536870912,
+      "timestamp": 1797929786,
+      "bits": 520355839,
+      "bitsHex": "0x1f03ffff",
+      "nonce": 1278,
+      "zeroBits": 14,
+      "header80Hex": "00000020007b6104aebe3590237cc84fd787fa1cdfeb81202749010000000000000000008c924ecf519c6440096dbcc71d7d9160eaa5bd78369f761574f1a8974e7e1ba43a3b2a6bffff031ffe040000",
+      "payoutAddress": "bc1qsovereignkronosipfsminer00000000000000",
+      "rewardBtc": 3.125,
+      "verifiedByServer": true,
+      "networkMode": "regtest-local-pow",
+      "minedAt": "2026-12-22T08:56:26.518Z"
+    }
+  ],
+  "totalSubmittedHashes": 640,
+  "bestZeroBits": 14,
+  "bestHash": "00031f6451b1cf8f618607d4734a516a4b707517f181b4a9b9ad39f2412e74ab",
+  "totalLocalRewardBtc": 3.125,
+  "updatedAt": "2026-12-22T08:56:26.518Z"
+}

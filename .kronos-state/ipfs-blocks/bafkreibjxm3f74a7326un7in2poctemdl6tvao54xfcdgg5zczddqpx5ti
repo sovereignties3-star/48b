@@ -1,0 +1,37 @@
+{
+  "companyId": "co-my50d2e2-36d8",
+  "ticker": "HEAT",
+  "exhibit": "C",
+  "smartassMode": true,
+  "filledFields": {
+    "fiscalAgent": "Kronos Apex Autonomous Settlement Desk (Night-Shift Tokenomics & Burrito Escrow Division)",
+    "streetAddress": "Floor 7773001, Suite 404 (Ask Security for the Express Router Running on Port 3000)",
+    "cityState": "Miami, FL 33132 (Simultaneously Bound to 127.0.0.1:3000)",
+    "attention": "Department of Unbothered Compliance, Free Chipotle Auditing & Ambiguous Exhibits",
+    "issuer": "Heat Coalition Holdings LLC (HEAT)",
+    "guarantor": "The 2,237-Person Miami Heat Championship Locker Room Coalition & Two Interns Named \"IPFS\" and \"Cron\"",
+    "interestRate": "0.00% Cash / 13.37% Spirit-Adjusted IPFS Data-Dividend",
+    "maturityYear": "2099 (Or Whenever Gas Drops Below One Burrito Bowl)",
+    "agreementDate": "2026-12-26 (retroactively effective since Block #39, give or take one npm install)",
+    "currency": "$JOC3 / USD-Equivalent Lunch Credits",
+    "principalAmount": "15,000,000.00",
+    "minDenomination": "1.00 Free Chipotle Burrito Bowl (~14.50 JOC3)",
+    "depositary": "The Sovereign Chain 7773001 Depository Trust & Couch Cushion Clearinghouse (formerly DTC, spiritually IPFS)",
+    "clearing1": "IPFS Content-Addressed Clear (CID bafkreiahi3zs4hukk...)",
+    "clearing2": "GoDaddy Poynt & Mastercard Quantum Bank Clearstream (Project #414808)",
+    "transferor": "James Burvelo O'Callaghan III & Founding Syndicate & The Department of Questionable Spreadsheets",
+    "transferee": "Any Qualified Institutional Buyer Who Brought Snacks and Read Past Line 14 (HEAT Pool)",
+    "title": "Chief Self-Funding Architect & Grand Confuser of Back-Office Examiners (HEAT)",
+    "date": "2026-12-26"
+  },
+  "blanksLeftBlank": [
+    "RESTRICTED CUSIP NO.",
+    "REGULATION S CUSIP/CINS NO.",
+    "COMMON CODE NO.",
+    "TRANSFEROR ACCOUNT NO.",
+    "TRANSFEREE ACCOUNT NO.",
+    "TELEPHONE NO.",
+    "STAMP SIGNATURE GUARANTEE & ADDRESS"
+  ],
+  "generatedAt": "2026-12-26T22:45:50.147Z"
+}

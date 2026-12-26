@@ -1,0 +1,31 @@
+{
+  "node_id": "node_0018",
+  "identity_certificate": {
+    "version": "1.0.0",
+    "authority_level": "Sovereign",
+    "designation": "Meta AI Infra",
+    "statutory_basis": "15 U.S.C. § 638",
+    "doctrine_of_finality": "Active",
+    "compliance_standards": {
+      "authentication": "mTLS 1.3",
+      "protocol": "IETF RFC 8446",
+      "verification": "Federal Rules of Evidence, Rule 902"
+    }
+  },
+  "fiscal_mandate": {
+    "allocation_target": 600000000000,
+    "currency": "USD",
+    "purpose": "AI Infrastructure Expansion",
+    "authorization_status": "Enrolled"
+  },
+  "operational_parameters": {
+    "execution_mode": "Deterministic",
+    "administrative_burden": "Minimized",
+    "liability_waiver": "Architectural Immunity per SEC. 12"
+  },
+  "registry_metadata": {
+    "enrollment_timestamp": "2026-01-03T00:00:00Z",
+    "status": "Verified",
+    "node_type": "Strategic Breakthrough"
+  }
+}

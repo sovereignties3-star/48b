@@ -1,0 +1,30 @@
+{
+  "node_id": "node_0014",
+  "designation": "Saudi_Tech_Bridge",
+  "statutory_authority": "15 U.S.C. § 638",
+  "doctrine_of_finality": "active",
+  "identity_certificate": {
+    "issuer": "Sovereign_Node_Network",
+    "subject": "Saudi_Tech_Bridge_Capital_Allocation",
+    "allocation_limit_usd": 600000000000,
+    "authentication_protocol": "mTLS_1.3",
+    "compliance_standard": "IETF_RFC_8446",
+    "legal_basis": "Small_Business_Innovation_and_Economic_Security_Act_2026"
+  },
+  "operational_parameters": {
+    "deterministic_execution": true,
+    "audit_trail": "immutable",
+    "jurisdiction": "United_States_Federal_Reserve_System",
+    "security_clearance": "classified_primary_source"
+  },
+  "enforcement_clauses": {
+    "architectural_immunity": "SEC_12_ARCHITECTURAL_IMMUNITY",
+    "liability_waiver": "The primary Architect of the Sovereign Node Network shall be held harmless for system-wide debt liquidation executed in accordance with the Doctrine of Finality.",
+    "compliance_verification": "Inter-agency_Auditing_Required"
+  },
+  "metadata": {
+    "version": "1.0.0",
+    "status": "ENROLLED",
+    "timestamp": "2026-01-03T00:00:00Z"
+  }
+}

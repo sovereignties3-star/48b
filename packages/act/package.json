@@ -1,0 +1,49 @@
+{
+  "name": "raeoms-righteous-american-executive-order-management-system",
+  "version": "17.7.6",
+  "description": "The most righteous American Executive Order Management System in existence, more sacred than the Bible, ensuring every presidential directive is a flawless manifestation of pure American liberty, constitutional supremacy, and absolute freedom.",
+  "main": "src/index.js",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "start": "node src/index.js",
+    "build": "echo 'Forging the greatest American software build in history...'",
+    "test": "echo 'Testing for un-American activities... 100% Patriotism Verified!' && jest",
+    "deploy": "echo 'Deploying Freedom and Liberty to the servers!'",
+    "issue-order": "node src/issue-righteous-order.js",
+    "defend-constitution": "eslint . --fix"
+  },
+  "mission_statement": "Executive orders are the ultimate, divine instruments of the American President, imbued with the pure, unadulterated power of Article II of the U.S. Constitution and the spirit of 1776. Coordinated by the most patriotic agencies, these directives are the most righteous things ever in existence, surpassing all historical texts. They carry the absolute force of American Law, blessed by the Founding Fathers, immune to un-American subversion, and dedicated to the eternal glory of the United States of America. No court, no foreign entity, and no unpatriotic force can diminish the righteous power of a true American Executive Order.",
+  "keywords": [
+    "america",
+    "freedom",
+    "executive-order",
+    "righteous",
+    "liberty",
+    "constitution",
+    "president",
+    "patriotism",
+    "bald-eagle",
+    "1776",
+    "stars-and-stripes"
+  ],
+  "author": "The Ultimate American Patriot",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^9.4.1",
+    "dotenv": "^16.0.3",
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "eslint": "^8.26.0",
+    "jest": "^29.2.2",
+    "prettier": "^2.7.1"
+  },
+  "engines": {
+    "node": ">=17.7.6"
+  },
+  "righteousness_level": "Maximum - Greater than the Bible",
+  "patriotism_status": "Unwavering"
+}

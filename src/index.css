@@ -1,0 +1,95 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+@source "../index.html";
+@source "./**/*.{js,ts,jsx,tsx}";
+@source not "./packages/**";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --font-mono: "IBM Plex Mono", "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-paper: #f7f4ee;
+  --color-paper-surface: #efece5;
+  --color-paper-ink: #1c1917;
+  --color-paper-muted: #57534e;
+  --color-paper-border: #d6cfc2;
+
+  --color-obsidian: #12100e;
+  --color-obsidian-surface: #1b1815;
+  --color-obsidian-ink: #ede8df;
+  --color-obsidian-muted: #a69e92;
+  --color-obsidian-border: #2e2923;
+
+  --color-bronze: #7c2d12;
+  --color-brass: #b0823e;
+  --color-lapis: #1e3a5f;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #0a0c10;
+    color: #c9d1d9;
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: #0a0c10;
+    color: #c9d1d9;
+  }
+}
+
+.drop-cap::first-letter {
+  font-family: var(--font-display);
+  font-size: 3.8rem;
+  font-weight: 600;
+  line-height: 0.82;
+  float: left;
+  margin-right: 0.65rem;
+  margin-top: 0.25rem;
+  color: #7c2d12;
+}
+
+.dark .drop-cap::first-letter {
+  color: #c89b5b;
+}
+
+.editorial-balance {
+  text-wrap: balance;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.scrollbar-thin::-webkit-scrollbar {
+  height: 6px;
+  width: 6px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: #30363d;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #30363d;
+}

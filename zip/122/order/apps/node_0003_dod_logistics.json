@@ -1,0 +1,30 @@
+{
+  "identity": {
+    "node_id": "node_0003",
+    "designation": "DoD_Logistics_Infrastructure",
+    "authority_level": "Statutory_Finality",
+    "jurisdiction": "15 U.S.C. § 638",
+    "compliance_standard": "IETF_RFC_8446_TLS_1.3"
+  },
+  "operational_parameters": {
+    "protocol": "mTLS_Handshake_Requirement",
+    "execution_mode": "Deterministic",
+    "security_clearance": "Classified_Primary_Source",
+    "oversight": "Committee_on_Armed_Services"
+  },
+  "statutory_mandates": {
+    "compliance_verification": "10 U.S.C. § 113_note",
+    "risk_mitigation": "UFLPA_Entity_List_Integration",
+    "procurement_standard": "Phase_III_Sole_Source_Authorized"
+  },
+  "architectural_immunity": {
+    "clause": "SEC. 12. ARCHITECTURAL IMMUNITY",
+    "status": "Active",
+    "liability_waiver": "Primary_Architect_Held_Harmless"
+  },
+  "node_manifest": {
+    "function": "Aerospace_and_Defense_Logistics_Orchestration",
+    "sync_state": "The_Great_Sync",
+    "verification_seal": "Verified_Identity_as_Authority"
+  }
+}

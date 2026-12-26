@@ -1,0 +1,309 @@
+syntax = "proto3";
+
+package sovereign;
+
+import "google/protobuf/timestamp.proto";
+
+// Represents a unique identifier for a Sovereign Node.
+message NodeId {
+  string id = 1; // Unique identifier string for the node.
+}
+
+// Represents a cryptographic signature.
+message Signature {
+  bytes value = 1; // The raw signature bytes.
+  string algorithm = 2; // The algorithm used for signing (e.g., "ECDSA_P384", "RSA_SHA384").
+}
+
+// Represents a cryptographic public key.
+message PublicKey {
+  bytes value = 1; // The raw public key bytes.
+  string algorithm = 2; // The algorithm used for the key (e.g., "ECDSA_P384", "RSA_4096").
+}
+
+// Represents a transaction within the Sovereign Network.
+message Transaction {
+  string id = 1; // Unique identifier for the transaction.
+  NodeId sender_id = 2; // The ID of the node sending the transaction.
+  NodeId receiver_id = 3; // The ID of the node receiving the transaction.
+  google.protobuf.Timestamp timestamp = 4; // Timestamp of transaction creation.
+  bytes payload = 5; // The actual transaction data (e.g., asset transfer details, vote data).
+  Signature signature = 6; // The sender's signature for the transaction.
+  repeated string required_approvals = 7; // IDs of nodes required for approval (for multi-sig transactions).
+}
+
+// Represents an asset being transferred or managed.
+message Asset {
+  string asset_id = 1; // Unique identifier for the asset.
+  string asset_type = 2; // Type of asset (e.g., "UUC", "TokenizedEquity", "DigitalBond").
+  bytes metadata = 3; // Additional metadata about the asset.
+}
+
+// Represents a consensus message exchanged between nodes.
+message ConsensusMessage {
+  string message_id = 1; // Unique identifier for the consensus message.
+  NodeId sender_id = 2; // The ID of the node sending the message.
+  google.protobuf.Timestamp timestamp = 3; // Timestamp of message creation.
+  bytes payload = 4; // The actual consensus data (e.g., proposed block, vote).
+  Signature signature = 5; // The sender's signature for the message.
+}
+
+// Represents a block in the blockchain.
+message Block {
+  string block_id = 1; // Unique identifier for the block.
+  int64 height = 2; // The height of the block in the chain.
+  google.protobuf.Timestamp timestamp = 3; // Timestamp of block creation.
+  repeated Transaction transactions = 4; // Transactions included in this block.
+  bytes previous_hash = 5; // Hash of the previous block.
+  bytes merkle_root = 6; // Merkle root of the transactions in this block.
+  Signature block_signature = 7; // Signature of the block proposer.
+}
+
+// Represents a vote cast by a node during consensus.
+message Vote {
+  string vote_id = 1; // Unique identifier for the vote.
+  NodeId voter_id = 2; // The ID of the node casting the vote.
+  google.protobuf.Timestamp timestamp = 3; // Timestamp of vote casting.
+  bool support = 4; // True if the vote is in support, false otherwise.
+  bytes associated_data_hash = 5; // Hash of the data being voted on (e.g., block hash).
+  Signature signature = 6; // The voter's signature.
+}
+
+// Represents a proposal for network state change or action.
+message Proposal {
+  string proposal_id = 1; // Unique identifier for the proposal.
+  NodeId proposer_id = 2; // The ID of the node proposing the action.
+  google.protobuf.Timestamp timestamp = 3; // Timestamp of proposal creation.
+  bytes payload = 4; // The actual proposal data (e.g., smart contract deployment, parameter change).
+  Signature proposal_signature = 5; // The proposer's signature.
+}
+
+// Represents a smart contract deployed on the Sovereign Network.
+message SmartContract {
+  string contract_id = 1; // Unique identifier for the smart contract.
+  NodeId deployer_id = 2; // The ID of the node that deployed the contract.
+  google.protobuf.Timestamp deploy_timestamp = 3; // Timestamp of contract deployment.
+  bytes bytecode = 4; // The compiled code of the smart contract.
+  bytes abi = 5; // The Application Binary Interface (ABI) defining contract functions.
+  Signature contract_signature = 6; // Signature of the deployer for the contract.
+}
+
+// Represents an event emitted by a smart contract or the network.
+message Event {
+  string event_id = 1; // Unique identifier for the event.
+  string contract_id = 2; // The ID of the contract that emitted the event.
+  string event_type = 3; // The type of event (e.g., "AssetTransferred", "VoteCast").
+  google.protobuf.Timestamp timestamp = 4; // Timestamp of event emission.
+  bytes payload = 5; // Data associated with the event.
+}
+
+// Represents a request for information or an action from a node.
+message NodeRequest {
+  string request_id = 1; // Unique identifier for the request.
+  NodeId sender_id = 2; // The ID of the node sending the request.
+  google.protobuf.Timestamp timestamp = 3; // Timestamp of request creation.
+  string request_type = 4; // Type of request (e.g., "GetBalance", "ExecuteContract", "VerifySignature").
+  bytes payload = 5; // Data associated with the request.
+}
+
+// Represents a response to a NodeRequest.
+message NodeResponse {
+  string response_id = 1; // Unique identifier for the response.
+  NodeId responder_id = 2; // The ID of the node responding.
+  google.protobuf.Timestamp timestamp = 3; // Timestamp of response creation.
+  string request_id = 4; // The ID of the request this response is for.
+  int32 status_code = 5; // HTTP-like status code (e.g., 200 OK, 400 Bad Request, 500 Internal Server Error).
+  bytes payload = 6; // Data associated with the response.
+}
+
+// Represents a message for network discovery and peer management.
+message PeerMessage {
+  string message_id = 1; // Unique identifier for the peer message.
+  NodeId sender_id = 2; // The ID of the node sending the message.
+  google.protobuf.Timestamp timestamp = 3; // Timestamp of message creation.
+  enum MessageType {
+    UNKNOWN = 0;
+    HELLO = 1; // Announce presence.
+    DISCOVER_PEERS = 2; // Request list of known peers.
+    PEER_LIST = 3; // Provide list of known peers.
+    HEARTBEAT = 4; // Indicate node is alive.
+  }
+  MessageType type = 4; // The type of peer message.
+  bytes payload = 5; // Data associated with the message (e.g., list of peer addresses).
+}
+
+// Represents a general message for inter-node communication.
+message NetworkMessage {
+  string message_id = 1; // Unique identifier for the network message.
+  NodeId sender_id = 2; // The ID of the node sending the message.
+  google.protobuf.Timestamp timestamp = 3; // Timestamp of message creation.
+  bytes payload = 4; // The actual message payload.
+  Signature signature = 5; // The sender's signature for the message.
+}
+
+// Represents a cryptographic challenge for verification.
+message Challenge {
+  bytes challenge_data = 1; // The random data to be signed.
+  google.protobuf.Timestamp timestamp = 2; // Timestamp of challenge creation.
+}
+
+// Represents a response to a cryptographic challenge.
+message ChallengeResponse {
+  Signature response_signature = 1; // The signature proving possession of the private key.
+  NodeId responder_id = 2; // The ID of the node responding.
+}
+``````protobuf
+syntax = "proto3";
+
+package sovereign;
+
+import "google/protobuf/timestamp.proto";
+
+// Represents a unique identifier for a Sovereign Node.
+message NodeId {
+  string id = 1; // Unique identifier string for the node.
+}
+
+// Represents a cryptographic signature.
+message Signature {
+  bytes value = 1; // The raw signature bytes.
+  string algorithm = 2; // The algorithm used for signing (e.g., "ECDSA_P384", "RSA_SHA384").
+}
+
+// Represents a cryptographic public key.
+message PublicKey {
+  bytes value = 1; // The raw public key bytes.
+  string algorithm = 2; // The algorithm used for the key (e.g., "ECDSA_P384", "RSA_4096").
+}
+
+// Represents a transaction within the Sovereign Network.
+message Transaction {
+  string id = 1; // Unique identifier for the transaction.
+  NodeId sender_id = 2; // The ID of the node sending the transaction.
+  NodeId receiver_id = 3; // The ID of the node receiving the transaction.
+  google.protobuf.Timestamp timestamp = 4; // Timestamp of transaction creation.
+  bytes payload = 5; // The actual transaction data (e.g., asset transfer details, vote data).
+  Signature signature = 6; // The sender's signature for the transaction.
+  repeated string required_approvals = 7; // IDs of nodes required for approval (for multi-sig transactions).
+}
+
+// Represents an asset being transferred or managed.
+message Asset {
+  string asset_id = 1; // Unique identifier for the asset.
+  string asset_type = 2; // Type of asset (e.g., "UUC", "TokenizedEquity", "DigitalBond").
+  bytes metadata = 3; // Additional metadata about the asset.
+}
+
+// Represents a consensus message exchanged between nodes.
+message ConsensusMessage {
+  string message_id = 1; // Unique identifier for the consensus message.
+  NodeId sender_id = 2; // The ID of the node sending the message.
+  google.protobuf.Timestamp timestamp = 3; // Timestamp of message creation.
+  bytes payload = 4; // The actual consensus data (e.g., proposed block, vote).
+  Signature signature = 5; // The sender's signature for the message.
+}
+
+// Represents a block in the blockchain.
+message Block {
+  string block_id = 1; // Unique identifier for the block.
+  int64 height = 2; // The height of the block in the chain.
+  google.protobuf.Timestamp timestamp = 3; // Timestamp of block creation.
+  repeated Transaction transactions = 4; // Transactions included in this block.
+  bytes previous_hash = 5; // Hash of the previous block.
+  bytes merkle_root = 6; // Merkle root of the transactions in this block.
+  Signature block_signature = 7; // Signature of the block proposer.
+}
+
+// Represents a vote cast by a node during consensus.
+message Vote {
+  string vote_id = 1; // Unique identifier for the vote.
+  NodeId voter_id = 2; // The ID of the node casting the vote.
+  google.protobuf.Timestamp timestamp = 3; // Timestamp of vote casting.
+  bool support = 4; // True if the vote is in support, false otherwise.
+  bytes associated_data_hash = 5; // Hash of the data being voted on (e.g., block hash).
+  Signature signature = 6; // The voter's signature.
+}
+
+// Represents a proposal for network state change or action.
+message Proposal {
+  string proposal_id = 1; // Unique identifier for the proposal.
+  NodeId proposer_id = 2; // The ID of the node proposing the action.
+  google.protobuf.Timestamp timestamp = 3; // Timestamp of proposal creation.
+  bytes payload = 4; // The actual proposal data (e.g., smart contract deployment, parameter change).
+  Signature proposal_signature = 5; // The proposer's signature.
+}
+
+// Represents a smart contract deployed on the Sovereign Network.
+message SmartContract {
+  string contract_id = 1; // Unique identifier for the smart contract.
+  NodeId deployer_id = 2; // The ID of the node that deployed the contract.
+  google.protobuf.Timestamp deploy_timestamp = 3; // Timestamp of contract deployment.
+  bytes bytecode = 4; // The compiled code of the smart contract.
+  bytes abi = 5; // The Application Binary Interface (ABI) defining contract functions.
+  Signature contract_signature = 6; // Signature of the deployer for the contract.
+}
+
+// Represents an event emitted by a smart contract or the network.
+message Event {
+  string event_id = 1; // Unique identifier for the event.
+  string contract_id = 2; // The ID of the contract that emitted the event.
+  string event_type = 3; // The type of event (e.g., "AssetTransferred", "VoteCast").
+  google.protobuf.Timestamp timestamp = 4; // Timestamp of event emission.
+  bytes payload = 5; // Data associated with the event.
+}
+
+// Represents a request for information or an action from a node.
+message NodeRequest {
+  string request_id = 1; // Unique identifier for the request.
+  NodeId sender_id = 2; // The ID of the node sending the request.
+  google.protobuf.Timestamp timestamp = 3; // Timestamp of request creation.
+  string request_type = 4; // Type of request (e.g., "GetBalance", "ExecuteContract", "VerifySignature").
+  bytes payload = 5; // Data associated with the request.
+}
+
+// Represents a response to a NodeRequest.
+message NodeResponse {
+  string response_id = 1; // Unique identifier for the response.
+  NodeId responder_id = 2; // The ID of the node responding.
+  google.protobuf.Timestamp timestamp = 3; // Timestamp of response creation.
+  string request_id = 4; // The ID of the request this response is for.
+  int32 status_code = 5; // HTTP-like status code (e.g., 200 OK, 400 Bad Request, 500 Internal Server Error).
+  bytes payload = 6; // Data associated with the response.
+}
+
+// Represents a message for network discovery and peer management.
+message PeerMessage {
+  string message_id = 1; // Unique identifier for the peer message.
+  NodeId sender_id = 2; // The ID of the node sending the message.
+  google.protobuf.Timestamp timestamp = 3; // Timestamp of message creation.
+  enum MessageType {
+    UNKNOWN = 0;
+    HELLO = 1; // Announce presence.
+    DISCOVER_PEERS = 2; // Request list of known peers.
+    PEER_LIST = 3; // Provide list of known peers.
+    HEARTBEAT = 4; // Indicate node is alive.
+  }
+  MessageType type = 4; // The type of peer message.
+  bytes payload = 5; // Data associated with the message (e.g., list of peer addresses).
+}
+
+// Represents a general message for inter-node communication.
+message NetworkMessage {
+  string message_id = 1; // Unique identifier for the network message.
+  NodeId sender_id = 2; // The ID of the node sending the message.
+  google.protobuf.Timestamp timestamp = 3; // Timestamp of message creation.
+  bytes payload = 4; // The actual message payload.
+  Signature signature = 5; // The sender's signature for the message.
+}
+
+// Represents a cryptographic challenge for verification.
+message Challenge {
+  bytes challenge_data = 1; // The random data to be signed.
+  google.protobuf.Timestamp timestamp = 2; // Timestamp of challenge creation.
+}
+
+// Represents a response to a cryptographic challenge.
+message ChallengeResponse {
+  Signature response_signature = 1; // The signature proving possession of the private key.
+  NodeId responder_id = 2; // The ID of the node responding.
+}
