@@ -1,0 +1,3525 @@
+{
+  "reportId": "citi_ts_report_2026-12-24T22-24-59-807Z_0127",
+  "generatedAt": "2026-12-24T22:24:59.807Z",
+  "executionTimestamp": "2026-12-24T22:24:59.807Z",
+  "targetHost": "local-in-process (no outbound network)",
+  "tokenIssuer": "kronos-app-issued",
+  "tokenVerified": true,
+  "environment": "app-issued",
+  "allowLiveMutations": false,
+  "mtlsConfigured": false,
+  "chainedIdsUsed": {},
+  "rejectedDuplicates": [
+    {
+      "file": "cARDS.service(1).ts",
+      "canonicalFile": "cards.service.ts",
+      "normalizedKey": "cards.service.ts",
+      "reason": "normalized-filename-collision",
+      "sha256": "8cbabf2687534fadccd7f78e07eec5d3b233f7c45369138c6181eaac1c45edac",
+      "bytes": 9323,
+      "skippedOperations": 1
+    },
+    {
+      "file": "cROSSPRODUCTUTILITIES.service(1).ts",
+      "canonicalFile": "crossProductUtilities.service.ts",
+      "normalizedKey": "crossproductutilities.service.ts",
+      "reason": "normalized-filename-collision",
+      "sha256": "229bd0b84c3355d49cff4e91b51d9b5278cccc7e3d8917aa446a6123f61c54c2",
+      "bytes": 8440,
+      "skippedOperations": 1
+    }
+  ],
+  "summary": {
+    "verdict": "78 Local Simulated (NOT Live)",
+    "liveExecuted": {
+      "total": 0,
+      "http2xx": 0,
+      "http4xx": 0,
+      "http5xx": 0
+    },
+    "localSimulated": 78,
+    "skippedMutationLock": 0,
+    "failedOrAuthBlocked": 0,
+    "totalTsFiles": 652,
+    "rawFilesOnDisk": 654,
+    "rejectedDuplicateCount": 2,
+    "integratedFiles": 652,
+    "servicesExecuted": 16,
+    "operationsTotal": 78,
+    "operationsSucceeded": 0,
+    "operationsLive": 0,
+    "operationsLocalEngine": 78,
+    "operationsSkippedMutation": 0,
+    "operationsFailed": 0,
+    "modelsIndexed": 629,
+    "infraFilesIndexed": 7,
+    "totalLatencyMs": 3.93,
+    "latency": {
+      "sampleCount": 78,
+      "minMs": 0.01,
+      "maxMs": 0.18,
+      "meanMs": 0.04,
+      "p50Ms": 0.03,
+      "p95Ms": 0.11,
+      "p99Ms": 0.18,
+      "totalWallMs": 3.93,
+      "histogram": [
+        {
+          "bucket": "<1ms",
+          "count": 78
+        }
+      ]
+    }
+  },
+  "results": [
+    {
+      "operationId": "account.service::accountClosure::1",
+      "serviceFile": "account.service.ts",
+      "serviceClass": "AccountService",
+      "domain": "Account",
+      "methodName": "accountClosure",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/accounts/closure",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.06,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.06,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "199570c0-e864-40c7-8e80-3506988333a3",
+      "requestBodyType": "AccountClosureRequest",
+      "responseType": "AccountClosureResponse",
+      "responsePayload": {
+        "accountClosureReferenceId": 8,
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "account.service.ts",
+          "responseSchema": "AccountClosureResponse",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "accounts.service::creditLimitDecrease::1",
+      "serviceFile": "accounts.service.ts",
+      "serviceClass": "AccountsService",
+      "domain": "Accounts",
+      "methodName": "creditLimitDecrease",
+      "httpMethod": "PUT",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/creditCards/creditLimits/decrease",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.06,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.06,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "6de964c0-e87b-4db2-a35d-c2a6ec4e361d",
+      "requestBodyType": "CreditLimitDecreaseRequest",
+      "responseType": "CreditLimitDecreaseResponse",
+      "responsePayload": {
+        "controlFlowId": "7c6bc8f6-87cd-4664-bebb-71995ce00000",
+        "creditLimitdDecreaseReferenceId": "10361.32",
+        "customerConsentRequiredFlag": true,
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "accounts.service.ts",
+          "responseSchema": "CreditLimitDecreaseResponse",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "accounts.service::creditLimitDecreaseConsent::2",
+      "serviceFile": "accounts.service.ts",
+      "serviceClass": "AccountsService",
+      "domain": "Accounts",
+      "methodName": "creditLimitDecreaseConsent",
+      "httpMethod": "PUT",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/creditCards/creditLimits/decrease/consents",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.02,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.02,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "37f05e9b-d68b-473d-9418-60f4971c5faa",
+      "requestBodyType": "CreditLimitDecreaseConsentRequest",
+      "responseType": "CreditLimitDecreaseConsentResponse",
+      "responsePayload": {
+        "creditLimitdDecreaseReferenceId": "14896.22",
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "accounts.service.ts",
+          "responseSchema": "CreditLimitDecreaseConsentResponse",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "banking.service::getProductDetail::1",
+      "serviceFile": "banking.service.ts",
+      "serviceClass": "BankingService",
+      "domain": "Banking",
+      "methodName": "getProductDetail",
+      "httpMethod": "GET",
+      "url": "https://sandbox.apihub.citi.com/gcb/cds-au/v1/banking/products/prod-ba6b64cf-994",
+      "isMutation": false,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.17,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.17,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "51abf6fb-2ce8-4e0c-b254-880f03b81b01",
+      "requestBodyType": null,
+      "responseType": "ResponseBankingProductById",
+      "responsePayload": {
+        "data": {
+          "bundles": [
+            {
+              "schemaType": "BankingProductBundle",
+              "id": "3e1b66a7-11fe-4407-a8bb-a7f180aa0000",
+              "status": "COMPLETED"
+            }
+          ],
+          "features": [
+            {
+              "schemaType": "BankingProductFeature",
+              "id": "1c105a96-b70b-4059-99a0-3674de0a0000",
+              "status": "VERIFIED"
+            }
+          ],
+          "constraints": [
+            {
+              "schemaType": "BankingProductConstraint",
+              "id": "81b97ccc-8fb7-4d95-944b-86c2624e0000",
+              "status": "ACTIVE"
+            }
+          ],
+          "eligibility": [
+            {
+              "schemaType": "BankingProductEligibility",
+              "id": "956c608e-8eb0-4cff-92c3-948ec58f0000",
+              "status": "VERIFIED"
+            }
+          ],
+          "fees": 29.89,
+          "depositRates": 6.89,
+          "lendingRates": 10.25
+        },
+        "links": {
+          "self": "https://sandbox.apihub.citi.com/gcb/cds-au/v1/banking/products/74962f59-e3d0"
+        },
+        "meta": {
+          "bicCode": "CITIUS33XXX",
+          "lastUpdated": "2026-12-16T17:24:59.804Z",
+          "version": "1.8.0",
+          "totalResult": 22,
+          "campaignUrl": "https://sandbox.apihub.citi.com/gcb/resources/eea4fbe3-c275"
+        },
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "banking.service.ts",
+          "responseSchema": "ResponseBankingProductById",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "banking.service::listProducts::2",
+      "serviceFile": "banking.service.ts",
+      "serviceClass": "BankingService",
+      "domain": "Banking",
+      "methodName": "listProducts",
+      "httpMethod": "GET",
+      "url": "https://sandbox.apihub.citi.com/gcb/cds-au/v1/banking/products",
+      "isMutation": false,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.09,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.09,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "e29db272-0030-41de-8bf7-a3c0d6419e71",
+      "requestBodyType": null,
+      "responseType": "ResponseBankingProductList",
+      "responsePayload": {
+        "data": {
+          "products": [
+            {
+              "schemaType": "BankingProductV2",
+              "id": "a89585e0-a8ea-4d53-99eb-5731e65e0000",
+              "status": "PENDING_REVIEW"
+            }
+          ]
+        },
+        "links": {
+          "self": "https://sandbox.apihub.citi.com/gcb/cds-au/v1/banking/products",
+          "first": "https://sandbox.apihub.citi.com/gcb/cds-au/v1/banking/products",
+          "prev": "https://sandbox.apihub.citi.com/gcb/cds-au/v1/banking/products",
+          "next": "https://sandbox.apihub.citi.com/gcb/cds-au/v1/banking/products",
+          "last": "https://sandbox.apihub.citi.com/gcb/cds-au/v1/banking/products"
+        },
+        "meta": {
+          "totalRecords": 22,
+          "totalPages": 1
+        },
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "banking.service.ts",
+          "responseSchema": "ResponseBankingProductList",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "cards.service::bNMOAPIBankingDigitalRegulatory::1",
+      "serviceFile": "cards.service.ts",
+      "serviceClass": "CardsService",
+      "domain": "Cards",
+      "methodName": "bNMOAPIBankingDigitalRegulatory",
+      "httpMethod": "GET",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/my/bnm/cards",
+      "isMutation": false,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.09,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.09,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "30d77215-55b9-42b0-ac33-cdd603eb6a37",
+      "requestBodyType": null,
+      "responseType": "ProductResponse",
+      "responsePayload": {
+        "meta": {
+          "bicCode": "CITIUS33XXX",
+          "lastUpdated": "2026-11-29T02:24:59.804Z",
+          "version": "2.7.0",
+          "totalResult": 11,
+          "campaignUrl": "https://sandbox.apihub.citi.com/gcb/resources/e08ec00f-9afd"
+        },
+        "data": [
+          {
+            "productDetails": {
+              "schemaType": "DataProductDetails",
+              "id": "3e872ccb-5000-4956-a5c7-17a5d4fb0000",
+              "status": "ACTIVE"
+            },
+            "requirements": {
+              "schemaType": "DataRequirements",
+              "id": "2493e387-aa8b-403c-bbce-2b90e6dc0000",
+              "status": "OPEN"
+            },
+            "productOfferings": {
+              "schemaType": "DataProductOfferings",
+              "id": "eca182b2-f2e5-464e-aab2-8c8678d60000",
+              "status": "VERIFIED"
+            },
+            "feesCharges": 26.55,
+            "promotions": {
+              "schemaType": "DataPromotions",
+              "id": "fab391bc-7a97-458a-8fae-2699a4230000",
+              "status": "ACTIVE"
+            }
+          }
+        ],
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cards.service.ts",
+          "responseSchema": "ProductResponse",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "cards.service::eppLoanBookingConfirmation::2",
+      "serviceFile": "cards.service.ts",
+      "serviceClass": "CardsService",
+      "domain": "Cards",
+      "methodName": "eppLoanBookingConfirmation",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/creditCards/card-8c5424b9-4f1/easyPaymentPlans/bookings/confirmation",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.06,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.06,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "21d2fbcd-0092-4596-aa22-6edf7a2dae70",
+      "requestBodyType": "EppLoanBookingConfirmationRequest",
+      "responseType": "EppLoanBookingConfirmationResponse",
+      "responsePayload": {
+        "eppTransaction": {
+          "referenceId": "92e794ce-da87-4796-9772-3fad95330000",
+          "installmentAmount": 10916.33,
+          "principalAmount": 11261.22,
+          "installmentInterestAmount": 11763.62,
+          "initialInterestAmount": 18130.14,
+          "statementUnpaidBalanceAmount": 12607.65
+        },
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cards.service.ts",
+          "responseSchema": "EppLoanBookingConfirmationResponse",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "cards.service::initiateCreditChargeCardCorporateCardsClosure::3",
+      "serviceFile": "cards.service.ts",
+      "serviceClass": "CardsService",
+      "domain": "Cards",
+      "methodName": "initiateCreditChargeCardCorporateCardsClosure",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/partner/v1/creditChargeCard/corporateCards/closure",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.03,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.03,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "ed773bde-ac14-4d40-ba85-ac5db9263f00",
+      "requestBodyType": "InitiateCreditChargeCardCorporateCardsClosureRequest",
+      "responseType": "InitiateCreditChargeCardCorporateCardsClosureResponse",
+      "responsePayload": {
+        "cancellationReferenceId": "c2958ee0-07a6-4479-a00a-af3baede0000",
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cards.service.ts",
+          "responseSchema": "InitiateCreditChargeCardCorporateCardsClosureResponse",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "cards.service::multiCurrencyAccountEnrollment::4",
+      "serviceFile": "cards.service.ts",
+      "serviceClass": "CardsService",
+      "domain": "Cards",
+      "methodName": "multiCurrencyAccountEnrollment",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v2/cards/card-825a67c2-7fc/multiCurrencyAccounts/enrollments",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.03,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.03,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "ffe3106d-6ce7-4720-9704-18c8484a190e",
+      "requestBodyType": "MultiCurrencyAccountEnrollmentRequest",
+      "responseType": "MultiCurrencyAccountEnrollmentResponse",
+      "responsePayload": {
+        "cardId": "c61e61fd-42fb-48c9-a284-3fee7d020000",
+        "enrollmentStatusFlag": "OPEN",
+        "accountDetails": 7,
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cards.service.ts",
+          "responseSchema": "MultiCurrencyAccountEnrollmentResponse",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "cards.service::multiCurrencyAccountEnrollmentWithCurrency::5",
+      "serviceFile": "cards.service.ts",
+      "serviceClass": "CardsService",
+      "domain": "Cards",
+      "methodName": "multiCurrencyAccountEnrollmentWithCurrency",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v2/cards/card-85e75463-e91/multiCurrencyAccounts/enrollments/currency",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.02,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.02,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "2fc533e7-821e-4fbd-ab1b-b7c9d0e72e37",
+      "requestBodyType": "MultiCurrencyAccountEnrollmentWithCurrencyRequest",
+      "responseType": "MultiCurrencyAccountEnrollmentWithCurrencyResponse",
+      "responsePayload": {
+        "accountDetails": 5,
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cards.service.ts",
+          "responseSchema": "MultiCurrencyAccountEnrollmentWithCurrencyResponse",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "cards.service::partnerCardListing::6",
+      "serviceFile": "cards.service.ts",
+      "serviceClass": "CardsService",
+      "domain": "Cards",
+      "methodName": "partnerCardListing",
+      "httpMethod": "GET",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/partner/v1/cards",
+      "isMutation": false,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.03,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.03,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "0623b13c-1cca-4cc8-bac1-2f105c2f36b7",
+      "requestBodyType": null,
+      "responseType": "PartnerCardListingResponse",
+      "responsePayload": {
+        "partnerCardDetails": [
+          {
+            "cardId": "c8328fac-a4dc-4d5d-a6fc-22eaed2d0000",
+            "displayCardNumber": "XXXX-XXXX-XXXX-2937"
+          }
+        ],
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cards.service.ts",
+          "responseSchema": "PartnerCardListingResponse",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "cards.service::requestCreditChargeCardCorporateCardsSuspensionAndCashLimitAllowed::7",
+      "serviceFile": "cards.service.ts",
+      "serviceClass": "CardsService",
+      "domain": "Cards",
+      "methodName": "requestCreditChargeCardCorporateCardsSuspensionAndCashLimitAllowed",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/partner/v1/creditChargeCard/corporateCards/suspensionAndCashLimitAllowed",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.02,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.02,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "64d5cd73-6759-435b-9e9a-7ae28de64361",
+      "requestBodyType": "RequestCreditChargeCardCorporateCardsSuspensionAndCashLimitAllowedRequest",
+      "responseType": "any",
+      "responsePayload": {
+        "fixture": "SIMULATED_FIXTURE",
+        "status": "OPEN",
+        "operation": "requestCreditChargeCardCorporateCardsSuspensionAndCashLimitAllowed",
+        "service": "CardsService",
+        "transactionId": "f38c83d2-33c0-4db3-947e-1fa51dc40000",
+        "timestamp": "2026-12-08T17:24:59.804Z",
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cards.service.ts",
+          "responseSchema": "any",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "cards.service::requestCreditChargeCardFulfillmentArrangementCorporateCardsDamageReplacement::8",
+      "serviceFile": "cards.service.ts",
+      "serviceClass": "CardsService",
+      "domain": "Cards",
+      "methodName": "requestCreditChargeCardFulfillmentArrangementCorporateCardsDamageReplacement",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/partner/v1/creditChargeCard/corporateCards/cardReplacement",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.03,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.03,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "ac01ee05-7234-48ac-b5ff-d7cbaee63db9",
+      "requestBodyType": "RequestCreditChargeCardFulfillmentArrangementCorporateCardsDamageReplacementRequest",
+      "responseType": "RequestCreditChargeCardFulfillmentArrangementCorporateCardsDamageReplacementResponse",
+      "responsePayload": {
+        "uniqueReferenceNumber": "sim-uniqueRefere-7bb33c",
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cards.service.ts",
+          "responseSchema": "RequestCreditChargeCardFulfillmentArrangementCorporateCardsDamageReplacementResponse",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "cards.service::requestCreditChargeCardFulfillmentArrangementCreditPlanEppRefund::9",
+      "serviceFile": "cards.service.ts",
+      "serviceClass": "CardsService",
+      "domain": "Cards",
+      "methodName": "requestCreditChargeCardFulfillmentArrangementCreditPlanEppRefund",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/creditChargeCard/creditPlan/epp/refund",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.02,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.02,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "19d5855e-480e-464c-89f7-abc7f4632cd7",
+      "requestBodyType": "RequestCreditChargeCardFulfillmentArrangementCreditPlanEppRefundRequest",
+      "responseType": "any",
+      "responsePayload": {
+        "fixture": "SIMULATED_FIXTURE",
+        "status": "VERIFIED",
+        "operation": "requestCreditChargeCardFulfillmentArrangementCreditPlanEppRefund",
+        "service": "CardsService",
+        "transactionId": "58962825-de53-4aa4-8d43-4a8330850000",
+        "timestamp": "2026-12-11T00:24:59.804Z",
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cards.service.ts",
+          "responseSchema": "any",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "cards.service::retrieveCreditChargeCardCorporateCardsCashLimit::10",
+      "serviceFile": "cards.service.ts",
+      "serviceClass": "CardsService",
+      "domain": "Cards",
+      "methodName": "retrieveCreditChargeCardCorporateCardsCashLimit",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/partner/v1/creditChargeCard/corporateCards/cashLimit/retrieve",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.02,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.02,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "0e12e220-2341-4d17-a97c-02ff491e9c5f",
+      "requestBodyType": "RetrieveCreditChargeCardCorporateCardsCashLimitRequest",
+      "responseType": "RetrieveCreditChargeCardCorporateCardsCashLimitResponse",
+      "responsePayload": {
+        "maximumDailyCashLimitAmount": 16997.91,
+        "maximumWeeklyCashLimitAmount": 786.68,
+        "maximumMonthlyCashLimitAmount": 12957.13,
+        "maximumIndividualTxnLimitAmount": 2872.12,
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cards.service.ts",
+          "responseSchema": "RetrieveCreditChargeCardCorporateCardsCashLimitResponse",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "cards.service::retrieveCreditChargeCardCorporateCardsDetail::11",
+      "serviceFile": "cards.service.ts",
+      "serviceClass": "CardsService",
+      "domain": "Cards",
+      "methodName": "retrieveCreditChargeCardCorporateCardsDetail",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/partner/v1/creditChargeCard/corporateCards/details/retrieve",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.02,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.02,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "aedd9b96-a77e-4a7b-900a-41aeb1f5120c",
+      "requestBodyType": "RetrieveCreditChargeCardCorporateCardsDetailRequest",
+      "responseType": "RetrieveCreditChargeCardCorporateCardsDetailResponse",
+      "responsePayload": {
+        "cashWithdrawalAllowedFlag": true,
+        "permanentCreditLimitAmount": 6577.09,
+        "currentBalanceAmount": 1903.4,
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cards.service.ts",
+          "responseSchema": "RetrieveCreditChargeCardCorporateCardsDetailResponse",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "cards.service::retrieveCreditChargeCardCorporateCardsPendingAndIntradayAuthorizationTransactions::12",
+      "serviceFile": "cards.service.ts",
+      "serviceClass": "CardsService",
+      "domain": "Cards",
+      "methodName": "retrieveCreditChargeCardCorporateCardsPendingAndIntradayAuthorizationTransactions",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/partner/v1/creditChargeCard/corporateCards/pendingAndIntradayAuthorizationTransactions/retrieve",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.1,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.1,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "b7b4af5f-5a51-481a-8c35-ec1db2f7e8a8",
+      "requestBodyType": "RetrieveCreditChargeCardCorporateCardsPendingAndIntradayAuthorizationTransactionsRequest",
+      "responseType": "RetrieveCreditChargeCardCorporateCardsPendingAndIntradayAuthorizationTransactionsResponse",
+      "responsePayload": {
+        "pendingAuthorizationTransactions": {
+          "numberOfTransactions": 1384.29,
+          "moreIndicator": "ACTIVE",
+          "nextStartIndex": "sim-nextStartInd-d68f7d",
+          "pendingAuthorizationTransactionRecords": [
+            {
+              "schemaType": "PendingAuthorizationTransactionRecords",
+              "id": "156804c0-9360-4894-a963-98f3828f0000",
+              "status": "OPEN"
+            }
+          ]
+        },
+        "historyAndIntradayTransactions": {
+          "nextStartIndex": "sim-nextStartInd-a18cc2",
+          "moreIndicator": "COMPLETED",
+          "numberOfTransactions": 1880.71,
+          "historyAndIntradayTransactionRecords": [
+            {
+              "schemaType": "HistoryAndIntradayTransactionRecords",
+              "id": "b658fed2-88b5-494f-aaa3-32825f350000",
+              "status": "OPEN"
+            }
+          ]
+        },
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cards.service.ts",
+          "responseSchema": "RetrieveCreditChargeCardCorporateCardsPendingAndIntradayAuthorizationTransactionsResponse",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "cards.service::retrieveCreditChargeCardFulfillmentArrangementCreditCardStatus::13",
+      "serviceFile": "cards.service.ts",
+      "serviceClass": "CardsService",
+      "domain": "Cards",
+      "methodName": "retrieveCreditChargeCardFulfillmentArrangementCreditCardStatus",
+      "httpMethod": "GET",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/creditChargeCard/cardStatus",
+      "isMutation": false,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.01,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.01,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "c82441fb-0623-45a4-a9c7-378d92097814",
+      "requestBodyType": null,
+      "responseType": "RetrieveCreditChargeCardFulfillmentArrangementCreditCardStatusResponse",
+      "responsePayload": {
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cards.service.ts",
+          "responseSchema": "RetrieveCreditChargeCardFulfillmentArrangementCreditCardStatusResponse",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "cards.service::retrieveCreditChargeCardFulfillmentArrangementCreditPlanOffersEpp::14",
+      "serviceFile": "cards.service.ts",
+      "serviceClass": "CardsService",
+      "domain": "Cards",
+      "methodName": "retrieveCreditChargeCardFulfillmentArrangementCreditPlanOffersEpp",
+      "httpMethod": "GET",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/prelogin/creditChargeCard/creditPlans/offers/ofr-492da5b4-15c/easyPaymentPlans",
+      "isMutation": false,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.18,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.18,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "8264f8e5-7a4a-43cc-a3e7-0e846f56e278",
+      "requestBodyType": null,
+      "responseType": "RetrieveCreditChargeCardFulfillmentArrangementCreditPlanOffersEppResponse",
+      "responsePayload": {
+        "customerName": "sim-customerName-a9cf81",
+        "productCode": "C127",
+        "serviceChargeAmount": "10104.89",
+        "cardId": "8c1f37c1-23fb-4110-9006-29dfb3530000",
+        "productName": "sim-productName-cb1c18",
+        "displayCardNumber": "XXXX-XXXX-XXXX-4047",
+        "pendingTransaction": {
+          "transactionDate": "2026-12-01",
+          "transactionDescription": "sim-transactionD-6cbb22",
+          "transactionAuthorizationCode": "C544",
+          "transactionReferenceId": "aa8c6fa4-6737-4932-82c5-b55d674f0000",
+          "merchantName": "sim-merchantName-1d5bca",
+          "transactionAmount": 2579.21
+        },
+        "statement": {
+          "eppMinimumEligibleAmount": 8920.32,
+          "eppMaximumEligibleAmount": 8163.58,
+          "statementDate": "2026-12-13",
+          "statementBalanceAmount": 17652.17
+        },
+        "eppOffers": [
+          {
+            "tenor": 2229.49,
+            "effectiveInterestRate": 2.48,
+            "annualPercentageRate": 18.88,
+            "installmentAmount": 15054.7
+          }
+        ],
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cards.service.ts",
+          "responseSchema": "RetrieveCreditChargeCardFulfillmentArrangementCreditPlanOffersEppResponse",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "cards.service::retrieveCreditChargeCardFulfillmentArrangementCreditPlanOffersEppBookings::15",
+      "serviceFile": "cards.service.ts",
+      "serviceClass": "CardsService",
+      "domain": "Cards",
+      "methodName": "retrieveCreditChargeCardFulfillmentArrangementCreditPlanOffersEppBookings",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/prelogin/creditChargeCard/creditPlans/offers/ofr-bdc26ee1-7d2/easyPaymentPlans/bookings",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.06,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.06,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "3ffb5f67-bea2-4d1a-b4ce-b3f2f01cd1c9",
+      "requestBodyType": "RetrieveCreditChargeCardFulfillmentArrangementCreditPlanOffersEppBookingsRequest",
+      "responseType": "RetrieveCreditChargeCardFulfillmentArrangementCreditPlanOffersEppBookingsResponse",
+      "responsePayload": {
+        "loanReferenceId": "bad47c5a-6c83-4bab-86aa-8820ea0c0000",
+        "installmentAmount": 529.75,
+        "principalAmount": 9582.54,
+        "installmentInterestAmount": 10132.77,
+        "initialInterestAmount": 11791.89,
+        "statementUnpaidBalanceAmount": 3447.71,
+        "statementMinimumDueBalanceAmount": 3024.96,
+        "statementPaymentDueDate": "2026-12-09",
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cards.service.ts",
+          "responseSchema": "RetrieveCreditChargeCardFulfillmentArrangementCreditPlanOffersEppBookingsResponse",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "cards.service::retrieveCreditChargeCardFulfillmentArrangementCreditPlanOffersEppRepaymentSchedules::16",
+      "serviceFile": "cards.service.ts",
+      "serviceClass": "CardsService",
+      "domain": "Cards",
+      "methodName": "retrieveCreditChargeCardFulfillmentArrangementCreditPlanOffersEppRepaymentSchedules",
+      "httpMethod": "GET",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/prelogin/creditChargeCard/creditPlans/offers/ofr-6336b892-84a/easyPaymentPlans/repaymentSchedules",
+      "isMutation": false,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.07,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.07,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "90d293b0-da17-4a0d-b5b4-19f08f80bbba",
+      "requestBodyType": null,
+      "responseType": "RetrieveCreditChargeCardFulfillmentArrangementCreditPlanOffersEppRepaymentSchedulesResponse",
+      "responsePayload": {
+        "nextStartIndex": "sim-nextStartInd-2cf6f7",
+        "eppAmortizationSchedule": [
+          {
+            "installmentNumber": "sim-installmentN-35f42f",
+            "installmentAmount": 14552.16,
+            "principalAmount": 12071.07,
+            "installmentInterestAmount": 17228.21,
+            "outstandingPrincipalAmount": 5022.38,
+            "installmentDate": "2026-12-05"
+          }
+        ],
+        "binaryData": "sim-binaryData-c93ee5",
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cards.service.ts",
+          "responseSchema": "RetrieveCreditChargeCardFulfillmentArrangementCreditPlanOffersEppRepaymentSchedulesResponse",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "cards.service::updateCreditChargeCardCorporateCardsCashLimit::17",
+      "serviceFile": "cards.service.ts",
+      "serviceClass": "CardsService",
+      "domain": "Cards",
+      "methodName": "updateCreditChargeCardCorporateCardsCashLimit",
+      "httpMethod": "PUT",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/partner/v1/creditChargeCard/corporateCards/cashLimit",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.02,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.02,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "d584fc1e-ec4c-4eef-a4af-7dd2da2fe4a3",
+      "requestBodyType": "UpdateCreditChargeCardCorporateCardsCashLimitRequest",
+      "responseType": "any",
+      "responsePayload": {
+        "fixture": "SIMULATED_FIXTURE",
+        "status": "VERIFIED",
+        "operation": "updateCreditChargeCardCorporateCardsCashLimit",
+        "service": "CardsService",
+        "transactionId": "31813432-eeba-4e12-9580-15c196640000",
+        "timestamp": "2026-12-09T18:24:59.805Z",
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cards.service.ts",
+          "responseSchema": "any",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "cards.service::updateCreditChargeCardCorporateCardsCreditLimit::18",
+      "serviceFile": "cards.service.ts",
+      "serviceClass": "CardsService",
+      "domain": "Cards",
+      "methodName": "updateCreditChargeCardCorporateCardsCreditLimit",
+      "httpMethod": "PUT",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/partner/v1/creditChargeCard/corporateCards/creditLimit",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.02,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.02,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "fc939476-3998-4fb4-b4c3-c1826edb0899",
+      "requestBodyType": "UpdateCreditChargeCardCorporateCardsCreditLimitRequest",
+      "responseType": "UpdateCreditChargeCardCorporateCardsCreditLimitResponse",
+      "responsePayload": {
+        "uniqueReferenceNumber": "sim-uniqueRefere-d689e9",
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cards.service.ts",
+          "responseSchema": "UpdateCreditChargeCardCorporateCardsCreditLimitResponse",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "cards.service::updateCreditChargeCardFulfillmentArrangementCorporateCardsLostOrStolen::19",
+      "serviceFile": "cards.service.ts",
+      "serviceClass": "CardsService",
+      "domain": "Cards",
+      "methodName": "updateCreditChargeCardFulfillmentArrangementCorporateCardsLostOrStolen",
+      "httpMethod": "PUT",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/partner/v1/creditChargeCard/corporateCards/lostOrStolen",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.02,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.02,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "6631bbd8-079e-48ce-ab35-a0e10bf1fcd5",
+      "requestBodyType": "UpdateCreditChargeCardFulfillmentArrangementCorporateCardsLostOrStolenRequest",
+      "responseType": "UpdateCreditChargeCardFulfillmentArrangementCorporateCardsLostOrStolenResponse",
+      "responsePayload": {
+        "uniqueReferenceIdentifier": "8c67e37a-160b-473e-a486-5cd3e0450000",
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cards.service.ts",
+          "responseSchema": "UpdateCreditChargeCardFulfillmentArrangementCorporateCardsLostOrStolenResponse",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "cards.service::updateCreditChargeCardFulfillmentArrangementCorporateCardsSpendControl::20",
+      "serviceFile": "cards.service.ts",
+      "serviceClass": "CardsService",
+      "domain": "Cards",
+      "methodName": "updateCreditChargeCardFulfillmentArrangementCorporateCardsSpendControl",
+      "httpMethod": "PUT",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/partner/v1/creditChargeCard/corporateCards/spendControl",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.01,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.01,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "0d180b25-72df-449f-9b08-211a0435f1b0",
+      "requestBodyType": "UpdateCreditChargeCardFulfillmentArrangementCorporateCardsSpendControlRequest",
+      "responseType": "any",
+      "responsePayload": {
+        "fixture": "SIMULATED_FIXTURE",
+        "status": "ACTIVE",
+        "operation": "updateCreditChargeCardFulfillmentArrangementCorporateCardsSpendControl",
+        "service": "CardsService",
+        "transactionId": "295e76b2-065d-44ae-a20d-c81c281f0000",
+        "timestamp": "2026-12-08T16:24:59.805Z",
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cards.service.ts",
+          "responseSchema": "any",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "cards.service::v1CardsCardIdLimitsAndEnrollmentsPut::21",
+      "serviceFile": "cards.service.ts",
+      "serviceClass": "CardsService",
+      "domain": "Cards",
+      "methodName": "v1CardsCardIdLimitsAndEnrollmentsPut",
+      "httpMethod": "PUT",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/cards/card-30b91268-beb/limitsAndEnrollments",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.02,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.02,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "22ad84ad-93dc-475c-a39c-3585cf47303d",
+      "requestBodyType": "CardsLimitsAndEnrollmentsUpdateRequest",
+      "responseType": "any",
+      "responsePayload": {
+        "fixture": "SIMULATED_FIXTURE",
+        "status": "OPEN",
+        "operation": "v1CardsCardIdLimitsAndEnrollmentsPut",
+        "service": "CardsService",
+        "transactionId": "24b9c690-2bc8-4e2e-b96b-8b5fa5480000",
+        "timestamp": "2026-12-16T06:24:59.805Z",
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cards.service.ts",
+          "responseSchema": "any",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "cards.service::v1CardsCardIdMultiCurrencyAccountsDelete::22",
+      "serviceFile": "cards.service.ts",
+      "serviceClass": "CardsService",
+      "domain": "Cards",
+      "methodName": "v1CardsCardIdMultiCurrencyAccountsDelete",
+      "httpMethod": "DELETE",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/cards/card-0bed9de1-985/multiCurrencyAccounts",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.06,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.06,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "f2331c0f-9c5e-4bb3-9f9f-865fe580c138",
+      "requestBodyType": null,
+      "responseType": "any",
+      "responsePayload": {
+        "fixture": "SIMULATED_FIXTURE",
+        "status": "COMPLETED",
+        "operation": "v1CardsCardIdMultiCurrencyAccountsDelete",
+        "service": "CardsService",
+        "transactionId": "251f96b3-6ca9-4c89-b154-7bd59e480000",
+        "timestamp": "2026-12-08T16:24:59.805Z",
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cards.service.ts",
+          "responseSchema": "any",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "cards.service::v1CardsCardIdMultiCurrencyAccountsEnrollmentsCurrencyPost::23",
+      "serviceFile": "cards.service.ts",
+      "serviceClass": "CardsService",
+      "domain": "Cards",
+      "methodName": "v1CardsCardIdMultiCurrencyAccountsEnrollmentsCurrencyPost",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/cards/card-da0c8f16-3d1/multiCurrencyAccounts/enrollments/currency",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.02,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.02,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "1ce2dd58-7378-4a68-80be-8990ee423581",
+      "requestBodyType": "MultiCurrencyAccountEnrollmentWithCurrencyRequest",
+      "responseType": "MultiCurrencyAccountEnrollmentWithCurrencyResponse",
+      "responsePayload": {
+        "accountDetails": 7,
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cards.service.ts",
+          "responseSchema": "MultiCurrencyAccountEnrollmentWithCurrencyResponse",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "cards.service::v1CardsCardIdMultiCurrencyAccountsEnrollmentsPost::24",
+      "serviceFile": "cards.service.ts",
+      "serviceClass": "CardsService",
+      "domain": "Cards",
+      "methodName": "v1CardsCardIdMultiCurrencyAccountsEnrollmentsPost",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/cards/card-b80e813e-d84/multiCurrencyAccounts/enrollments",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.05,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.05,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "38b3d6ba-520a-4d06-b733-68b54999e586",
+      "requestBodyType": "MultiCurrencyAccountEnrollmentRequest",
+      "responseType": "MultiCurrencyAccountEnrollmentResponse",
+      "responsePayload": {
+        "cardId": "8aaccba3-4184-499b-9c45-a389fea30000",
+        "enrollmentStatusFlag": "OPEN",
+        "accountDetails": 22,
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cards.service.ts",
+          "responseSchema": "MultiCurrencyAccountEnrollmentResponse",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "cards.service::v1CardsCardIdOverseasTravelPlansDelete::25",
+      "serviceFile": "cards.service.ts",
+      "serviceClass": "CardsService",
+      "domain": "Cards",
+      "methodName": "v1CardsCardIdOverseasTravelPlansDelete",
+      "httpMethod": "DELETE",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/cards/card-e0bbbde2-5cd/overseasTravelPlans",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.03,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.03,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "e3ca7e35-85aa-4a34-8b79-7575c6e746ca",
+      "requestBodyType": null,
+      "responseType": "any",
+      "responsePayload": {
+        "fixture": "SIMULATED_FIXTURE",
+        "status": "OPEN",
+        "operation": "v1CardsCardIdOverseasTravelPlansDelete",
+        "service": "CardsService",
+        "transactionId": "329466a1-850e-417b-93bc-f263659b0000",
+        "timestamp": "2026-11-27T21:24:59.805Z",
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cards.service.ts",
+          "responseSchema": "any",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "cards.service::v1CardsCardIdOverseasTravelPlansPost::26",
+      "serviceFile": "cards.service.ts",
+      "serviceClass": "CardsService",
+      "domain": "Cards",
+      "methodName": "v1CardsCardIdOverseasTravelPlansPost",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/cards/card-b4a68de4-109/overseasTravelPlans",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.02,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.02,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "6b598467-4efd-4f1a-8b93-d696a96153c7",
+      "requestBodyType": "OverseasTravelPlanAddRequest",
+      "responseType": "any",
+      "responsePayload": {
+        "fixture": "SIMULATED_FIXTURE",
+        "status": "OPEN",
+        "operation": "v1CardsCardIdOverseasTravelPlansPost",
+        "service": "CardsService",
+        "transactionId": "47023ec4-39cb-4d90-a956-bee003e20000",
+        "timestamp": "2026-12-08T09:24:59.805Z",
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cards.service.ts",
+          "responseSchema": "any",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "cards.service::v1CardsCardIdOverseasTravelPlansPut::27",
+      "serviceFile": "cards.service.ts",
+      "serviceClass": "CardsService",
+      "domain": "Cards",
+      "methodName": "v1CardsCardIdOverseasTravelPlansPut",
+      "httpMethod": "PUT",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/cards/card-e0a78de6-105/overseasTravelPlans",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.02,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.02,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "606d6435-86c5-4751-8337-a0f8878184d4",
+      "requestBodyType": "OverseasTravelPlanUpdateRequest",
+      "responseType": "any",
+      "responsePayload": {
+        "fixture": "SIMULATED_FIXTURE",
+        "status": "VERIFIED",
+        "operation": "v1CardsCardIdOverseasTravelPlansPut",
+        "service": "CardsService",
+        "transactionId": "0e789343-60a4-4b93-9fe8-38b7cb250000",
+        "timestamp": "2026-11-25T05:24:59.805Z",
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cards.service.ts",
+          "responseSchema": "any",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "cards.service::v1CardsCvvVerificationPost::28",
+      "serviceFile": "cards.service.ts",
+      "serviceClass": "CardsService",
+      "domain": "Cards",
+      "methodName": "v1CardsCvvVerificationPost",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/cards/cvv/verification",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.03,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.03,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "4a025a08-4584-4b04-b682-b0bf8c9691a6",
+      "requestBodyType": "CvvVerificationRequest",
+      "responseType": "any",
+      "responsePayload": {
+        "fixture": "SIMULATED_FIXTURE",
+        "status": "VERIFIED",
+        "operation": "v1CardsCvvVerificationPost",
+        "service": "CardsService",
+        "transactionId": "bd81f449-acc1-498c-95d7-c02be4940000",
+        "timestamp": "2026-12-08T17:24:59.805Z",
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cards.service.ts",
+          "responseSchema": "any",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "cards.service::v1CardsMultiCurrencyAccountsEnrollmentEligibilityGet::29",
+      "serviceFile": "cards.service.ts",
+      "serviceClass": "CardsService",
+      "domain": "Cards",
+      "methodName": "v1CardsMultiCurrencyAccountsEnrollmentEligibilityGet",
+      "httpMethod": "GET",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/cards/multiCurrencyAccounts/enrollment/eligibility",
+      "isMutation": false,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.05,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.05,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "6fbced2b-180b-463a-8393-f6656af622d4",
+      "requestBodyType": null,
+      "responseType": "MultiCurrencyAccountEligibilityResponse",
+      "responsePayload": {
+        "displayCardNumber": "XXXX-XXXX-XXXX-7902",
+        "cardId": "a512e0c3-8479-441e-88f3-62d70ef90000",
+        "atmCardFlag": true,
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cards.service.ts",
+          "responseSchema": "MultiCurrencyAccountEligibilityResponse",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "cards.service::v1CardsOverseasTravelPlansGet::30",
+      "serviceFile": "cards.service.ts",
+      "serviceClass": "CardsService",
+      "domain": "Cards",
+      "methodName": "v1CardsOverseasTravelPlansGet",
+      "httpMethod": "GET",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/cards/overseasTravelPlans",
+      "isMutation": false,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.06,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.06,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "729d08fb-5675-4bc1-9e32-c21b90789ac0",
+      "requestBodyType": null,
+      "responseType": "OverseasTravelPlanInquiryResponse",
+      "responsePayload": {
+        "travelPlan": [
+          {
+            "countryCodes": 14,
+            "travelPlanStartDate": "2026-12-20",
+            "travelPlanEndDate": "2026-12-20",
+            "cardId": "b307c9ec-20c7-4b01-9bb8-4fd2d71d0000"
+          }
+        ],
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cards.service.ts",
+          "responseSchema": "OverseasTravelPlanInquiryResponse",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "cards.service::v2CardsCardIdMultiCurrencyAccountsDelete::31",
+      "serviceFile": "cards.service.ts",
+      "serviceClass": "CardsService",
+      "domain": "Cards",
+      "methodName": "v2CardsCardIdMultiCurrencyAccountsDelete",
+      "httpMethod": "DELETE",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v2/cards/card-e0dc05e9-135/multiCurrencyAccounts",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.03,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.03,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "72f532a3-a6b1-4a0a-b42f-019c84b963d7",
+      "requestBodyType": null,
+      "responseType": "any",
+      "responsePayload": {
+        "fixture": "SIMULATED_FIXTURE",
+        "status": "OPEN",
+        "operation": "v2CardsCardIdMultiCurrencyAccountsDelete",
+        "service": "CardsService",
+        "transactionId": "e357352f-3275-4b08-b41d-3eba49090000",
+        "timestamp": "2026-12-16T18:24:59.805Z",
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cards.service.ts",
+          "responseSchema": "any",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "cards.service::v2CardsMultiCurrencyAccountsEnrollmentEligibilityGet::32",
+      "serviceFile": "cards.service.ts",
+      "serviceClass": "CardsService",
+      "domain": "Cards",
+      "methodName": "v2CardsMultiCurrencyAccountsEnrollmentEligibilityGet",
+      "httpMethod": "GET",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v2/cards/multiCurrencyAccounts/enrollment/eligibility",
+      "isMutation": false,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.05,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.05,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "e3d05f84-bec2-4012-95f1-8a32321a3340",
+      "requestBodyType": null,
+      "responseType": "MultiCurrencyAccountEligibilityResponse",
+      "responsePayload": {
+        "displayCardNumber": "XXXX-XXXX-XXXX-5983",
+        "cardId": "83003714-fb05-4032-8caf-61da6e720000",
+        "atmCardFlag": true,
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cards.service.ts",
+          "responseSchema": "MultiCurrencyAccountEligibilityResponse",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "cardServicing.service::v1CardsActivationsConfirmationPost::1",
+      "serviceFile": "cardServicing.service.ts",
+      "serviceClass": "CardServicingService",
+      "domain": "CardServicing",
+      "methodName": "v1CardsActivationsConfirmationPost",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/cards/activations/confirmation",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.03,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.03,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "35c36e47-5509-4d6b-b482-2804d2ffffcb",
+      "requestBodyType": "CardUsageConfirmationRequest",
+      "responseType": "any",
+      "responsePayload": {
+        "fixture": "SIMULATED_FIXTURE",
+        "status": "ACTIVE",
+        "operation": "v1CardsActivationsConfirmationPost",
+        "service": "CardServicingService",
+        "transactionId": "9fd8cf34-691c-4634-a92b-685c22000000",
+        "timestamp": "2026-12-12T09:24:59.805Z",
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cardServicing.service.ts",
+          "responseSchema": "any",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "cardServicing.service::v1CardsAtmPinResetConfirmationPost::2",
+      "serviceFile": "cardServicing.service.ts",
+      "serviceClass": "CardServicingService",
+      "domain": "CardServicing",
+      "methodName": "v1CardsAtmPinResetConfirmationPost",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/cards/atmPin/reset/confirmation",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.02,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.02,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "2451e265-f3ca-408d-ab3e-98ad6c8f09a5",
+      "requestBodyType": "ResetAtmPinConfirmationRequest",
+      "responseType": "ResetAtmPinConfirmationResponse",
+      "responsePayload": {
+        "posTransactionPinEnablementStatus": "COMPLETED",
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cardServicing.service.ts",
+          "responseSchema": "ResetAtmPinConfirmationResponse",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "cardServicing.service::v1CardsAtmPinResetPut::3",
+      "serviceFile": "cardServicing.service.ts",
+      "serviceClass": "CardServicingService",
+      "domain": "CardServicing",
+      "methodName": "v1CardsAtmPinResetPut",
+      "httpMethod": "PUT",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/cards/atmPin/reset",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.02,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.02,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "d012671c-d1ed-4df9-8a6b-fa4636c8c84a",
+      "requestBodyType": "ResetAtmPinRequest",
+      "responseType": "any",
+      "responsePayload": {
+        "fixture": "SIMULATED_FIXTURE",
+        "status": "OPEN",
+        "operation": "v1CardsAtmPinResetPut",
+        "service": "CardServicingService",
+        "transactionId": "7840b784-ebcb-4330-9857-e9cea7540000",
+        "timestamp": "2026-12-12T07:24:59.806Z",
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cardServicing.service.ts",
+          "responseSchema": "any",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "cardServicing.service::v1CardsOverseasUsageConfirmationPost::4",
+      "serviceFile": "cardServicing.service.ts",
+      "serviceClass": "CardServicingService",
+      "domain": "CardServicing",
+      "methodName": "v1CardsOverseasUsageConfirmationPost",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/cards/overseasUsage/confirmation",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.01,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.01,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "eec75240-26e3-46b4-981e-11f9a910a819",
+      "requestBodyType": "CardOverseasUsageConfirmationRequest",
+      "responseType": "any",
+      "responsePayload": {
+        "fixture": "SIMULATED_FIXTURE",
+        "status": "PENDING_REVIEW",
+        "operation": "v1CardsOverseasUsageConfirmationPost",
+        "service": "CardServicingService",
+        "transactionId": "1b98fa1a-93b9-4423-88b7-3fae4cbe0000",
+        "timestamp": "2026-12-01T08:24:59.806Z",
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "cardServicing.service.ts",
+          "responseSchema": "any",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "creditCards.service::companionCardApplication::1",
+      "serviceFile": "creditCards.service.ts",
+      "serviceClass": "CreditCardsService",
+      "domain": "CreditCards",
+      "methodName": "companionCardApplication",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/creditCards/card-f6f7ed6e-93d/companion/applications",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.03,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.03,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "03dc3248-41bc-4993-bd5d-1b28e70a6339",
+      "requestBodyType": null,
+      "responseType": "CompanionCardApplicationResponse",
+      "responsePayload": {
+        "transactionReferenceId": "229cd5aa-9b61-4805-9f5d-e875ab890000",
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "creditCards.service.ts",
+          "responseSchema": "CompanionCardApplicationResponse",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "creditCards.service::easyPaymentPlansTransactionEligibility::2",
+      "serviceFile": "creditCards.service.ts",
+      "serviceClass": "CreditCardsService",
+      "domain": "CreditCards",
+      "methodName": "easyPaymentPlansTransactionEligibility",
+      "httpMethod": "GET",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/creditCards/card-6425a845-293/transactions/eligibility/easyPaymentPlan",
+      "isMutation": false,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.08,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.08,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "87235a52-a68a-44f3-8a85-854405d19c60",
+      "requestBodyType": null,
+      "responseType": "EasyPaymentPlansTransactionEligibilityResponse",
+      "responsePayload": {
+        "tenor": "sim-tenor-da8450",
+        "effectiveInterestRate": 20.83,
+        "annualPercentageRate": 18.56,
+        "installmentAmount": 15804.2,
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "creditCards.service.ts",
+          "responseSchema": "EasyPaymentPlansTransactionEligibilityResponse",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "creditCards.service::v1CreditCardsCardIdEasyPaymentPlansBookingsPost::3",
+      "serviceFile": "creditCards.service.ts",
+      "serviceClass": "CreditCardsService",
+      "domain": "CreditCards",
+      "methodName": "v1CreditCardsCardIdEasyPaymentPlansBookingsPost",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/creditCards/card-3d626fd7-c39/easyPaymentPlans/bookings",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.05,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.05,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "8b8d462b-4fe5-48c6-90b7-d4204430a01c",
+      "requestBodyType": "EppLoanBookingRequest",
+      "responseType": "EppLoanBookingResponse",
+      "responsePayload": {
+        "eppTransaction": {
+          "referenceId": "f6132634-7b0e-4625-a5af-eddb32350000",
+          "installmentAmount": 15832.57,
+          "principalAmount": 7302.14,
+          "installmentInterestAmount": 17790.49,
+          "initialInterestAmount": 15121.03,
+          "statementUnpaidBalanceAmount": 2447.62
+        },
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "creditCards.service.ts",
+          "responseSchema": "EppLoanBookingResponse",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "creditCards.service::v1CreditCardsCardIdEasyPaymentPlansEligibilityGet::4",
+      "serviceFile": "creditCards.service.ts",
+      "serviceClass": "CreditCardsService",
+      "domain": "CreditCards",
+      "methodName": "v1CreditCardsCardIdEasyPaymentPlansEligibilityGet",
+      "httpMethod": "GET",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/creditCards/card-295cdbe9-4b2/easyPaymentPlans/eligibility",
+      "isMutation": false,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.08,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.08,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "844a04a9-6559-4f6a-8c8c-eb0d9461c2f1",
+      "requestBodyType": null,
+      "responseType": "EasyPaymentPlansEligibilityInquiryResponse",
+      "responsePayload": {
+        "unbilledTransaction": [
+          {
+            "transactionDate": "2026-12-09",
+            "transactionDescription": "sim-transactionD-35413d",
+            "transactionReferenceId": "4968a2d5-9458-41c6-8994-c2ea494c0000",
+            "transactionAmount": 15507.81,
+            "currencyCode": "GBP"
+          }
+        ],
+        "statement": {
+          "eppMinimumEligibleAmount": 12977.49,
+          "eppMaximumEligibleAmount": 4069.79,
+          "statementDate": "2026-11-28",
+          "statementBalanceAmount": 3912.34
+        },
+        "nextStartIndex": "sim-nextStartInd-73efcd",
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "creditCards.service.ts",
+          "responseSchema": "EasyPaymentPlansEligibilityInquiryResponse",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "creditCards.service::v1CreditCardsCardIdEasyPaymentPlansRepaymentSchedulesGet::5",
+      "serviceFile": "creditCards.service.ts",
+      "serviceClass": "CreditCardsService",
+      "domain": "CreditCards",
+      "methodName": "v1CreditCardsCardIdEasyPaymentPlansRepaymentSchedulesGet",
+      "httpMethod": "GET",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/creditCards/card-5115e06a-705/easyPaymentPlans/repaymentSchedules",
+      "isMutation": false,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.05,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.05,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "5af38d52-17e8-4733-a5d1-ddd254dbf943",
+      "requestBodyType": null,
+      "responseType": "EppRepaymentScheuleResponse",
+      "responsePayload": {
+        "eppAmortizationSchedule": [
+          {
+            "installmentNumber": "sim-installmentN-4330bb",
+            "installmentAmount": 17107.49,
+            "principalAmount": 10937.67,
+            "installmentInterestAmount": 5747.79,
+            "outstandingPrincipalAmount": 8748.28,
+            "installmentDate": "2026-12-21"
+          }
+        ],
+        "totalLoanCost": 2888.21,
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "creditCards.service.ts",
+          "responseSchema": "EppRepaymentScheuleResponse",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "creditCards.service::v1CreditCardsCardIdEasyPaymentPlansSearchPost::6",
+      "serviceFile": "creditCards.service.ts",
+      "serviceClass": "CreditCardsService",
+      "domain": "CreditCards",
+      "methodName": "v1CreditCardsCardIdEasyPaymentPlansSearchPost",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/creditCards/card-35c46b0f-944/easyPaymentPlans/search",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.04,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.04,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "ad945e97-c8a6-4638-9aef-d87baab5acc2",
+      "requestBodyType": "EppRequest",
+      "responseType": "EppResponse",
+      "responsePayload": {
+        "eppOffers": [
+          {
+            "tenor": 4442.17,
+            "effectiveInterestRate": 20.2,
+            "annualPercentageRate": 19.34,
+            "installmentAmount": 17793.5
+          }
+        ],
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "creditCards.service.ts",
+          "responseSchema": "EppResponse",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "creditCards.service::v1CreditCardsCardIdSupplementaryCardsGet::7",
+      "serviceFile": "creditCards.service.ts",
+      "serviceClass": "CreditCardsService",
+      "domain": "CreditCards",
+      "methodName": "v1CreditCardsCardIdSupplementaryCardsGet",
+      "httpMethod": "GET",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/creditCards/card-7e35ed96-86b/supplementaryCards",
+      "isMutation": false,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.04,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.04,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "d0e3f037-36bd-4842-9320-5fdca5e88c18",
+      "requestBodyType": null,
+      "responseType": "SupplementaryCardListingResponse",
+      "responsePayload": {
+        "supplementaryCards": [
+          {
+            "cardId": "543e8b44-4abd-4b18-ba89-b5e5de5b0000",
+            "displayCardNumber": "XXXX-XXXX-XXXX-6139"
+          }
+        ],
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "creditCards.service.ts",
+          "responseSchema": "SupplementaryCardListingResponse",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "creditCards.service::v1CreditCardsStatementsSummarySearchPost::8",
+      "serviceFile": "creditCards.service.ts",
+      "serviceClass": "CreditCardsService",
+      "domain": "CreditCards",
+      "methodName": "v1CreditCardsStatementsSummarySearchPost",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/creditCards/statements/summary/search",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.14,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.14,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "5b390405-9f0f-4ac2-8752-00ddf3da58ee",
+      "requestBodyType": "CardStatementSummaryRequest",
+      "responseType": "CardStatementSummaryResponse",
+      "responsePayload": {
+        "creditCardStatementSummary": [
+          {
+            "cardId": "ddc0e8af-223b-4ae5-b5b6-3ba511280000",
+            "displayAccountNumber": 20,
+            "eligibleSourceAcctsForPaymentFlag": 16180.96,
+            "eppEligibleAmount": 15486.89,
+            "eppMinimumEligibleAmount": 7754.48,
+            "eppMinimumInstallmentAmount": 12671.54,
+            "creditCardStatement": [
+              {
+                "schemaType": "CreditCardStatement",
+                "id": "54e5492b-5d57-4d93-83e2-d4cf2af40000",
+                "status": "VERIFIED"
+              }
+            ],
+            "statementSummaryErrorDetails": {
+              "schemaType": "ErrorResponse",
+              "id": "9ca6ffa0-dc50-4daa-8dc4-0601fa6e0000",
+              "status": "OPEN"
+            },
+            "nextStartIndex": "sim-nextStartInd-3e5492"
+          }
+        ],
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "creditCards.service.ts",
+          "responseSchema": "CardStatementSummaryResponse",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "crossProductUtilities.service::activateCard::1",
+      "serviceFile": "crossProductUtilities.service.ts",
+      "serviceClass": "CrossProductUtilitiesService",
+      "domain": "CrossProductUtilities",
+      "methodName": "activateCard",
+      "httpMethod": "PUT",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/prelogin/cards/card-d856806f-cf8/activations",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.03,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.03,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "610017a9-a5b8-4536-9f21-3088e1d99f0b",
+      "requestBodyType": "ActivateCardRequest",
+      "responseType": "any",
+      "responsePayload": {
+        "fixture": "SIMULATED_FIXTURE",
+        "status": "PENDING_REVIEW",
+        "operation": "activateCard",
+        "service": "CrossProductUtilitiesService",
+        "transactionId": "5c1b93d7-23df-4aa3-9bef-7e8b73390000",
+        "timestamp": "2026-12-20T13:24:59.806Z",
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "crossProductUtilities.service.ts",
+          "responseSchema": "any",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "crossProductUtilities.service::changeAtmPin::2",
+      "serviceFile": "crossProductUtilities.service.ts",
+      "serviceClass": "CrossProductUtilitiesService",
+      "domain": "CrossProductUtilities",
+      "methodName": "changeAtmPin",
+      "httpMethod": "PUT",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/prelogin/cards/atmPin/change",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.01,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.01,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "3b8721c3-c304-4e97-816a-a2b832876e69",
+      "requestBodyType": "ChangeAtmPinRequest",
+      "responseType": "any",
+      "responsePayload": {
+        "fixture": "SIMULATED_FIXTURE",
+        "status": "ACTIVE",
+        "operation": "changeAtmPin",
+        "service": "CrossProductUtilitiesService",
+        "transactionId": "b7379b49-0a83-4879-a9d5-f5154e1f0000",
+        "timestamp": "2026-12-12T21:24:59.806Z",
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "crossProductUtilities.service.ts",
+          "responseSchema": "any",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "customer.service::sufficiencyOfFunds::1",
+      "serviceFile": "customer.service.ts",
+      "serviceClass": "CustomerService",
+      "domain": "Customer",
+      "methodName": "sufficiencyOfFunds",
+      "httpMethod": "GET",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/accounts/acct-75ccde6b-80f/funds/sufficiencyCheck",
+      "isMutation": false,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.04,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.04,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "4f8d1a14-9036-42e6-9e16-fb3517fe65b6",
+      "requestBodyType": null,
+      "responseType": "SufficiencyOfFundsResponse",
+      "responsePayload": {
+        "sufficientFundsIndicator": "VERIFIED",
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "customer.service.ts",
+          "responseSchema": "SufficiencyOfFundsResponse",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "customerFoundational.service::retrieveCustomerReferenceDataDirectoryEntryCorporateCardCustomerContact::1",
+      "serviceFile": "customerFoundational.service.ts",
+      "serviceClass": "CustomerFoundationalService",
+      "domain": "CustomerFoundational",
+      "methodName": "retrieveCustomerReferenceDataDirectoryEntryCorporateCardCustomerContact",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/partner/v1/customerReferenceDataManagement/corporateCardCustomer/contacts/retrieve",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.02,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.02,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "ea558512-354b-4d7f-82bd-de36ee98d3bd",
+      "requestBodyType": null,
+      "responseType": "RetrieveCustomerReferenceDataDirectoryEntryCorporateCardCustomerContactResponse",
+      "responsePayload": {
+        "schemaType": "RetrieveCustomerReferenceDataDirectoryEntryCorporateCardCustomerContactResponse",
+        "id": "8a3f9169-077c-46bf-be8b-8f6994590000",
+        "status": "VERIFIED",
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "customerFoundational.service.ts",
+          "responseSchema": "RetrieveCustomerReferenceDataDirectoryEntryCorporateCardCustomerContactResponse",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "customerFoundational.service::updateCustomerReferenceDataDirectoryEntryCorporateCardCustomerContact::2",
+      "serviceFile": "customerFoundational.service.ts",
+      "serviceClass": "CustomerFoundationalService",
+      "domain": "CustomerFoundational",
+      "methodName": "updateCustomerReferenceDataDirectoryEntryCorporateCardCustomerContact",
+      "httpMethod": "PUT",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/partner/v1/customerReferenceDataManagement/corporateCardCustomer/contacts",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.02,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.02,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "05291de3-2ea8-414b-bb92-f4912862c124",
+      "requestBodyType": null,
+      "responseType": "any",
+      "responsePayload": {
+        "fixture": "SIMULATED_FIXTURE",
+        "status": "COMPLETED",
+        "operation": "updateCustomerReferenceDataDirectoryEntryCorporateCardCustomerContact",
+        "service": "CustomerFoundationalService",
+        "transactionId": "e1da9e22-c0cf-456f-9952-457d433e0000",
+        "timestamp": "2026-11-26T11:24:59.806Z",
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "customerFoundational.service.ts",
+          "responseSchema": "any",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "default.service::v1CardsCardIdActivationsCardActivationCodePut::1",
+      "serviceFile": "default.service.ts",
+      "serviceClass": "DefaultService",
+      "domain": "Default",
+      "methodName": "v1CardsCardIdActivationsCardActivationCodePut",
+      "httpMethod": "PUT",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/cards/card-a4c69cab-735/activations/card-f8f3bfd7-7b5",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.04,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.04,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "5b8fdbcd-1f98-41d9-a18d-8ef40f5015d8",
+      "requestBodyType": null,
+      "responseType": "any",
+      "responsePayload": {
+        "fixture": "SIMULATED_FIXTURE",
+        "status": "COMPLETED",
+        "operation": "v1CardsCardIdActivationsCardActivationCodePut",
+        "service": "DefaultService",
+        "transactionId": "2615feec-f38b-4727-9b51-0717dffb0000",
+        "timestamp": "2026-12-12T10:24:59.806Z",
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "default.service.ts",
+          "responseSchema": "any",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "default.service::v1CardsCardIdLostStolenPut::2",
+      "serviceFile": "default.service.ts",
+      "serviceClass": "DefaultService",
+      "domain": "Default",
+      "methodName": "v1CardsCardIdLostStolenPut",
+      "httpMethod": "PUT",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/cards/card-900bed43-d1e/lostStolen",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.02,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.02,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "e9dc1b40-2d14-4760-a281-65958fe95bfe",
+      "requestBodyType": "ReportLostStolenCardRequest",
+      "responseType": "ReportLostStolenCardResponse",
+      "responsePayload": {
+        "referenceId": "52544e13-219a-4835-96c0-435668060000",
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "default.service.ts",
+          "responseSchema": "ReportLostStolenCardResponse",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "default.service::v1CardsCardIdOverseasUsagePut::3",
+      "serviceFile": "default.service.ts",
+      "serviceClass": "DefaultService",
+      "domain": "Default",
+      "methodName": "v1CardsCardIdOverseasUsagePut",
+      "httpMethod": "PUT",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/cards/card-d8e9c527-c21/overseasUsage",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.02,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.02,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "592b9270-8923-48aa-98ed-b547a677d2a2",
+      "requestBodyType": "OverseasCardUsageRequest",
+      "responseType": "any",
+      "responsePayload": {
+        "fixture": "SIMULATED_FIXTURE",
+        "status": "COMPLETED",
+        "operation": "v1CardsCardIdOverseasUsagePut",
+        "service": "DefaultService",
+        "transactionId": "03dec063-a04a-4791-9f49-e82dd5040000",
+        "timestamp": "2026-11-26T17:24:59.806Z",
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "default.service.ts",
+          "responseSchema": "any",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "default.service::v1CardsGet::4",
+      "serviceFile": "default.service.ts",
+      "serviceClass": "DefaultService",
+      "domain": "Default",
+      "methodName": "v1CardsGet",
+      "httpMethod": "GET",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/cards",
+      "isMutation": false,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.03,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.03,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "1be31e83-5457-4f32-ae28-10c1db311539",
+      "requestBodyType": null,
+      "responseType": "CardListingResponse",
+      "responsePayload": {
+        "cardDetails": [
+          {
+            "cardId": "b2c95982-aa59-4f35-ae69-d2df5a780000",
+            "displayCardNumber": "XXXX-XXXX-XXXX-3065"
+          }
+        ],
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "default.service.ts",
+          "responseSchema": "CardListingResponse",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "default.service::v1CreditCardsCardIdSupplementaryApplicationsPost::5",
+      "serviceFile": "default.service.ts",
+      "serviceClass": "DefaultService",
+      "domain": "Default",
+      "methodName": "v1CreditCardsCardIdSupplementaryApplicationsPost",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/creditCards/card-f93fae31-433/supplementary/applications",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.03,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.03,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "4028ee22-8108-4574-b28b-28c052472e81",
+      "requestBodyType": null,
+      "responseType": "SupplementaryCardResponse",
+      "responsePayload": {
+        "applicationId": "34b27965-8407-4cc5-b1db-3bc5f41c0000",
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "default.service.ts",
+          "responseSchema": "SupplementaryCardResponse",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "default.service::v1CreditCardsCreditLimitsPost::6",
+      "serviceFile": "default.service.ts",
+      "serviceClass": "DefaultService",
+      "domain": "Default",
+      "methodName": "v1CreditCardsCreditLimitsPost",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/creditCards/creditLimits",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.02,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.02,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "1483e979-d926-442a-9590-b2307f880820",
+      "requestBodyType": "CreditLimitIncreaseRequest",
+      "responseType": "CreditLimitIncreaseResponse",
+      "responsePayload": {
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "default.service.ts",
+          "responseSchema": "CreditLimitIncreaseResponse",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "offerAndDecisionManagement.service::executeApplicationProcessingUnsecuredLoanTopupOfferAcceptanceAndSubmission::1",
+      "serviceFile": "offerAndDecisionManagement.service.ts",
+      "serviceClass": "OfferAndDecisionManagementService",
+      "domain": "OfferAndDecisionManagement",
+      "methodName": "executeApplicationProcessingUnsecuredLoanTopupOfferAcceptanceAndSubmission",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/applicationProcessing/products/unsecuredLoans/topup/applications/app-d18a99f5-08f/offerAcceptanceAndSubmission",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.04,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.04,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "67b6f660-2a4b-4b1a-82b5-bcb7dbf6f2bc",
+      "requestBodyType": "ExecuteApplicationProcessingUnsecuredLoanTopupOfferAcceptanceAndSubmissionRequest",
+      "responseType": "any",
+      "responsePayload": {
+        "fixture": "SIMULATED_FIXTURE",
+        "status": "COMPLETED",
+        "operation": "executeApplicationProcessingUnsecuredLoanTopupOfferAcceptanceAndSubmission",
+        "service": "OfferAndDecisionManagementService",
+        "transactionId": "369db13b-4be3-408a-acc9-92c293930000",
+        "timestamp": "2026-12-05T23:24:59.807Z",
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "offerAndDecisionManagement.service.ts",
+          "responseSchema": "any",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "offerAndDecisionManagement.service::initiateApplicationProcessingUnsecuredLoanTopup::2",
+      "serviceFile": "offerAndDecisionManagement.service.ts",
+      "serviceClass": "OfferAndDecisionManagementService",
+      "domain": "OfferAndDecisionManagement",
+      "methodName": "initiateApplicationProcessingUnsecuredLoanTopup",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/applicationProcessing/products/unsecuredLoans/topup/applications",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.02,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.02,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "6820b73e-d8f6-4014-97d3-aed560288fa5",
+      "requestBodyType": "InitiateApplicationProcessingUnsecuredLoanTopupRequest",
+      "responseType": "InitiateApplicationProcessingUnsecuredLoanTopupResponse",
+      "responsePayload": {
+        "applicationId": "7ea06508-105b-4690-9a05-090d9a990000",
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "offerAndDecisionManagement.service.ts",
+          "responseSchema": "InitiateApplicationProcessingUnsecuredLoanTopupResponse",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "offerAndDecisionManagement.service::retrieveApplicationProcessingUnsecuredLoanTopupRepaymentSchedule::3",
+      "serviceFile": "offerAndDecisionManagement.service.ts",
+      "serviceClass": "OfferAndDecisionManagementService",
+      "domain": "OfferAndDecisionManagement",
+      "methodName": "retrieveApplicationProcessingUnsecuredLoanTopupRepaymentSchedule",
+      "httpMethod": "GET",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/applicationProcessing/products/unsecuredLoans/topup/repaymentSchedule",
+      "isMutation": false,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.06,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.06,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "53f7645e-b1b4-4a75-8c68-327ae5f09aec",
+      "requestBodyType": null,
+      "responseType": "RetrieveApplicationProcessingUnsecuredLoanTopupRepaymentScheduleResponse",
+      "responsePayload": {
+        "fixedPaymentAmount": 8007.31,
+        "totalInterestAmount": 9772.28,
+        "effectiveInterestRate": 20.95,
+        "effectiveInterestRateWithFee": 4.04,
+        "annualPercentageRate": 10.22,
+        "loanScheduleDetails": [
+          {
+            "paymentCycleNumber": "12603.22",
+            "appliedFinancedAmount": 11624.34,
+            "appliedInterestAmount": 3731.66,
+            "appliedCreditUsageFeeAmount": 87
+          }
+        ],
+        "loanTopup": [
+          {}
+        ],
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "offerAndDecisionManagement.service.ts",
+          "responseSchema": "RetrieveApplicationProcessingUnsecuredLoanTopupRepaymentScheduleResponse",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "offerAndDecisionManagement.service::updateApplicationProcessingUnsecuredLoanTopupBackgroundScreening::4",
+      "serviceFile": "offerAndDecisionManagement.service.ts",
+      "serviceClass": "OfferAndDecisionManagementService",
+      "domain": "OfferAndDecisionManagement",
+      "methodName": "updateApplicationProcessingUnsecuredLoanTopupBackgroundScreening",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/applicationProcessing/products/unsecuredLoans/topup/applications/app-5d6a068f-094/backgroundScreening",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.02,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.02,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "1c28c8c7-f3ec-489c-915b-7f4b6589d3cd",
+      "requestBodyType": "UpdateApplicationProcessingUnsecuredLoanTopupBackgroundScreeningRequest",
+      "responseType": "UpdateApplicationProcessingUnsecuredLoanTopupBackgroundScreeningResponse",
+      "responsePayload": {
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "offerAndDecisionManagement.service.ts",
+          "responseSchema": "UpdateApplicationProcessingUnsecuredLoanTopupBackgroundScreeningResponse",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "offerAndDecisionManagement.service::updateApplicationProcessingUnsecuredLoanTopupInPrincipalApproval::5",
+      "serviceFile": "offerAndDecisionManagement.service.ts",
+      "serviceClass": "OfferAndDecisionManagementService",
+      "domain": "OfferAndDecisionManagement",
+      "methodName": "updateApplicationProcessingUnsecuredLoanTopupInPrincipalApproval",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/applicationProcessing/products/unsecuredLoans/topup/applications/app-edb8ab24-3b0/inPrincipleApprovals",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.02,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.02,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "05908787-89f5-4a6d-ac6e-f3b2120d6c7b",
+      "requestBodyType": "RequestedLoanTopupDecision",
+      "responseType": "UpdateApplicationProcessingUnsecuredLoanTopupInPrincipalApprovalResponse",
+      "responsePayload": {
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "offerAndDecisionManagement.service.ts",
+          "responseSchema": "UpdateApplicationProcessingUnsecuredLoanTopupInPrincipalApprovalResponse",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "onboarding.service::applicantSalaryAndContributionsUpload::1",
+      "serviceFile": "onboarding.service.ts",
+      "serviceClass": "OnboardingService",
+      "domain": "Onboarding",
+      "methodName": "applicantSalaryAndContributionsUpload",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/onboarding/applications/app-cc6c784b-d40/applicants/salariesAndContributions/upload",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.02,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.02,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "d4206af1-bc77-4e49-a8c8-e0576d24e8c8",
+      "requestBodyType": "ApplicantSalaryAndContributionsUploadRequest",
+      "responseType": "any",
+      "responsePayload": {
+        "fixture": "SIMULATED_FIXTURE",
+        "status": "PENDING_REVIEW",
+        "operation": "applicantSalaryAndContributionsUpload",
+        "service": "OnboardingService",
+        "transactionId": "5bd7c62a-94f1-49d8-824d-701d834a0000",
+        "timestamp": "2026-12-21T06:24:59.807Z",
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "onboarding.service.ts",
+          "responseSchema": "any",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "onboarding.service::presetAtmPinAdd::2",
+      "serviceFile": "onboarding.service.ts",
+      "serviceClass": "OnboardingService",
+      "domain": "Onboarding",
+      "methodName": "presetAtmPinAdd",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/partners/v1/onboarding/applicants/apins/enrollments",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.01,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.01,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "ede71593-5483-4b19-add9-25be5d7992aa",
+      "requestBodyType": "PresetAtmPinAddRequest",
+      "responseType": "any",
+      "responsePayload": {
+        "fixture": "SIMULATED_FIXTURE",
+        "status": "ACTIVE",
+        "operation": "presetAtmPinAdd",
+        "service": "OnboardingService",
+        "transactionId": "7a9eff6c-54ac-404b-a5d4-d7e880f10000",
+        "timestamp": "2026-12-19T13:24:59.807Z",
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "onboarding.service.ts",
+          "responseSchema": "any",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "onboarding.service::presetAtmPinAddConfirmation::3",
+      "serviceFile": "onboarding.service.ts",
+      "serviceClass": "OnboardingService",
+      "domain": "Onboarding",
+      "methodName": "presetAtmPinAddConfirmation",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/partners/v1/onboarding/applicants/apins/enrollments/confirmation",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.01,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.01,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "f9f68cbc-a1ce-4648-9c3d-b19aae2edaf8",
+      "requestBodyType": "PresetAtmPinAddConfirmationRequest",
+      "responseType": "any",
+      "responsePayload": {
+        "fixture": "SIMULATED_FIXTURE",
+        "status": "OPEN",
+        "operation": "presetAtmPinAddConfirmation",
+        "service": "OnboardingService",
+        "transactionId": "91df9c27-da62-49ea-a096-4a08068c0000",
+        "timestamp": "2026-12-18T15:24:59.807Z",
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "onboarding.service.ts",
+          "responseSchema": "any",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "onboarding.service::unsecuredApplicationGenerateAndSendOTP::4",
+      "serviceFile": "onboarding.service.ts",
+      "serviceClass": "OnboardingService",
+      "domain": "Onboarding",
+      "methodName": "unsecuredApplicationGenerateAndSendOTP",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/apac/onboarding/products/unsecured/applications/app-9824c74d-f0c/mfa/otp",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.02,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.02,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "fa403268-5874-4fa9-aae6-287a50c0fad3",
+      "requestBodyType": "UnsecuredApplicationGenerateAndSendOtpRequest",
+      "responseType": "UnsecuredApplicationGenerateAndSendOtpResponse",
+      "responsePayload": {
+        "maskedPhoneNumber": "XXXX-XXXX-XXXX-2597",
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "onboarding.service.ts",
+          "responseSchema": "UnsecuredApplicationGenerateAndSendOtpResponse",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "onboarding.service::unsecuredApplicationValidateOtp::5",
+      "serviceFile": "onboarding.service.ts",
+      "serviceClass": "OnboardingService",
+      "domain": "Onboarding",
+      "methodName": "unsecuredApplicationValidateOtp",
+      "httpMethod": "PUT",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/apac/onboarding/products/unsecured/applications/app-e2dbeb4c-67a/mfa/otp",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.02,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.02,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "2f743994-1074-46ec-ab93-fae5accb1f7b",
+      "requestBodyType": "UnsecuredApplicationValidateOtpRequest",
+      "responseType": "any",
+      "responsePayload": {
+        "fixture": "SIMULATED_FIXTURE",
+        "status": "ACTIVE",
+        "operation": "unsecuredApplicationValidateOtp",
+        "service": "OnboardingService",
+        "transactionId": "3f53ac5d-45b2-40fa-a4b1-6ad546880000",
+        "timestamp": "2026-12-05T04:24:59.807Z",
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "onboarding.service.ts",
+          "responseSchema": "any",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "onboarding.service::v1ApacOnboardingProductsUnsecuredApplicationsApplicationIdKnowledgeBasedAssessmentsPost::6",
+      "serviceFile": "onboarding.service.ts",
+      "serviceClass": "OnboardingService",
+      "domain": "Onboarding",
+      "methodName": "v1ApacOnboardingProductsUnsecuredApplicationsApplicationIdKnowledgeBasedAssessmentsPost",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/apac/onboarding/products/unsecured/applications/app-7d16c933-3d3/knowledgeBasedAssessments",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.02,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.02,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "a239d109-fc4b-4551-b99a-41a3c683d4c3",
+      "requestBodyType": "KbaSubmissionRequest",
+      "responseType": "KbaSubmissionResponse",
+      "responsePayload": {
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "onboarding.service.ts",
+          "responseSchema": "KbaSubmissionResponse",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "onboarding.service::v1ApacOnboardingProductsUnsecuredApplicationsApplicationIdKnowledgeBasedAssessmentsQuestionnaireGet::7",
+      "serviceFile": "onboarding.service.ts",
+      "serviceClass": "OnboardingService",
+      "domain": "Onboarding",
+      "methodName": "v1ApacOnboardingProductsUnsecuredApplicationsApplicationIdKnowledgeBasedAssessmentsQuestionnaireGet",
+      "httpMethod": "GET",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/apac/onboarding/products/unsecured/applications/app-51d0d25b-897/knowledgeBasedAssessments/questionnaire",
+      "isMutation": false,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.09,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.09,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "fcb179e1-c21d-4730-869e-6679dd747d23",
+      "requestBodyType": null,
+      "responseType": "KbaQuestionnaireResponse",
+      "responsePayload": {
+        "questionnaire": [
+          {
+            "questionSequenceNumber": 1349.15,
+            "questionnaireId": "6b042c98-659f-4aa3-8f14-0292dce00000",
+            "questionNumber": "sim-questionNumb-e62613",
+            "questionText": "sim-questionText-483379",
+            "questionType": "sim-questionType-cbd0ff",
+            "responseOptions": [
+              {
+                "schemaType": "KbaQResponseOptions",
+                "id": "584a0fe1-7566-488d-b7fc-1bbfbccf0000",
+                "status": "VERIFIED"
+              }
+            ]
+          }
+        ],
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "onboarding.service.ts",
+          "responseSchema": "KbaQuestionnaireResponse",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "products.service::getProductDetail::1",
+      "serviceFile": "products.service.ts",
+      "serviceClass": "ProductsService",
+      "domain": "Products",
+      "methodName": "getProductDetail",
+      "httpMethod": "GET",
+      "url": "https://sandbox.apihub.citi.com/gcb/cds-au/v1/banking/products/prod-7a27dc4b-f8c",
+      "isMutation": false,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.11,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.11,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "f8135d85-ebbe-4c44-8e2f-0d1a12348ad3",
+      "requestBodyType": null,
+      "responseType": "ResponseBankingProductById",
+      "responsePayload": {
+        "data": {
+          "bundles": [
+            {
+              "schemaType": "BankingProductBundle",
+              "id": "42aa116c-1921-4eb8-b4d8-21e67e6d0000",
+              "status": "COMPLETED"
+            }
+          ],
+          "features": [
+            {
+              "schemaType": "BankingProductFeature",
+              "id": "09e95f3c-da5b-4367-8ebd-34d2d8130000",
+              "status": "OPEN"
+            }
+          ],
+          "constraints": [
+            {
+              "schemaType": "BankingProductConstraint",
+              "id": "a417f865-14de-4859-b54b-39ae13880000",
+              "status": "PENDING_REVIEW"
+            }
+          ],
+          "eligibility": [
+            {
+              "schemaType": "BankingProductEligibility",
+              "id": "b8f61bba-2c9a-4e6e-ad14-2d824a8d0000",
+              "status": "COMPLETED"
+            }
+          ],
+          "fees": 60.84,
+          "depositRates": 13.89,
+          "lendingRates": 18.7
+        },
+        "links": {
+          "self": "https://sandbox.apihub.citi.com/gcb/cds-au/v1/banking/products/2f566b05-d407"
+        },
+        "meta": {
+          "bicCode": "CITIUS33XXX",
+          "lastUpdated": "2026-11-25T11:24:59.807Z",
+          "version": "3.2.0",
+          "totalResult": 9,
+          "campaignUrl": "https://sandbox.apihub.citi.com/gcb/resources/50ea6448-879b"
+        },
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "products.service.ts",
+          "responseSchema": "ResponseBankingProductById",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "products.service::listProducts::2",
+      "serviceFile": "products.service.ts",
+      "serviceClass": "ProductsService",
+      "domain": "Products",
+      "methodName": "listProducts",
+      "httpMethod": "GET",
+      "url": "https://sandbox.apihub.citi.com/gcb/cds-au/v1/banking/products",
+      "isMutation": false,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.07,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.07,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "ca8da276-dc9f-449b-affa-2cf49bd9b997",
+      "requestBodyType": null,
+      "responseType": "ResponseBankingProductList",
+      "responsePayload": {
+        "data": {
+          "products": [
+            {
+              "schemaType": "BankingProductV2",
+              "id": "9a197a3f-70a4-42ab-bfdd-e26d4eee0000",
+              "status": "VERIFIED"
+            }
+          ]
+        },
+        "links": {
+          "self": "https://sandbox.apihub.citi.com/gcb/cds-au/v1/banking/products",
+          "first": "https://sandbox.apihub.citi.com/gcb/cds-au/v1/banking/products",
+          "prev": "https://sandbox.apihub.citi.com/gcb/cds-au/v1/banking/products",
+          "next": "https://sandbox.apihub.citi.com/gcb/cds-au/v1/banking/products",
+          "last": "https://sandbox.apihub.citi.com/gcb/cds-au/v1/banking/products"
+        },
+        "meta": {
+          "totalRecords": 12,
+          "totalPages": 4
+        },
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "products.service.ts",
+          "responseSchema": "ResponseBankingProductList",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "rewards.service::v1CreditCardsRewardsPointBalanceSearchPost::1",
+      "serviceFile": "rewards.service.ts",
+      "serviceClass": "RewardsService",
+      "domain": "Rewards",
+      "methodName": "v1CreditCardsRewardsPointBalanceSearchPost",
+      "httpMethod": "POST",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/creditCards/rewards/pointBalance/search",
+      "isMutation": true,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.02,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.02,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "db746a37-0b90-41d1-b244-a4ecb55d1d6a",
+      "requestBodyType": "RewardsInquiryRequest",
+      "responseType": "RewardsInquiryResponse",
+      "responsePayload": {
+        "rewardAccounts": 23,
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "rewards.service.ts",
+          "responseSchema": "RewardsInquiryResponse",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "taxStatements.service::getTaxStatement::1",
+      "serviceFile": "taxStatements.service.ts",
+      "serviceClass": "TaxStatementsService",
+      "domain": "TaxStatements",
+      "methodName": "getTaxStatement",
+      "httpMethod": "GET",
+      "url": "https://sandbox.apihub.citi.com/gcgapi/docmgmt/taxforms/v1/taxStatements/tax-4e2b4659-e64",
+      "isMutation": false,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.05,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.05,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "536dd929-e8ea-4353-afe8-7a2e80243879",
+      "requestBodyType": null,
+      "responseType": "Document",
+      "responsePayload": {
+        "documentFormat": "sim-documentForm-1652de",
+        "encodeType": "C335",
+        "dataPayload": "sim-dataPayload-d882c5",
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "taxStatements.service.ts",
+          "responseSchema": "Document",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "taxStatements.service::getTaxStatements::2",
+      "serviceFile": "taxStatements.service.ts",
+      "serviceClass": "TaxStatementsService",
+      "domain": "TaxStatements",
+      "methodName": "getTaxStatements",
+      "httpMethod": "GET",
+      "url": "https://sandbox.apihub.citi.com/gcgapi/docmgmt/taxforms/v1/taxStatements",
+      "isMutation": false,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.05,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.05,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "25a7ccd0-2d1a-4bf7-8f49-aebf1a293714",
+      "requestBodyType": null,
+      "responseType": "Documents",
+      "responsePayload": {
+        "documentDetails": [
+          {
+            "statementId": "75f152ce-b021-400b-abbf-e1f43e8b0000",
+            "statementType": "sim-statementTyp-a7ea61",
+            "statementPostingDate": "2026-12-19",
+            "primaryUserIndicator": "COMPLETED",
+            "statementYear": 954.63
+          }
+        ],
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "taxStatements.service.ts",
+          "responseSchema": "Documents",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    },
+    {
+      "operationId": "users.service::supplementaryCardApplicationStatusInquiry::1",
+      "serviceFile": "users.service.ts",
+      "serviceClass": "UsersService",
+      "domain": "Users",
+      "methodName": "supplementaryCardApplicationStatusInquiry",
+      "httpMethod": "GET",
+      "url": "https://sandbox.apihub.citi.com/gcb/api/v1/onboarding/supplementary/applications/app-167599e5-956/status",
+      "isMutation": false,
+      "executionMode": "app-issued-local",
+      "fixtureLabel": "SIMULATED_FIXTURE",
+      "ok": true,
+      "statusCode": 200,
+      "statusLabel": "SIMULATED 200",
+      "latencyMs": 0.02,
+      "timing": {
+        "dnsMs": null,
+        "tlsMs": null,
+        "ttfbMs": null,
+        "totalMs": 0.02,
+        "attempts": 1,
+        "retryDelayMs": 0
+      },
+      "requestId": "4399a857-6d79-4ede-8e07-9dffd84d3b8b",
+      "requestBodyType": null,
+      "responseType": "SupplementaryCardApplicationStatusInquiryResponse",
+      "responsePayload": {
+        "_fixtureLabel": "SIMULATED_FIXTURE",
+        "_engineMeta": {
+          "executionSource": "kronos-app-issued-local",
+          "issuer": "kronos-sovereign-citi-engine",
+          "serviceFile": "users.service.ts",
+          "responseSchema": "SupplementaryCardApplicationStatusInquiryResponse",
+          "note": "Local schema-driven dry-run fixture generated from parsed ts/ models (NOT live Citibank data)."
+        }
+      }
+    }
+  ]
+}

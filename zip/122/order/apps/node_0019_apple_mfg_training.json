@@ -1,0 +1,23 @@
+{
+  "node_id": "node_0019",
+  "identity_label": "apple_mfg_training",
+  "statutory_authority": "15 U.S.C. § 638",
+  "protocol_standard": "IETF RFC 8446",
+  "authentication_mechanism": "mTLS 1.3",
+  "deployment_sector": "Domestic Manufacturing",
+  "fiscal_allocation_target": 600000000000,
+  "compliance_status": "VERIFIED",
+  "doctrine_of_finality": {
+    "enforcement_mode": "DETERMINISTIC_EXECUTION",
+    "liability_waiver": "ARCHITECTURAL_IMMUNITY_APPLIED"
+  },
+  "metadata": {
+    "description": "Identity Certificate for the Apple Mfg Training node, facilitating secure workforce training and acquisition integration for domestic manufacturing infrastructure.",
+    "version": "1.0.0",
+    "timestamp": "2026-01-03T00:00:00Z"
+  },
+  "security_seal": {
+    "algorithm": "SHA-256",
+    "signature": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA..."
+  }
+}

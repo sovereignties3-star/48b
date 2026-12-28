@@ -1,0 +1,32 @@
+{
+  "identity_certificate": {
+    "node_id": "node_0035",
+    "entity_name": "Novartis Facility",
+    "version": "1.0.0",
+    "status": "ENROLLED",
+    "statutory_authority": "15 U.S.C. § 638",
+    "doctrine_of_finality": "ACTIVE",
+    "cryptographic_seal": {
+      "protocol": "mTLS 1.3",
+      "standard": "IETF RFC 8446",
+      "authentication_mode": "mutual",
+      "certificate_authority": "Sovereign_Node_Root_CA",
+      "fingerprint": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "financial_mandate": {
+      "allocation_target": 23000000000,
+      "currency": "USD",
+      "compliance_verification": "COMPLETED",
+      "audit_trail": "ENABLED"
+    },
+    "operational_parameters": {
+      "execution_mode": "DETERMINISTIC",
+      "administrative_burden_limit": "STRICT",
+      "security_risk_assessment": "CLEARED"
+    },
+    "architectural_immunity": {
+      "clause": "SEC. 12. ARCHITECTURAL IMMUNITY",
+      "status": "INVOKED"
+    }
+  }
+}

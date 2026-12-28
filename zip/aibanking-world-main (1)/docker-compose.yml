@@ -1,0 +1,243 @@
+version: '3.8'
+
+services:
+  # Sovereign Node 1 (Simulated)
+  sovereign-node-1:
+    build:
+      context: ./services/sovereign_node
+      dockerfile: Dockerfile
+    container_name: sovereign-node-1
+    environment:
+      - NODE_ID=1
+      - NODE_NAME=SovereignNode1
+      - NODE_TYPE=SOVEREIGN
+      - LOG_LEVEL=INFO
+      - PRIVATE_KEY_PATH=/app/keys/node1_private.pem
+      - PUBLIC_KEY_PATH=/app/keys/node1_public.pem
+      - CA_CERT_PATH=/app/keys/ca_cert.pem
+      - NODE_NETWORK_PORT=8080
+      - API_PORT=8081
+      - CONSENSUS_PORT=8082
+      - PEER_DISCOVERY_PORT=8083
+      - AI_BANKING_CONTRACT_ADDRESS=0xAiBankingContractAddress
+      - WATERFALL_CONTRACT_ADDRESS=0xWaterfallContractAddress
+      - MTLS_CERT_PATH=/app/certs/node1.crt
+      - MTLS_KEY_PATH=/app/certs/node1.key
+      - MTLS_CA_CERT_PATH=/app/certs/ca.crt
+    volumes:
+      - ./keys:/app/keys
+      - ./certs:/app/certs
+    ports:
+      - "8080:8080" # Node network port
+      - "8081:8081" # API port
+      - "8082:8082" # Consensus port
+      - "8083:8083" # Peer discovery port
+    networks:
+      - sovereign-net
+
+  # Sovereign Node 2 (Simulated)
+  sovereign-node-2:
+    build:
+      context: ./services/sovereign_node
+      dockerfile: Dockerfile
+    container_name: sovereign-node-2
+    environment:
+      - NODE_ID=2
+      - NODE_NAME=SovereignNode2
+      - NODE_TYPE=SOVEREIGN
+      - LOG_LEVEL=INFO
+      - PRIVATE_KEY_PATH=/app/keys/node2_private.pem
+      - PUBLIC_KEY_PATH=/app/keys/node2_public.pem
+      - CA_CERT_PATH=/app/keys/ca_cert.pem
+      - NODE_NETWORK_PORT=8084
+      - API_PORT=8085
+      - CONSENSUS_PORT=8086
+      - PEER_DISCOVERY_PORT=8087
+      - AI_BANKING_CONTRACT_ADDRESS=0xAiBankingContractAddress
+      - WATERFALL_CONTRACT_ADDRESS=0xWaterfallContractAddress
+      - MTLS_CERT_PATH=/app/certs/node2.crt
+      - MTLS_KEY_PATH=/app/certs/node2.key
+      - MTLS_CA_CERT_PATH=/app/certs/ca.crt
+    volumes:
+      - ./keys:/app/keys
+      - ./certs:/app/certs
+    ports:
+      - "8084:8080" # Node network port
+      - "8085:8081" # API port
+      - "8086:8082" # Consensus port
+      - "8087:8083" # Peer discovery port
+    networks:
+      - sovereign-net
+
+  # Sovereign Node 3 (Simulated)
+  sovereign-node-3:
+    build:
+      context: ./services/sovereign_node
+      dockerfile: Dockerfile
+    container_name: sovereign-node-3
+    environment:
+      - NODE_ID=3
+      - NODE_NAME=SovereignNode3
+      - NODE_TYPE=SOVEREIGN
+      - LOG_LEVEL=INFO
+      - PRIVATE_KEY_PATH=/app/keys/node3_private.pem
+      - PUBLIC_KEY_PATH=/app/keys/node3_public.pem
+      - CA_CERT_PATH=/app/keys/ca_cert.pem
+      - NODE_NETWORK_PORT=8088
+      - API_PORT=8089
+      - CONSENSUS_PORT=8090
+      - PEER_DISCOVERY_PORT=8091
+      - AI_BANKING_CONTRACT_ADDRESS=0xAiBankingContractAddress
+      - WATERFALL_CONTRACT_ADDRESS=0xWaterfallContractAddress
+      - MTLS_CERT_PATH=/app/certs/node3.crt
+      - MTLS_KEY_PATH=/app/certs/node3.key
+      - MTLS_CA_CERT_PATH=/app/certs/ca.crt
+    volumes:
+      - ./keys:/app/keys
+      - ./certs:/app/certs
+    ports:
+      - "8088:8080" # Node network port
+      - "8089:8081" # API port
+      - "8090:8082" # Consensus port
+      - "8091:8083" # Peer discovery port
+    networks:
+      - sovereign-net
+
+  # Ai Banking Fund Smart Contracts (Simulated)
+  ai-banking-fund:
+    build:
+      context: ./services/smart_contracts/ai_banking_fund
+      dockerfile: Dockerfile
+    container_name: ai-banking-fund
+    environment:
+      - LOG_LEVEL=INFO
+      - NODE_URL=http://sovereign-node-1:8081 # Example URL, adjust as needed
+    networks:
+      - sovereign-net
+
+  # Waterfall Liquidity Backstop Smart Contracts (Simulated)
+  waterfall-liquidity:
+    build:
+      context: ./services/smart_contracts/waterfall_liquidity
+      dockerfile: Dockerfile
+    container_name: waterfall-liquidity
+    environment:
+      - LOG_LEVEL=INFO
+      - NODE_URL=http://sovereign-node-1:8081 # Example URL, adjust as needed
+    networks:
+      - sovereign-net
+
+  # Pulse Coordinator
+  pulse-coordinator:
+    build:
+      context: ./services/pulse_coordinator
+      dockerfile: Dockerfile
+    container_name: pulse-coordinator
+    environment:
+      - LOG_LEVEL=INFO
+      - TARGET_NODE_COUNT=1200 # Target number of applications to pulse
+      - APPLICATION_REGISTRY_PATH=/app/config/application_registry.csv
+      - PULSE_INITIATION_DELAY_MS=5000 # Delay before initiating the pulse (for setup)
+      - SINGLE_PULSE_WINDOW_MS=1 # Milliseconds for simultaneous execution
+      - TECHNICAL_ARBITRATOR_URL=http://technical-arbitrator:8080 # URL for the Technical Arbitrator service
+      - NODE_REGISTRATION_URL=http://sovereign-node-1:8081 # Example URL for node registration
+    volumes:
+      - ./config:/app/config # Mount configuration files
+    networks:
+      - sovereign-net
+    depends_on:
+      - sovereign-node-1
+      - sovereign-node-2
+      - sovereign-node-3
+      - ai-banking-fund
+      - waterfall-liquidity
+
+  # Technical Arbitrator (Simulated)
+  technical-arbitrator:
+    build:
+      context: ./services/technical_arbitrator
+      dockerfile: Dockerfile
+    container_name: technical-arbitrator
+    environment:
+      - LOG_LEVEL=INFO
+      - NODE_REGISTRY_URL=http://sovereign-node-1:8083 # URL for node peer discovery
+      - APPLICATION_REGISTRY_PATH=/app/config/application_registry.csv
+      - PULSE_COORDINATOR_URL=http://pulse-coordinator:8080 # URL for the Pulse Coordinator service
+    volumes:
+      - ./config:/app/config # Mount configuration files
+    ports:
+      - "8080:8080" # Arbitrator API port
+    networks:
+      - sovereign-net
+    depends_on:
+      - sovereign-node-1
+      - sovereign-node-2
+      - sovereign-node-3
+
+  # Mock OIDC Provider (for testing)
+  mock-oidc-provider:
+    image: quay.io/keycloak/keycloak:latest # Using Keycloak as a mock OIDC provider
+    container_name: mock-oidc-provider
+    environment:
+      - KC_HTTP_ENABLED=true
+      - KC_DB=postgres # Using PostgreSQL for Keycloak DB
+      - KC_HOSTNAME=mock-oidc-provider
+      - KC_FEATURES=scripts
+      - KC_ADMIN_CLI_ENABLED=true
+      - KEYCLOAK_ADMIN_USER=admin
+      - KEYCLOAK_ADMIN_PASSWORD=admin
+      - KEYCLOAK_IMPORT=/opt/bitnami/keycloak/imports/realm-export.json # Path to realm export
+    volumes:
+      - ./mock_oidc/realm-export.json:/opt/bitnami/keycloak/imports/realm-export.json
+    ports:
+      - "8085:8080" # Keycloak HTTP port
+    networks:
+      - sovereign-net
+    depends_on:
+      - postgres-keycloak
+
+  # PostgreSQL for Keycloak
+  postgres-keycloak:
+    image: postgres:14
+    container_name: postgres-keycloak
+    environment:
+      - POSTGRES_DB=keycloak
+      - POSTGRES_USER=keycloak
+      - POSTGRES_PASSWORD=keycloak
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+    networks:
+      - sovereign-net
+
+  # Mock API Gateway (for simulating mTLS termination and routing)
+  mock-api-gateway:
+    build:
+      context: ./services/mock_api_gateway
+      dockerfile: Dockerfile
+    container_name: mock-api-gateway
+    environment:
+      - LOG_LEVEL=INFO
+      - OIDC_PROVIDER_URL=http://mock-oidc-provider:8085 # URL of the mock OIDC provider
+      - TARGET_SERVICE_URL=http://sovereign-node-1:8081 # Example target service
+      - MTLS_ENABLED=true
+      - MTLS_CERT_PATH=/etc/ssl/certs/api_gateway.crt
+      - MTLS_KEY_PATH=/etc/ssl/private/api_gateway.key
+      - MTLS_CA_CERT_PATH=/app/certs/ca.crt
+    volumes:
+      - ./certs:/app/certs
+      - ./certs/api_gateway.crt:/etc/ssl/certs/api_gateway.crt
+      - ./certs/api_gateway.key:/etc/ssl/private/api_gateway.key
+    ports:
+      - "8095:8095" # Gateway API port
+    networks:
+      - sovereign-net
+    depends_on:
+      - sovereign-node-1
+      - mock-oidc-provider
+
+networks:
+  sovereign-net:
+    driver: bridge
+
+volumes:
+  postgres-data:

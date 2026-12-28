@@ -1,0 +1,88 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "GoDaddy Marketing, Poynt Commerce & Mastercard Quantum Bank Connect API",
+    "version": "1.0.0",
+    "description": "Unified operational specification connecting GoDaddy Websites + Marketing (citibankdemobusiness.dev, wsbvnext, mktgasst, Poynt Commerce) and Mastercard Developers / Finicity (Quantum Bank Connect & TeamRocket Open Banking) into the Kronos CRM, IPFS & $JOC3 economy."
+  },
+  "servers": [
+    {
+      "url": "/api/crm-economy/integrations",
+      "description": "Kronos CRM & Integrations Runtime"
+    }
+  ],
+  "tags": [
+    { "name": "GoDaddyMarketing", "description": "wsbvnext & mktgasst SEO, GMB, Yelp, Social, and Subscribers" },
+    { "name": "MastercardQuantumBank", "description": "Quantum Bank Connect (414808) & TeamRocket Finicity Open Banking" },
+    { "name": "BundleIngest", "description": "Normalize & pin partner JSON bundles onto IPFS" }
+  ],
+  "paths": {
+    "/godaddy/sync": {
+      "post": {
+        "tags": ["GoDaddyMarketing"],
+        "operationId": "SyncGoDaddyMarketingAndCommerce",
+        "summary": "Sync citibankdemobusiness.dev subscribers, referrers, and Poynt commerce state to CRM & IPFS (+14 JOC3)",
+        "responses": {
+          "200": { "description": "Synced GoDaddy marketing state and pinned IPFS receipt" }
+        }
+      }
+    },
+    "/godaddy/task": {
+      "post": {
+        "tags": ["GoDaddyMarketing"],
+        "operationId": "ExecuteGoDaddyActionPlanTask",
+        "summary": "Execute GoDaddy guided task (GMB, Yelp, SEO, Subscribers, Poynt) and mint +12 JOC3",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "taskId": { "type": "string", "example": "launch-seo" }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": { "description": "Action plan task completed and pinned to IPFS" }
+        }
+      }
+    },
+    "/mastercard/invoke": {
+      "post": {
+        "tags": ["MastercardQuantumBank"],
+        "operationId": "InvokeMastercardQuantumApi",
+        "summary": "Invoke any approved Mastercard Quantum Bank Connect or Finicity Open Banking API and mint IPFS proof",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "projectId": { "type": "string", "example": "414808" },
+                  "apiType": { "type": "string", "example": "LoyaltyRewardsCatalog" }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": { "description": "Mastercard API invoked and audited to IPFS" }
+        }
+      }
+    },
+    "/import": {
+      "post": {
+        "tags": ["BundleIngest"],
+        "operationId": "ImportPartnerBundleToCrm",
+        "summary": "Parse and integrate GoDaddy mktgasst/wsbvnext + Mastercard dataSources JSON into CRM & IPFS",
+        "responses": {
+          "201": { "description": "Bundle normalized, redacted, pinned to IPFS, and credited in JOC3" }
+        }
+      }
+    }
+  }
+}

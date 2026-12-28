@@ -1,0 +1,5 @@
+account_id,account_number,account_name,product_type,currency,balance,status,opened_date
+ACT-994829,1002938471,Citi Global Operating Account,CHECKING,USD,1428500.00,ACTIVE,2024-01-15
+ACT-994830,1002938472,Citigold Private Client Savings,SAVINGS,USD,5820490.50,ACTIVE,2024-02-10
+ACT-994831,4009281726,Citi Corporate Card Sweep,CREDIT,USD,-42900.00,ACTIVE,2024-05-20
+ACT-994832,7001928374,Citibank Dubai Multi-Currency,CHECKING,AED,8920400.00,ACTIVE,2025-01-10

@@ -1,0 +1,20 @@
+{
+  "slug": "job-estimate-pad",
+  "name": "Job Estimate Pad",
+  "description": "Interactive dark-mode roofing job estimate pad with editable line items, quick-add roofing presets, tax rate controls, and live totals.",
+  "currentVersion": 1,
+  "versions": [
+    {
+      "version": 1,
+      "prompt": "Build a clean interactive roofing job estimate pad with line items, tax rate, and live total",
+      "summary": "Built a self-contained single-file HTML5 roofing job estimate pad featuring job detail fields with automatic roof square calculation, one-click roofing line item presets, an editable line item table with category tags, per-item taxable togg",
+      "model": "gemini-helium",
+      "mode": "gemini",
+      "bytes": 38658,
+      "createdAt": "2026-12-24T19:11:56.153Z"
+    }
+  ],
+  "workspacePath": "ai-studio-apps/job-estimate-pad/index.html",
+  "createdAt": "2026-12-24T19:11:56.153Z",
+  "updatedAt": "2026-12-24T19:11:56.153Z"
+}

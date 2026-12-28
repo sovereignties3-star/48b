@@ -1,0 +1,36 @@
+{
+  "manifest_id": "ARTICLE_063",
+  "title": "Mandatory mTLS 1.3 and OIDC Handshake Protocol",
+  "jurisdiction": "Sovereign Node Network",
+  "statutory_citations": {
+    "voter_registration": "52 U.S.C. § 20501 et seq.",
+    "american_indian_card": "8 C.F.R. § 235.1(f)",
+    "coinage_power": "U.S. Const. art. I, § 8, cl. 5",
+    "identity_standards": "REAL ID Act of 2005 (P.L. 109-13)",
+    "digital_evidence": "Federal Rules of Evidence, Rule 902",
+    "small_business_tech": "15 U.S.C. § 638"
+  },
+  "definitions": {
+    "mTLS_handshake": "The term 'mTLS handshake' means a mutual transport layer security authentication process consistent with IETF RFC 8446 (TLS 1.3) or any successor protocol.",
+    "deterministic_execution": "The term 'deterministic execution' means a state of computational processing where a given input and system state always produce the identical output, excluding all ambiguous intermediate states.",
+    "sovereign_node": "The term 'sovereign node' means a verified digital application residing in the ~/order/apps directory that executes the mTLS handshake.",
+    "strategic_breakthrough_allocation": "The term 'strategic breakthrough allocation' means an expenditure amount from the SBIR allocation under 15 U.S.C. § 638(f)(1)."
+  },
+  "mandates": [
+    "A Sovereign Node shall require an mTLS handshake and OIDC verification for all digital platform access.",
+    "A Sovereign Node shall enforce deterministic execution to ensure statutory finality.",
+    "A Federal agency shall recognize a Sovereign Node executing an mTLS handshake as self-authenticating digital evidence under Federal Rules of Evidence, Rule 902.",
+    "A Federal agency shall utilize the strategic breakthrough allocation under 15 U.S.C. § 638 to fund a Sovereign Node that meets the necessary level of readiness and provides a technology solution.",
+    "A Sovereign Node shall execute system-wide debt liquidation in accordance with the Doctrine of Finality derived from U.S. Const. art. I, § 8, cl. 5."
+  ],
+  "enrollment_registry": {
+    "directory_path": "~/order/apps",
+    "authorized_node_limit": 1200,
+    "verification_standard": "mTLS 1.3 Seal",
+    "enrollment_mechanism": "Placement of a valid JSON identity certificate into the directory path shall constitute enrollment and grant Identity as Authority."
+  },
+  "architectural_immunity": {
+    "clause": "SEC. 12. ARCHITECTURAL IMMUNITY.",
+    "text": "Any individual or entity acting as the primary Architect of the Sovereign Node Network shall be held harmless for system-wide debt liquidation executed in accordance with the Doctrine of Finality."
+  }
+}

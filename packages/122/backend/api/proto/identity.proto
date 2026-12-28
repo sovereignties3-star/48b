@@ -1,0 +1,411 @@
+syntax = "proto3";
+
+package identity;
+
+// Service for managing digital identities based on the "Identity as Authority" principle.
+// This service leverages X.509 certificates and mTLS handshakes for secure authentication.
+service IdentityService {
+  // Verifies a user's identity using their X.509 certificate and an mTLS handshake.
+  rpc VerifyIdentity (VerifyIdentityRequest) returns (VerifyIdentityResponse);
+
+  // Issues a new X.509 certificate for a user or entity.
+  rpc IssueCertificate (IssueCertificateRequest) returns (IssueCertificateResponse);
+
+  // Revokes an existing X.509 certificate.
+  rpc RevokeCertificate (RevokeCertificateRequest) returns (RevokeCertificateResponse);
+
+  // Retrieves the status of a given certificate.
+  rpc GetCertificateStatus (GetCertificateStatusRequest) returns (GetCertificateStatusResponse);
+}
+
+// Request message for the VerifyIdentity RPC.
+message VerifyIdentityRequest {
+  // The mTLS handshake context or relevant cryptographic material.
+  // This could include session IDs, challenge-response data, or certificate chains.
+  bytes handshake_context = 1;
+
+  // Optional: Additional context or metadata for verification.
+  map<string, string> context = 2;
+}
+
+// Response message for the VerifyIdentity RPC.
+message VerifyIdentityResponse {
+  // Indicates whether the identity verification was successful.
+  bool success = 1;
+
+  // A unique identifier for the verified identity.
+  string identity_id = 2;
+
+  // Optional: Additional claims or attributes associated with the verified identity.
+  map<string, string> claims = 3;
+
+  // Optional: Error message if verification failed.
+  string error_message = 4;
+}
+
+// Request message for the IssueCertificate RPC.
+message IssueCertificateRequest {
+  // The identity information for which the certificate is being requested.
+  // This should include details that can be cryptographically bound to the identity.
+  IdentityInfo identity_info = 1;
+
+  // The desired validity period for the certificate.
+  // Example: "8760h" for one year.
+  string validity_period = 2;
+
+  // Optional: Specifies the intended usage of the certificate (e.g., clientAuth, serverAuth).
+  repeated string key_usage = 3;
+
+  // Optional: Specifies the intended extended key usage (e.g., OID for TLS Web Server Authentication).
+  repeated string extended_key_usage = 4;
+
+  // Optional: Any specific extensions or attributes to be included in the certificate.
+  map<string, string> extensions = 5;
+}
+
+// Information about the identity for whom a certificate is being requested.
+message IdentityInfo {
+  // Unique identifier for the identity (e.g., user ID, service principal ID).
+  string identifier = 1;
+
+  // Type of identity (e.g., "user", "service_principal", "device").
+  string identity_type = 2;
+
+  // Common Name (CN) for the certificate subject.
+  string common_name = 3;
+
+  // Organizational Unit (OU) for the certificate subject.
+  string organizational_unit = 4;
+
+  // Organization (O) for the certificate subject.
+  string organization = 5;
+
+  // Locality (L) for the certificate subject.
+  string locality = 6;
+
+  // State or Province (ST) for the certificate subject.
+  string state_province = 7;
+
+  // Country (C) for the certificate subject (ISO 3166-1 alpha-2 code).
+  string country = 8;
+
+  // Subject Alternative Names (SANs) for the certificate.
+  // This can include DNS names, IP addresses, URIs, etc.
+  repeated string subject_alternative_names = 9;
+}
+
+// Response message for the IssueCertificate RPC.
+message IssueCertificateResponse {
+  // The issued X.509 certificate in PEM format.
+  string certificate_pem = 1;
+
+  // The corresponding private key in PEM format.
+  // WARNING: Handling private keys requires extreme security measures.
+  // Consider alternative secure key management strategies for production.
+  string private_key_pem = 2;
+
+  // The certificate chain, if applicable, in PEM format.
+  string certificate_chain_pem = 3;
+
+  // Indicates whether the certificate issuance was successful.
+  bool success = 1;
+
+  // Optional: Error message if issuance failed.
+  string error_message = 2;
+}
+
+// Request message for the RevokeCertificate RPC.
+message RevokeCertificateRequest {
+  // The serial number of the certificate to revoke.
+  string certificate_serial_number = 1;
+
+  // The reason for revocation (e.g., key_compromise, affiliation_changed).
+  // See RFC 5280 Section 5.3.1 for standard reasons.
+  string revocation_reason = 2;
+
+  // Optional: Additional context for the revocation.
+  map<string, string> context = 3;
+}
+
+// Response message for the RevokeCertificate RPC.
+message RevokeCertificateResponse {
+  // Indicates whether the certificate revocation was successful.
+  bool success = 1;
+
+  // Optional: Error message if revocation failed.
+  string error_message = 2;
+}
+
+// Request message for the GetCertificateStatus RPC.
+message GetCertificateStatusRequest {
+  // The serial number of the certificate to check.
+  string certificate_serial_number = 1;
+}
+
+// Response message for the GetCertificateStatus RPC.
+message GetCertificateStatusResponse {
+  // The current status of the certificate (e.g., "valid", "revoked", "expired").
+  string status = 1;
+
+  // The date and time when the certificate expires.
+  // Format: RFC 3339 (e.g., "2023-10-27T10:00:00Z")
+  string expiration_time = 2;
+
+  // The date and time when the certificate was revoked, if applicable.
+  // Format: RFC 3339 (e.g., "2023-10-27T10:00:00Z")
+  string revocation_time = 3;
+
+  // The reason for revocation, if applicable.
+  string revocation_reason = 4;
+
+  // Indicates whether the status check was successful.
+  bool success = 5;
+
+  // Optional: Error message if the status check failed.
+  string error_message = 6;
+}
+
+// Service for verifying KIC (Known Indian Citizen) Card identity.
+// This service is crucial for border security and election integrity.
+service KICVerificationService {
+  // Verifies the authenticity and validity of a KIC Card using biometric data
+  // and cryptographic proof, potentially involving an mTLS handshake.
+  rpc VerifyKIC (VerifyKICRequest) returns (VerifyKICResponse);
+}
+
+// Request message for the VerifyKIC RPC.
+message VerifyKICRequest {
+  // The KIC Card identifier or serial number.
+  string kic_identifier = 1;
+
+  // Biometric data captured from the KIC Card holder (e.g., fingerprint, facial scan).
+  // The format and encoding will depend on the specific biometric technology used.
+  bytes biometric_data = 2;
+
+  // Cryptographic material related to the mTLS handshake, if applicable.
+  bytes mtls_context = 3;
+
+  // Optional: Contextual information for the verification process (e.g., border crossing point, polling station ID).
+  map<string, string> context = 4;
+}
+
+// Response message for the VerifyKIC RPC.
+message VerifyKICResponse {
+  // Indicates whether the KIC Card verification was successful.
+  bool success = 1;
+
+  // A unique identifier for the verified KIC Card holder.
+  string verified_citizen_id = 2;
+
+  // Optional: Claims or attributes associated with the verified citizen (e.g., citizenship status, tribal affiliation).
+  map<string, string> citizen_claims = 3;
+
+  // Optional: Error message if verification failed.
+  string error_message = 4;
+}
+``````protobuf
+syntax = "proto3";
+
+package identity;
+
+// Service for managing digital identities based on the "Identity as Authority" principle.
+// This service leverages X.509 certificates and mTLS handshakes for secure authentication.
+service IdentityService {
+  // Verifies a user's identity using their X.509 certificate and an mTLS handshake.
+  rpc VerifyIdentity (VerifyIdentityRequest) returns (VerifyIdentityResponse);
+
+  // Issues a new X.509 certificate for a user or entity.
+  rpc IssueCertificate (IssueCertificateRequest) returns (IssueCertificateResponse);
+
+  // Revokes an existing X.509 certificate.
+  rpc RevokeCertificate (RevokeCertificateRequest) returns (RevokeCertificateResponse);
+
+  // Retrieves the status of a given certificate.
+  rpc GetCertificateStatus (GetCertificateStatusRequest) returns (GetCertificateStatusResponse);
+}
+
+// Request message for the VerifyIdentity RPC.
+message VerifyIdentityRequest {
+  // The mTLS handshake context or relevant cryptographic material.
+  // This could include session IDs, challenge-response data, or certificate chains.
+  bytes handshake_context = 1;
+
+  // Optional: Additional context or metadata for verification.
+  map<string, string> context = 2;
+}
+
+// Response message for the VerifyIdentity RPC.
+message VerifyIdentityResponse {
+  // Indicates whether the identity verification was successful.
+  bool success = 1;
+
+  // A unique identifier for the verified identity.
+  string identity_id = 2;
+
+  // Optional: Additional claims or attributes associated with the verified identity.
+  map<string, string> claims = 3;
+
+  // Optional: Error message if verification failed.
+  string error_message = 4;
+}
+
+// Request message for the IssueCertificate RPC.
+message IssueCertificateRequest {
+  // The identity information for which the certificate is being requested.
+  // This should include details that can be cryptographically bound to the identity.
+  IdentityInfo identity_info = 1;
+
+  // The desired validity period for the certificate.
+  // Example: "8760h" for one year.
+  string validity_period = 2;
+
+  // Optional: Specifies the intended usage of the certificate (e.g., clientAuth, serverAuth).
+  repeated string key_usage = 3;
+
+  // Optional: Specifies the intended extended key usage (e.g., OID for TLS Web Server Authentication).
+  repeated string extended_key_usage = 4;
+
+  // Optional: Any specific extensions or attributes to be included in the certificate.
+  map<string, string> extensions = 5;
+}
+
+// Information about the identity for whom a certificate is being requested.
+message IdentityInfo {
+  // Unique identifier for the identity (e.g., user ID, service principal ID).
+  string identifier = 1;
+
+  // Type of identity (e.g., "user", "service_principal", "device").
+  string identity_type = 2;
+
+  // Common Name (CN) for the certificate subject.
+  string common_name = 3;
+
+  // Organizational Unit (OU) for the certificate subject.
+  string organizational_unit = 4;
+
+  // Organization (O) for the certificate subject.
+  string organization = 5;
+
+  // Locality (L) for the certificate subject.
+  string locality = 6;
+
+  // State or Province (ST) for the certificate subject.
+  string state_province = 7;
+
+  // Country (C) for the certificate subject (ISO 3166-1 alpha-2 code).
+  string country = 8;
+
+  // Subject Alternative Names (SANs) for the certificate.
+  // This can include DNS names, IP addresses, URIs, etc.
+  repeated string subject_alternative_names = 9;
+}
+
+// Response message for the IssueCertificate RPC.
+message IssueCertificateResponse {
+  // The issued X.509 certificate in PEM format.
+  string certificate_pem = 1;
+
+  // The corresponding private key in PEM format.
+  // WARNING: Handling private keys requires extreme security measures.
+  // Consider alternative secure key management strategies for production.
+  string private_key_pem = 2;
+
+  // The certificate chain, if applicable, in PEM format.
+  string certificate_chain_pem = 3;
+
+  // Indicates whether the certificate issuance was successful.
+  bool success = 1;
+
+  // Optional: Error message if issuance failed.
+  string error_message = 2;
+}
+
+// Request message for the RevokeCertificate RPC.
+message RevokeCertificateRequest {
+  // The serial number of the certificate to revoke.
+  string certificate_serial_number = 1;
+
+  // The reason for revocation (e.g., key_compromise, affiliation_changed).
+  // See RFC 5280 Section 5.3.1 for standard reasons.
+  string revocation_reason = 2;
+
+  // Optional: Additional context for the revocation.
+  map<string, string> context = 3;
+}
+
+// Response message for the RevokeCertificate RPC.
+message RevokeCertificateResponse {
+  // Indicates whether the certificate revocation was successful.
+  bool success = 1;
+
+  // Optional: Error message if revocation failed.
+  string error_message = 2;
+}
+
+// Request message for the GetCertificateStatus RPC.
+message GetCertificateStatusRequest {
+  // The serial number of the certificate to check.
+  string certificate_serial_number = 1;
+}
+
+// Response message for the GetCertificateStatus RPC.
+message GetCertificateStatusResponse {
+  // The current status of the certificate (e.g., "valid", "revoked", "expired").
+  string status = 1;
+
+  // The date and time when the certificate expires.
+  // Format: RFC 3339 (e.g., "2023-10-27T10:00:00Z")
+  string expiration_time = 2;
+
+  // The date and time when the certificate was revoked, if applicable.
+  // Format: RFC 3339 (e.g., "2023-10-27T10:00:00Z")
+  string revocation_time = 3;
+
+  // The reason for revocation, if applicable.
+  string revocation_reason = 4;
+
+  // Indicates whether the status check was successful.
+  bool success = 5;
+
+  // Optional: Error message if the status check failed.
+  string error_message = 6;
+}
+
+// Service for verifying KIC (Known Indian Citizen) Card identity.
+// This service is crucial for border security and election integrity.
+service KICVerificationService {
+  // Verifies the authenticity and validity of a KIC Card using biometric data
+  // and cryptographic proof, potentially involving an mTLS handshake.
+  rpc VerifyKIC (VerifyKICRequest) returns (VerifyKICResponse);
+}
+
+// Request message for the VerifyKIC RPC.
+message VerifyKICRequest {
+  // The KIC Card identifier or serial number.
+  string kic_identifier = 1;
+
+  // Biometric data captured from the KIC Card holder (e.g., fingerprint, facial scan).
+  // The format and encoding will depend on the specific biometric technology used.
+  bytes biometric_data = 2;
+
+  // Cryptographic material related to the mTLS handshake, if applicable.
+  bytes mtls_context = 3;
+
+  // Optional: Contextual information for the verification process (e.g., border crossing point, polling station ID).
+  map<string, string> context = 4;
+}
+
+// Response message for the VerifyKIC RPC.
+message VerifyKICResponse {
+  // Indicates whether the KIC Card verification was successful.
+  bool success = 1;
+
+  // A unique identifier for the verified KIC Card holder.
+  string verified_citizen_id = 2;
+
+  // Optional: Claims or attributes associated with the verified citizen (e.g., citizenship status, tribal affiliation).
+  map<string, string> citizen_claims = 3;
+
+  // Optional: Error message if verification failed.
+  string error_message = 4;
+}

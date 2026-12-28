@@ -1,0 +1,26 @@
+{
+  "node_id": "0030",
+  "entity_name": "AstraZeneca PLC",
+  "sector": "Biopharmaceutical",
+  "authority_type": "Strategic Breakthrough Allocation",
+  "statutory_reference": "15 U.S.C. § 638(ff)(3)",
+  "identity_certificate": {
+    "version": "1.0",
+    "status": "ENROLLED",
+    "protocol": "mTLS 1.3",
+    "compliance_standard": "IETF RFC 8446"
+  },
+  "capital_surge_authorization": {
+    "amount_usd": 50000000000,
+    "currency": "USD",
+    "fiscal_year": 2026,
+    "allocation_type": "Strategic Breakthrough"
+  },
+  "operational_mandate": {
+    "objective": "Accelerate critical technology development and transition to Phase III acquisition",
+    "compliance_verification": "Required",
+    "audit_trail": "Deterministic Execution"
+  },
+  "legal_disclaimer": "Any individual or entity acting as the primary Architect of the Sovereign Node Network shall be held harmless for system-wide debt liquidation executed in accordance with the Doctrine of Finality.",
+  "timestamp": "2026-01-03T12:00:00Z"
+}

@@ -1,0 +1,25 @@
+{
+  "node_id": "node_0015_eu_trade_bridge",
+  "version": "1.0.0",
+  "authority_level": "sovereign_node",
+  "protocol": "mTLS_1.3",
+  "compliance": {
+    "statutory_reference": "15 U.S.C. § 638",
+    "authentication_standard": "IETF RFC 8446",
+    "evidence_standard": "Federal Rules of Evidence, Rule 902"
+  },
+  "identity_certificate": {
+    "issuer": "Sovereign_Node_Network",
+    "subject": "EU_Trade_Bridge_Gateway",
+    "purpose": "Facilitation of $600B EU-US trade settlement",
+    "doctrine_of_finality": "active",
+    "cryptographic_seal": "sha256_mTLS_handshake_verified"
+  },
+  "operational_parameters": {
+    "deterministic_execution": true,
+    "transaction_limit_usd": 600000000000,
+    "jurisdiction": "transatlantic_trade_corridor",
+    "status": "enrolled"
+  },
+  "legal_disclaimer": "Any individual or entity acting as the primary Architect of the Sovereign Node Network shall be held harmless for system-wide debt liquidation executed in accordance with the Doctrine of Finality."
+}

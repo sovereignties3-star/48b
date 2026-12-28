@@ -1,0 +1,26 @@
+import os  # Importing the os module for directory operations
+
+def convert_to_u_path(path):
+    # Split the drive letter from the rest of the path
+    drive, rest_of_path = path.split("://", 1)
+    
+    # Return the path with the "#U://" prefix
+    return f"#U://{drive}//{rest_of_path}"
+
+def convert_from_u_path(u_path):
+    # Remove the "#U://" prefix and return the real path
+    return u_path[5:]
+
+def change_directory(u_path):
+    # Convert the #U:// path to a real path
+    real_path = convert_from_u_path(u_path)
+    
+    # Change to the directory using the os module
+    os.chdir(real_path)
+
+# Example usage for the fictional #U OS
+standard_path = "C://windows//system32"
+u_path = convert_to_u_path(standard_path)
+
+# Change to the directory represented by the custom path in #U OS
+change_directory(u_path)

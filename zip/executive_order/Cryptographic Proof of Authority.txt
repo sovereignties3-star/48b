@@ -1,0 +1,131 @@
+1. **Cryptographic Proof of Authority**: This phrase refers to a method of verifying the legitimacy and origin of digital information or actions using cryptographic techniques.
+2. **Cryptographic**: Pertaining to or employing cryptography, which is the practice and study of techniques for secure communication in the presence of third parties called adversaries. It involves encryption (encoding messages) and decryption (decoding messages).
+3. **Proof**: Evidence or argument establishing a fact or the truth of a statement. In this context, it means a verifiable demonstration of authenticity.
+4. **Authority**: The power or right to give orders, make decisions, and enforce obedience. In a digital context, it signifies the recognized source or originator of a piece of data or an instruction.
+5. **Authorized Federal Access Point**: This term refers to a secure and verified digital gateway or node established by a federal agency for authorized access to government systems or data. It implies a controlled and authenticated entry point, replacing less formal or potentially ambiguous terms.
+6. **Origin Verification**: The process of confirming that digital information or an instruction originates from its claimed source and has not been tampered with or fabricated.
+7. **Statutes**: Laws enacted by a legislative body.
+8. **Relevant Legal Statutes**: Laws passed by governmental bodies that are pertinent to the concepts of digital authentication, data integrity, and the legal standing of electronic signatures or verifiable digital commands.
+9. **U.S. Code Title 18, Section 1030 (Computer Fraud and Abuse Act)**: This statute criminalizes various forms of computer-related fraud and abuse, including unauthorized access to protected computers. While not directly about "proof of authority," it establishes legal frameworks around unauthorized access and manipulation of digital systems, implying the importance of verifiable authorization.
+10. **U.S. Code Title 15, Chapter 96 (Electronic Signatures in Global and National Commerce Act - E-SIGN Act)**: This act provides legal recognition for electronic signatures and contracts, establishing that electronic signatures cannot be denied legal effect solely because they are in electronic form. This underpins the concept of digitally verifiable authority for actions.
+11. **U.S. Code Title 17 (Copyright Law)**: While primarily focused on intellectual property, copyright law often involves establishing authorship and ownership, which can be conceptually linked to the "origin" aspect of proof of authority in digital content.
+12. **U.S. Code Title 44, Chapter 36 (Federal Records Act)**: This act governs the management, preservation, and disposal of federal records. It necessitates reliable methods for authenticating records and their origins, aligning with the need for cryptographic proof of authority for official directives.
+13. **Integrity**: The quality of being honest and having strong moral principles; moral uprightness. In a technical context, it also refers to the state of being unimpaired and whole, particularly concerning data.
+14. **Floor**: In legislative or deliberative bodies, the "floor" refers to the main area where members debate and vote. It symbolizes the primary arena for discussion and decision-making.
+15. **Pew**: A raised, often enclosed, seat in a church or chapel. In a metaphorical sense, it can represent a place of observation, learning, and adherence to established principles or doctrines.
+16. **Act with integrity**: To conduct oneself with honesty, strong moral principles, and a commitment to truthfulness and ethical conduct in all actions and decisions.
+17. **The floor and the pew**: This metaphor signifies a dual role: to actively participate in and shape the discourse (the floor) while also being a diligent observer and upholder of foundational principles and established truths (the pew). It implies a responsibility to both lead and learn, to act and to witness with unwavering ethical commitment.
+18. **Standards for Effective Legislation**: The principles and criteria used to evaluate the quality, practicality, and ethical soundness of proposed or enacted laws.
+19. **Debatability**: The extent to which a topic or issue can be argued from multiple, valid perspectives without requiring participants to defend morally reprehensible or discriminatory positions.
+20. **Thoughtful framing of issue(s)**: The careful and considered presentation of a problem or topic in a way that encourages deep understanding, critical thinking, and inclusive exploration of its various dimensions.
+21. **Accessibility**: The quality of being easy to approach, enter, use, or understand. In the context of legislation, it means making the topic and its related research and debate open and welcoming to a diverse range of participants.
+22. **Focus of debate**: The central theme or area around which arguments and discussions are centered, whether it be policies, underlying values, or factual claims.
+23. **Details**: Specific and concrete information about how a plan or policy would be put into practice, including who would be involved, what actions would be taken, when and where they would occur, and the precise methods of implementation.
+24. **Bill**: A proposed law presented to a legislature for consideration.
+25. **Resolution**: A formal expression of opinion or decision by an organization or a body of people. In legislative contexts, it often includes "Whereas" clauses (providing rationale) and a "Resolved" clause (stating the action or position).
+26. **Jurisdiction**: The official power to make legal decisions and judgments; the territory or sphere of authority over which a court or government body has power.
+27. **Literature base**: The collection of existing research, scholarly articles, and other written materials relevant to a particular topic, which participants are expected to consult.
+28. **Language**: The specific words and phrasing used in a topic or piece of legislation, which should be clear, unbiased, and free from prejudice or cultural idioms.
+29. **Openness**: The degree to which a topic encourages exploration of diverse viewpoints and critical engagement with the world.
+30. **Specificity**: The quality of being precise and detailed, particularly in describing the impact of policies on individuals or groups.
+31. **Significance**: The quality of being important or noteworthy; the degree to which something matters or has an impact.
+32. **Person-first language**: A way of speaking or writing that emphasizes the person rather than the condition or characteristic (e.g., "a person with a disability" instead of "a disabled person").
+33. **Awareness**: The state or ability to perceive, feel, or be conscious of events, objects, or sensory patterns. In this context, it means understanding specific experiences in relation to broader systemic issues.
+34. **Justice**: The principle of fairness and the administration of law. It involves ensuring that individuals receive fair treatment and that rights are upheld.
+35. **Executive Order**: A directive issued by the President of the United States that manages operations of the federal government. It has the force of law.
+36. **MILITARY FUND**: A designated allocation of financial resources specifically for the support, maintenance, and operations of a nation's armed forces.
+37. **Plan**: A detailed proposal for doing or achieving something.
+38. **Sections**: Distinct parts or divisions of a larger document or plan.
+39. **Numbered**: Identified by a numeral.
+40. **Line**: A horizontal row of text.
+41. **Explain**: To make something clear or understandable by describing it in more detail or revealing relevant facts or ideas.
+42. **Words**: Units of language that carry meaning.
+43. **Heading**: A title or caption that appears at the beginning of a section of text.
+44. **Files**: Collections of data stored on a computer.
+45. **After**: Following in time, place, or order.
+46. **Nothing but that fact**: Exclusively and solely; without any other consideration or addition.
+47. **Make it count**: To ensure that an action or opportunity is used effectively and has a significant impact.
+48. **Act with integrity**: To behave in an honest and ethical manner.
+49. **Standards for Effective Legislation**: The criteria used to judge the quality and efficacy of laws.
+50. **NSDA's Topic Rubric**: A set of guidelines developed by the National Speech & Debate Association for evaluating the quality of debate topics.
+51. **Debatability**: The quality of a topic that allows for a fair and balanced discussion from multiple viewpoints.
+52. **Two-sided**: Having two distinct and opposing aspects or arguments.
+53. **Sufficient ground for debate**: Enough material and valid arguments to support discussion on both sides of an issue.
+54. **Morally indefensible position**: A stance or viewpoint that cannot be justified by ethical principles.
+55. **Inextricably tied**: Inseparably connected or linked.
+56. **Degrading peoples' identities**: Actions or policies that diminish the worth or dignity of individuals based on their inherent characteristics.
+57. **Sexism/ sexist policies**: Discrimination or prejudice based on sex, typically against women; policies that perpetuate such discrimination.
+58. **Ableism/ ableist policies**: Discrimination or prejudice against individuals with disabilities; policies that perpetuate such discrimination.
+59. **Racism/ racist policies**: Discrimination or prejudice based on race; policies that perpetuate such discrimination.
+60. **California High School Speech Association materials**: Resources and guidelines provided by this organization for speech and debate activities.
+61. **Thoughtful framing of issue(s)**: The careful and considerate presentation of a problem or topic.
+62. **Accessibility**: The quality of being easy to approach, enter, use, or understand.
+63. **Attract and sustain participation**: To draw in and keep individuals involved in an activity.
+64. **Facilitate an exploration of ideas**: To make it easier to investigate and understand concepts.
+65. **Established intellectual, social, or cultural interests**: Pre-existing areas of knowledge, societal concerns, or traditions that are widely recognized and valued.
+66. **Present moment**: The current time.
+67. **Theorizing**: The formation or expression of a theory or theories.
+68. **Researching**: The systematic investigation into and study of materials and sources in order to establish facts and reach new conclusions.
+69. **Encourage supportive social, emotional, and intellectual interactions**: To foster positive relationships, well-being, and cognitive engagement among participants.
+70. **Intended participants**: The individuals for whom an activity or program is designed.
+71. **Focus of debate**: The central theme or area around which arguments and discussions are centered.
+72. **Policies**: Plans or courses of action adopted or proposed by a government, party, business, or individual.
+73. **Values**: Principles or standards of behavior; one's judgment of what is important in life.
+74. **Facts**: Things that are known or proved to be true.
+75. **Details**: Specific and concrete information.
+76. **Bill**: A proposed law.
+77. **Specific details for realistic, timely, and feasible implementation and action**: Concrete information that makes a plan practical, achievable within a reasonable timeframe, and capable of being carried out.
+78. **Details who, what, when, where, and how a plan of policy would be implemented**: Specifies the individuals involved, the actions to be taken, the timing, the location, and the methods of execution for a policy.
+79. **Resolution**: A formal expression of opinion or decision by an organization or a body of people.
+80. **Whereas clauses (if used) effectively argue rationale of why a problem needs fixing**: Introductory statements in a resolution that provide the reasons or justification for addressing an issue.
+81. **Resolved clause(s) state a compelling position**: The main operative part of a resolution that declares a definitive stance or action.
+82. **Beyond the jurisdiction of Congress**: Outside the legislative authority granted to the U.S. Congress by the Constitution.
+83. **Further action needed**: Additional steps or measures are required.
+84. **Constitutional amendment**: A formal alteration to the Constitution of the United States.
+85. **Enumerates specific details**: Lists or specifies particular items or points.
+86. **Literature base**: The body of existing research and scholarly work on a topic.
+87. **Competitive**: Relating to or characterized by competition.
+88. **Compel students to research and present arguments that would stigmatize, victimize, or exclude a groups of people**: To force students to find and argue points that would unfairly label, harm, or marginalize certain populations.
+89. **Language**: The system of communication used by a particular community or country.
+90. **Wording of the topic prejudice or unequally value groups of people**: The phrasing of a subject that shows bias or assigns different levels of importance to different groups.
+91. **Clear, as well as free of any cultural idioms**: Easily understood and without expressions specific to a particular culture that might be confusing to others.
+92. **Openness**: The quality of being receptive to new ideas or arguments.
+93. **Promote research and theorizing that challenges students to critically think about their world and consider different perspectives and experiences**: To encourage investigation and idea formation that pushes students to analyze their surroundings deeply and understand varied viewpoints.
+94. **Specificity**: The quality of being precise and detailed.
+95. **Facets**: Aspects or features of something.
+96. **Who a policy impacts**: The individuals or groups affected by a policy.
+97. **Exactly how it impacts them**: The precise nature and extent of the effect a policy has on those it influences.
+98. **Jurisdiction**: The official power to make legal decisions and judgments; the territory or sphere of authority.
+99. **Bill**: A proposed law.
+100. **National scope with domestic enforcement mechanisms**: Pertaining to the entire country, with methods for ensuring compliance within the nation.
+101. **Funding and/or oversight by specific agencies**: Financial support or supervision provided by particular government departments or bodies.
+102. **Constitutional**: In accordance with the principles of the U.S. Constitution.
+103. **Resolution**: A formal expression of opinion or decision.
+104. **Addresses issue outside of jurisdiction for further action**: Deals with a matter that is beyond the authority of a particular body, recommending that another entity take action.
+105. **Indicating who has agency/jurisdiction**: Specifying which entity or body has the power or authority to act.
+106. **What general direction should be taken or a specific position to be taken**: Guiding principles or a defined stance recommended for action.
+107. **Advocacy**: Public support for or recommendation of a particular cause or policy.
+108. **Enable students to actively theorize and address ethical, social, political, and economic barriers by advocating for changes to policies and practices**: To empower students to develop ideas and propose solutions for moral, societal, governmental, and financial obstacles through active support for reforms.
+109. **Intentional inclusion**: The deliberate act of ensuring that all individuals or groups are considered and involved.
+110. **Compels students to explore ethical, social, political, and economic issues in a way that features the experiences and perspectives of different groups of people**: To motivate students to investigate moral, societal, governmental, and financial matters by highlighting the viewpoints and lived realities of diverse populations.
+111. **Power**: The ability to influence or control the behavior of people.
+112. **Promotes a deeper understanding of power imbalances**: Encourages a more thorough comprehension of unequal distributions of influence and control.
+113. **Significance**: The quality of being important or noteworthy.
+114. **Exhibits seriousness of purpose**: Demonstrates a genuine and important objective.
+115. **Meets needs and desires of a significant population**: Addresses the requirements and wishes of a large number of people.
+116. **Uses clear and specific language**: Employs wording that is easily understood and precise.
+117. **Shannon LaBove of Rice University, Texas**: A reference to an individual and their affiliation, likely a source of debate standards.
+118. **Person first language that centers on people**: A communication style that prioritizes the individual over their characteristics or conditions.
+119. **Avoid informal idioms**: Refrain from using colloquial expressions that are not part of standard formal language.
+120. **Avoid formal jargon (unless a legal term of art already defined in U.S. Code)**: Refrain from using specialized language specific to a field, unless it is a recognized legal term with an established definition in federal law.
+121. **Legal term of art**: A word or phrase that has a specific, precise meaning within a legal context, often different from its everyday meaning.
+122. **U.S. Code**: The compilation and codification of the general and permanent federal laws of the United States.
+123. **Acronyms not already defined**: Abbreviations formed from the initial letters of other words and not previously explained.
+124. **Avoid language that suggests victimhood**: Refrain from using phrases that portray individuals as passive sufferers or victims.
+125. **"afflicted by," "victim of," "suffers from"**: Examples of phrases that suggest victimhood.
+126. **Thoughtful framing of issue(s)**: The careful and considerate presentation of a problem or topic.
+127. **Awareness**: The state or ability to perceive, feel, or be conscious of events, objects, or sensory patterns.
+128. **Analyzing the topic from different perspectives**: Examining a subject from various viewpoints.
+129. **Promote awareness of specific experiences related to larger systemic issues**: To increase understanding of individual situations that are connected to broader, organized problems within society.
+130. **Justice**: The principle of fairness and the administration of law.
+131. **Provides opportunities to explore how we should define and live out a thoughtful vision of the future**: Offers chances to investigate and implement a well-considered plan for what the future should be like.

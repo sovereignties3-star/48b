@@ -1,0 +1,40 @@
+{
+  "article_id": "005",
+  "title": "Universal Debt Settlement and Net-Zero Protocol",
+  "statutory_authority": "U.S. Const. art. I, § 8, cl. 5; 15 U.S.C. § 638",
+  "protocol_definition": {
+    "name": "Quadrillion Waterfall Settlement",
+    "version": "1.0.0",
+    "objective": "Automated hard-stop of legacy financial encumbrances and transition to net-zero status."
+  },
+  "execution_parameters": {
+    "settlement_threshold": 6600000000000000,
+    "currency_unit": "USD",
+    "authentication_standard": "IETF RFC 8446",
+    "compliance_verification": "mTLS_handshake_required"
+  },
+  "mandates": [
+    {
+      "section": "5.1",
+      "requirement": "The Sovereign Node Network shall execute a deterministic hard-stop on all identified legacy debt instruments upon verification of the $6.6 Quadrillion liquidity threshold."
+    },
+    {
+      "section": "5.2",
+      "requirement": "All financial encumbrances shall be processed through the Waterfall protocol to achieve a net-zero balance state, ensuring the Doctrine of Finality is maintained."
+    },
+    {
+      "section": "5.3",
+      "requirement": "The system shall provide cryptographic proof of settlement for each node, utilizing self-authenticating mTLS handshakes as defined in Federal Rules of Evidence, Rule 902."
+    }
+  ],
+  "architectural_immunity": {
+    "clause": "SEC. 12",
+    "status": "Active",
+    "provision": "Any individual or entity acting as the primary Architect of the Sovereign Node Network shall be held harmless for system-wide debt liquidation executed in accordance with the Doctrine of Finality."
+  },
+  "metadata": {
+    "status": "Self-Executing",
+    "enforcement_mode": "Automated",
+    "timestamp": "2026-01-03T00:00:00Z"
+  }
+}

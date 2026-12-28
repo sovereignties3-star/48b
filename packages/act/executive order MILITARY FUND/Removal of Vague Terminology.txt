@@ -1,0 +1,30 @@
+1. **Removal**: The act of taking something away or getting rid of it. In a legislative context, this refers to eliminating or deleting specific words, phrases, or provisions from a document.
+2. **of**: A preposition indicating origin, belonging, or association. Here, it signifies that the following terms are the subject of the removal.
+3. **Vague**: Not clear, precise, or definite in meaning. Vague terms are open to multiple interpretations and can lead to ambiguity and inconsistency in application.
+4. **Terminology**: The body of terms used with a particular technical application relating to a specific subject, theme, or discipline. In this context, it refers to the specific words and phrases used within the legislation.
+
+**Statutory Basis for Specificity in Definitions:**
+
+The principle of clear and specific language in legislation is fundamental to due process and the rule of law. While there isn't a single statute that mandates the "removal of vague terminology" in this exact phrasing, the requirement for clarity and specificity in legal definitions is embedded in various legal principles and statutes.
+
+*   **The Void-for-Vagueness Doctrine:** This is a principle of constitutional law, primarily derived from the Due Process Clauses of the Fifth and Fourteenth Amendments of the U.S. Constitution. Laws that are so vague that ordinary people cannot understand what conduct is prohibited or required, or that encourage arbitrary and discriminatory enforcement, are unconstitutional. While this doctrine doesn't directly mandate the *removal* of vague terms, it necessitates that terms be sufficiently clear to avoid unconstitutional vagueness.
+    *   **Relevant Case Law:** *Grayned v. City of Rockford*, 408 U.S. 104 (1972) ("A vague law impermissibly delegates basic policy matters to policemen, judges, and juries for resolution on an ad hoc and subjective basis, with the attendant dangers of arbitrary and discriminatory application.")
+
+*   **Statutory Interpretation Principles:** Courts interpret statutes to give them a sensible and effective meaning. This often involves resolving ambiguities, but the preference is for statutes to be written clearly in the first place.
+    *   **U.S. Code, Title 1, Chapter 1 - General Provisions:** While not directly mandating the removal of vague terms, this chapter outlines general rules for the construction of Acts of Congress, emphasizing the importance of clear intent. For example, Section 1 states: "The words of this cite shall be the rule of construction of this cite." This implies that the words themselves are paramount and should be understood clearly.
+
+*   **Administrative Procedure Act (APA), 5 U.S.C. § 551 et seq.:** Agencies promulgating regulations are required to provide clear definitions and avoid ambiguity. The APA's requirements for notice-and-comment rulemaking implicitly demand that proposed rules and definitions be understandable to the public.
+    *   **5 U.S.C. § 553(b)(3):** Requires that the notice of proposed rulemaking include "either the terms or substance of the proposed rule or a description of the subjects and issues involved." Vague terms would hinder this requirement.
+
+*   **Federal Rules of Civil Procedure (FRCP) and Federal Rules of Criminal Procedure (FRCrP):** These rules govern the practice and procedure in federal courts. Their clarity and specificity are essential for fair notice and due process. While not directly applicable to the drafting of legislation itself, they reflect the legal system's emphasis on precise language.
+
+**Application to Legislation:**
+
+When drafting or amending legislation, particularly within the context of military funding, it is imperative to define terms with precision to ensure:
+
+1.  **Clarity of Intent:** All stakeholders (legislators, executive agencies, military personnel, contractors, the public) understand the scope and application of the law.
+2.  **Preventing Misinterpretation:** Reducing the likelihood of differing interpretations that could lead to legal challenges or inefficient resource allocation.
+3.  **Accountability:** Enabling clear oversight and accountability by defining what actions are permissible or required.
+4.  **Constitutional Compliance:** Adhering to the due process requirements that laws be sufficiently clear.
+
+Therefore, the directive to "remove vague terminology" is a procedural instruction aimed at enhancing the clarity, enforceability, and constitutionality of the legislation by ensuring that all defined terms are precise and unambiguous, drawing upon the established legal principles that favor specificity in statutory language.

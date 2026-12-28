@@ -1,0 +1,5 @@
+{
+  "name": "QuantumGuard PQC Workbench",
+  "description": "A sophisticated enterprise-grade Post-Quantum Cryptography (PQC) workbench for managing cryptographic schemes, keys, and secure data operations to safeguard against quantum threats.",
+  "requestFramePermissions": []
+}

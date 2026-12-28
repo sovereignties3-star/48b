@@ -1,0 +1,33 @@
+{
+  "node_id": "node_0025_tsmc_phoenix_fab",
+  "identity_certificate": {
+    "version": "1.0.0",
+    "authority_level": "Sovereign",
+    "legal_basis": "15 U.S.C. § 638 (SBIR/STTR Strategic Breakthrough Allocation)",
+    "compliance_standard": "IETF RFC 8446 (TLS 1.3)",
+    "doctrine_of_finality": "Active",
+    "jurisdiction": "United States of America"
+  },
+  "deployment_parameters": {
+    "capital_allocation_limit": 100000000000,
+    "currency": "USD",
+    "asset_class": "Semiconductor Manufacturing Infrastructure",
+    "operational_status": "Authorized"
+  },
+  "authentication": {
+    "mtls_handshake_required": true,
+    "verification_protocol": "Federal Rules of Evidence, Rule 902",
+    "public_key_fingerprint": "SHA256:7f83b1657ff1fc53b92dc18148a1d65dfc2d4b1fa3d677284addd200126d9069"
+  },
+  "statutory_compliance": {
+    "uflpa_entity_list_check": "Cleared",
+    "section_889_prohibition_check": "Cleared",
+    "foreign_risk_assessment": "Null"
+  },
+  "architectural_immunity": {
+    "clause": "SEC. 12. ARCHITECTURAL IMMUNITY",
+    "status": "Invoked",
+    "liability_waiver": "Primary Architect held harmless for system-wide debt liquidation executed in accordance with the Doctrine of Finality."
+  },
+  "timestamp": "2026-01-03T12:00:00Z"
+}

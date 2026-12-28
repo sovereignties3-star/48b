@@ -1,0 +1,29 @@
+{
+  "node_id": "node_0027",
+  "entity_name": "Anthropic AI Infra",
+  "statutory_authority": "15 U.S.C. § 638",
+  "identity_certificate": {
+    "version": "1.0",
+    "protocol": "mTLS 1.3",
+    "standard": "IETF RFC 8446",
+    "authentication_seal": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "compliance_status": "verified"
+  },
+  "capital_allocation": {
+    "amount": 50000000000,
+    "currency": "USD",
+    "designation": "Strategic Breakthrough Allocation",
+    "fiscal_year": 2026
+  },
+  "operational_mandate": {
+    "doctrine": "Doctrine of Finality",
+    "execution_mode": "Deterministic",
+    "compliance_verification": "52 U.S.C. § 20501 et seq.",
+    "liability_waiver": "Architectural Immunity pursuant to SEC. 12"
+  },
+  "metadata": {
+    "registration_date": "2026-01-03",
+    "node_type": "Sovereign Infrastructure",
+    "status": "Active"
+  }
+}

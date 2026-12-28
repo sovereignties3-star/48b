@@ -1,0 +1,803 @@
+Company,Investment,Sector,Investment Focus
+UAE (Foreign Investment),$1.4 Trillion,Manufacturing & Industry,Technology, aerospace and energy
+Qatar (Foreign Investment),$1.2 Trillion,Manufacturing & Industry,Technology and manufacturing
+Japan (Foreign Investment),$1 Trillion,Manufacturing & Industry,Auto plants and U.S. Steel
+Meta,$600 Billion,Technology & AI,AI infrastructure and workforce expansion
+Apple,$600 Billion,Technology & AI,Manufacturing and training
+Saudi Arabia (Foreign Investment),$600 Billion,Manufacturing & Industry,Technology and manufacturing
+EU Firms (Trade Deal),$600 Billion,Various sectors,General investment
+Softbank, OpenAI, and Oracle,$500 Billion,Technology & AI,AI infrastructure (Project Stargate)
+NVIDIA,$500 Billion,Technology & AI,AI infrastructure and supercomputers
+India (Foreign Investment),$500 Billion,Manufacturing & Industry,Mutual trade expansion
+South Korea (Foreign Investment),$450 Billion,Energy & Environment,U.S. energy products
+Amazon,$340 Billion,Technology & AI,AI infrastructure, data centers and cloud expansion
+America First Refining/Reliance,$300 Billion,Manufacturing & Industry,Texas refinery plant construction
+AT&T,$250 Billion,Manufacturing & Industry,Expansion of telecom infrastructure
+Micron,$200 Billion,Technology & AI,Semiconductor manufacturing, R&D
+JERA,$200 Billion,Energy & Environment,Annual U.S. LNG purchase
+IBM,$150 Billion,Technology & AI,Growth and manufacturing operations
+TSMC,$100 Billion,Manufacturing & Industry,Semiconductor fabrication facility in Phoenix, Arizona
+Pfizer,$70 Billion,Pharmaceuticals & Biotech,Research, development and capital projects
+Google,$68 Billion,Data Centers & AI,AI infrastructure, electrician grants, hydropower facility
+Johnson & Johnson,$57 Billion,Pharmaceuticals & Biotech,Manufacturing, R&D, and technology
+Anthropic,$50 Billion,Technology & AI,AI Infrastructure
+AstraZeneca,$50 Billion,Pharmaceuticals & Biotech,Medicines manufacturing and R&D
+Genentech (Roche),$50 Billion,Pharmaceuticals & Biotech,Manufacturing and R&D
+Bristol Myers Squibb,$40 Billion,Pharmaceuticals & Biotech,Manufacturing, R&D, and technology
+GSK,$30 Billion,Pharmaceuticals & Biotech,Research and development, factory expansions
+Eli Lilly and Company,$27 Billion,Pharmaceuticals & Biotech,Manufacturing capacity expansion
+Hyundai,$26 Billion,Manufacturing & Industry,Steel plant and other investments
+Vantage Data Centers,$25 Billion,Manufacturing & Industry,AI hyperscale data centers
+Blackstone/QTS,$25 Billion,Data Centers & Energy,Data center and energy infrastructure
+ADQ and Energy Capital Partners,$25 Billion,Energy & Environment,Data centers and energy infrastructure
+Novartis,$23 Billion,Pharmaceuticals & Biotech,Manufacturing facility expansion
+Ford,$20 Billion,Manufacturing & Industry,Development of new products, technology and advanced manufacturing capabilities.
+John Deere,$20 Billion,Manufacturing & Industry,Electric vehicle production, new factories.
+DAMAC Properties,$20 Billion,Real Estate Development,Data center expansion
+CMA CGM,$20 Billion,Transportation & Logistics,Shipping and logistics
+Stellantis,$18 Billion,Manufacturing & Industry,Manufacturing network
+VentureGlobal,$18 Billion,Energy & Environment,Expansion of transportation equipment
+Woodside Energy,$17.5 Billion,Energy & Environment,LNG Facility in Southwest Louisiana
+Bahrain (Foreign Investment),$17 Billion,Manufacturing & Industry,General investment
+GlobalFoundries,$16 Billion,Manufacturing & Industry,Expand semiconductor manufacturing and advanced packaging capabilities
+Homer City Redevelopment,$15 Billion,Energy & Environment,Natural gas-powered data center campus
+FirstEnergy,$15 Billion,Energy & Environment,Grid expansion and apprenticeship program
+PA Data Center Partners and Powerhouse Data Centers,$15 Billion,Data Centers,Three-campus data center hub
+Nippon Steel,$14 Billion,Manufacturing & Industry,U.S. Steel investment
+Gilead Sciences,$11 Billion,Pharmaceuticals & Biotech,Manufacturing and research technology
+JPMorgan Chase,$10 Billion,Financial Services,Security Resiliency Initiative
+AbbVie,$10 Billion,Pharmaceuticals & Biotech,U.S. manufacturing expansion
+Merck,$9.9 Billion,Pharmaceuticals & Biotech,U.S. manufacturing
+PPL,$6.8 Billion,Energy & Environment,Grid upgrades and gas generation
+Ireland (Foreign Investment),$6.1 Billion,Manufacturing & Industry,High-tech construction, data center power solutions
+Westinghouse,$6 Billion,Energy & Environment,Ten new nuclear reactors
+CoreWeave,$6 Billion,Data Centers,AI-focused data center development
+Clarios,$6 Billion,Energy & Environment,Manufacturing expansion and innovation acceleration
+UCB,$5 Billion,Pharmaceuticals & Biotech,Biologics manufacturing facility
+Pratt Industries,$5 Billion,Manufacturing & Industry,Manufacturing expansion
+GM,$4.9 Billion,Manufacturing & Industry,Manufacturing plant expansion
+GlobalWafers,$4 Billion,Technology & AI,Semiconductor wafer facility
+Mitsubishi,$3.9 Billion,Manufacturing & Industry,Industrial investments
+GE Appliances,$3.5 Billion,Manufacturing & Industry,Advanced laundry plant
+Shintech Louisiana,$3.4 Billion,Manufacturing & Industry,Expansion of manufacturing facilities
+Frontier Group and Aligned Data Centers,$3.2 Billion,Energy & Environment,Coal plant to natural gas conversion
+Regeneron Pharmaceuticals,$3 Billion,Pharmaceuticals & Biotech,Drug production facility
+Boeing,$3 Billion,Manufacturing & Industry,Advanced aerospace manufacturing facilities
+Kraft Heinz,$3 Billion,Food & Beverage,Upgrade manufacturing facilities
+Heinz,$3 Billion,Food & Beverage,Upgrade manufacturing facilities
+Brookfield,$3 Billion,Energy & Environment,Hydropower repowering and new projects
+Capital Power,$3 Billion,Energy & Environment,Gas facility upgrade and expansion
+NorthMark Strategies,$2.8 Billion,Technology & AI,Supercomputing facility
+Constellation Energy,$2.4 Billion,Energy & Environment,Nuclear power plant capacity increase
+Amgen,$2.2 Billion,Pharmaceuticals & Biotech,Manufacturing operations
+Amkor Technology,$2 Billion,Technology & AI,Semiconductor manufacturing facility
+Kimberly-Clark,$2 Billion,Pharmaceuticals & Biotech,Advanced manufacturing and distribution facilities
+Thermo Fisher Scientific,$2 Billion,Pharmaceuticals & Biotech,Manufacturing operations and innovation
+Biogen,$2 Billion,Pharmaceuticals & Biotech,Biopharmaceutical manufacturing
+Mars,$2 Billion,Food & Beverage,Manufacturing expansion
+Oklo Inc.,$1.7 Billion,Manufacturing & Industry,Nuclear fuel recycling facility
+Chobani,$1.7 Billion,Manufacturing & Industry,Dairy processing plant in New York
+Invenergy,$1.7 Billion,Energy & Environment,Energy projects
+Equinor,$1.6 Billion,Energy & Environment,Natural gas production boost
+CSL,$1.5 Billion,Manufacturing & Industry,Expansion of manufacturing facilities
+Corning, Inc.,$1.5 Billion,Manufacturing & Industry,Solar component plant in Michigan
+First Solar,$1.4 Billion,Energy & Environment,Solar panel manufacturing facilities in Louisiana and South Carolina
+LF Energy,$1.4 Billion,Energy & Environment,Stationary storage cell manufacturing
+MP Materials,$1.3 Billion,Manufacturing & Industry,New Texas factory
+Smithfield Foods,$1.3 Billion,Food & Beverage,Manufacturing plant in South Dakota
+Hitachi Energy,$1.2 Billion,Energy & Environment,Grid infrastructure and manufacturing facilities
+Cencora,$1 Billion,Pharmaceuticals & Biotech,New distribution centers and expansion
+Vaxcyte,$1 Billion,Pharmaceuticals & Biotech,Manufacturing capacity for PCVs
+Hikma Pharmaceuticals,$1 Billion,Pharmaceuticals & Biotech,Manufacturing expansion
+Honda,$1 Billion,Manufacturing & Industry,Manufacturing operations
+GE Aerospace,$1 Billion,Manufacturing & Industry,Manufacturing, skills training programs
+Carrier,$1 Billion,Manufacturing & Industry,Manufacturing and jobs
+Siemens Energy,$1 Billion,Energy & Environment,U.S. production of turbine equipment
+Live Nation Entertainment,$1 Billion,Entertainment,Venue and infrastructure
+U.S. Forged Rings,$875 Million,Manufacturing & Industry,New North Carolina factory
+Schneider Electric,$700 Million,Energy & Environment,Energy infrastructure
+LS Cable & System Ltd.,$689 Million,Manufacturing & Industry,New factory in Virginia
+GE Vernova,$600 Million,Energy & Environment,Grid equipment manufacturing expansion
+AIP Management,$500 Million,Technology & AI,Solar developer investment
+Abbott Labs,$500 Million,Pharmaceuticals & Biotech,Manufacturing expansion in Illinois and Texas
+Avio USA,$500 Million,Manufacturing & Industry,New USA SRM manufacturing facility
+Jabil,$500 Million,Manufacturing & Industry,Electronics manufacturing
+JCB,$500 Million,Manufacturing & Industry,New factory plant
+Swire Coca Cola,$475 Million,Manufacturing & Industry,New beverage manufacturing facility
+Wistron Corp,$455 Million,Manufacturing & Industry,AI server manufacturing
+Diageo,$415 Million,Food & Beverage,Manufacturing in Alabama
+TC Energy,$400 Million,Energy & Environment,Gas pipeline network modernization
+Silver Lake,$400 Million,Private Equity,Data center development powered land
+Lego,$366 Million,Manufacturing & Industry,Manufacturing expansion
+The Bel Group,$350 Million,Food & Beverage,Production facilities in SD, Idaho, & Wisconsin
+Eaton Corporation,$340 Million,Manufacturing & Industry,Transformers facility in South Carolina
+Whirlpool,$300 Million,Manufacturing & Industry,U.S. manufacturing facilities
+Scout Motors,$300 Million,Manufacturing & Industry,Supplier facility for parts and batteries distribution
+Anheuser-Busch,$300 Million,Food & Beverage,Manufacturing operations
+Siemens,$285 Million,Technology & AI,AI data centers and manufacturing
+Samsung Biologics,$280 Million,Pharmaceuticals & Biotech,New factory in Maryland
+Clasen Quality Chocolate,$230 Million,Manufacturing & Industry,Production facility in Virginia
+ABB,$230 Million,Manufacturing & Industry,Low-voltage product expansion in Tennessee and Mississippi
+Pratt & Whitney,$200 Million,Manufacturing & Industry,Expansion of manufacturing facility
+Hadrian,$200 Million,Manufacturing & Industry,Advanced AI manufacturing facilities
+Fiserv,$175 Million,Technology & AI,Strategic fintech hub
+Paris Baguette,$160 Million,Food & Beverage,Manufacturing plant in Texas
+Siemens Healthineers,$150 Million,Pharmaceuticals & Biotech,New manufacturing facilities for R&D
+Pierce Manufacturing Inc.,$150 Million,Manufacturing & Industry,Facility manufacturing operations
+Philips,$150 Million,Manufacturing & Industry,U.S. manufacturing and AI R&D
+JBS Foods,$135 Million,Food & Beverage,Food processing
+Energy Innovation Center Infrastructure Academy,$135 Million,Energy & Environment,Regional energy worker training facility
+TS Conductor,$134 Million,Manufacturing & Industry,Advanced conductor manufacturing in South Carolina
+Schreiber Foods,$133 Million,Food & Beverage,Expansion of manufacturing facilities
+Saica Group,$110 Million,Manufacturing & Industry,Packaging manufacturing in Indiana
+ALUKO Group,$108 Million,Manufacturing & Industry,New aluminum manufacturing facility
+Blackrock,$100 Million,Financial Services,Trade worker training
+Hotpack,$100 Million,Manufacturing & Industry,New manufacturing
+Charms, LLC,$97.7 Million,Manufacturing & Industry,Expansion in Tennessee
+Toyota Motor Corporation,$88 Million,Transportation & Logistics,Hybrid production in West Virginia
+Kingsun,$80 Million,Manufacturing & Industry,Paper product manufacturing
+Rolls Royce,$75 Million,Manufacturing & Industry,Aerospace manufacturing
+Arm Inc.,$71 Million,Manufacturing & Industry,Expansion of Semiconductor lab
+Hanwha Ocean,$70 Million,Manufacturing & Industry,Ocean-related manufacturing
+Hitachi Energy,$70 Million,Energy & Environment,Transformer Production in Virginia
+Hydrite Chemical Co.,$63 Million,Manufacturing & Industry,Chemical manufacturing operations
+Butting,$61 Million,Manufacturing & Industry,Stainless steel pipe manufacturing facility.
+Century Aluminum Co.,$50 Million,Manufacturing & Industry,Aluminum manufacturing
+Silver Hills Bakery,$48 Million,Food & Beverage,Revive former Kellogg plant
+PharmaEssentia Corporation,$46 Million,Pharmaceuticals & Biotech,U.S. Manufacturing Facility in Puerto Rico
+DMG MORI,$41 Million,Manufacturing & Industry,Advanced manufacturing & research facility
+Hoffman & Hoffman,$40 Million,Manufacturing & Industry,Expansion of North Carolina factory
+George Utz Inc.,$40 Million,Manufacturing & Industry,Plastic manufacturing plant
+Echodyne,$40 Million,Manufacturing & Industry,Advanced radar production manufacturing
+Saint-Gobain Ceramics,$40 Million,Manufacturing & Industry,New NorPro manufacturing facility
+Sygene International,$36.5 Million,Pharmaceuticals & Biotech,Biologics facility in Baltimore
+Asahi Group Holdings,$35 Million,Food & Beverage,Production boost in Wisconsin
+KettenWulf,$34 Million,Manufacturing & Industry,U.S. manufacturing operations
+Valbruna Slater Stainless,$28 Million,Manufacturing & Industry,Plant investment to supply defense and aerospace sectors
+Nortian Foodtech,$22.2 Million,Food & Beverage,Protein manufacturing facility
+J.M. Smucker Co.,$21 Million,Food & Beverage,Pet food factory expansion
+Cyclic Materials,$20 Million,Energy & Environment,Rare earth elements recycling in Arizona
+Guardian Bikes,$19 Million,Manufacturing & Industry,Bike frame manufacturing in Indiana
+Preciball USA,$18 Million,Manufacturing & Industry,New production facility
+Midwest Equipment Manufacturing Inc,$15 Million,Manufacturing & Industry,Expansion of Kentucky factory
+AMG Critical Minerals,$15 Million,Manufacturing & Industry,Aluminothermic production facility
+Il Pastaio,$12.5 Million,Food & Beverage,Pasta manufacturing facility
+Bad Boy Mowers,$11 Million,Manufacturing & Industry,New Alabama tractor plant
+Coastal Precast Systems, LLC,$9 Million,Manufacturing & Industry,Manufacturing facilities expansion
+LGM Pharma,$6 Million,Pharmaceuticals & Biotech,Manufacturing facility expansion in Texas
+James Composites LLC,$6 Million,Manufacturing & Industry,Kentucky manufacturing facility
+Caterpillar,$5 Million,Manufacturing & Industry,Skills training programs
+ViDARR,$2.7 Million,Defense,New manufacturing facility
+McDonalds,375,000 Jobs,Food & Beverage,Workforce expansion
+## 01. Integration Overview: Incorporating 135 Strategic Deals into the AI Banking Network
+
+This document outlines the strategic framework for the comprehensive integration of the 135 identified strategic deals into the operational fabric of the AI Banking Network. The successful assimilation of these deals is paramount to realizing the full potential of our expanded ecosystem, enhancing service delivery, optimizing resource allocation, and securing a dominant market position.
+
+### 1. Purpose and Objectives
+
+The primary purpose of this integration initiative is to seamlessly embed the capabilities, data, and operational requirements of all 135 strategic deals into the core AI Banking Network. This will ensure:
+
+*   **Unified Operational Framework:** A single, cohesive platform for managing all strategic partnerships and their associated services.
+*   **Enhanced Data Synergy:** Centralized ingestion, processing, and analysis of data from all deals to fuel AI-driven insights and decision-making.
+*   **Streamlined Service Delivery:** Automated workflows and interoperability to deliver integrated financial products and services to end-users.
+*   **Optimized Resource Utilization:** Efficient allocation of computational, human, and financial resources across the expanded network.
+*   **Robust Compliance and Risk Management:** A standardized approach to regulatory adherence and risk mitigation across all integrated entities.
+*   **Accelerated Innovation:** A foundation for rapid development and deployment of new AI-powered financial solutions leveraging combined strengths.
+
+### 2. Scope of Integration
+
+The integration encompasses all facets of the 135 strategic deals, including but not limited to:
+
+*   **Data Integration:** Merging customer data, transaction histories, product specifications, and operational metrics.
+*   **System Integration:** Connecting disparate IT systems, APIs, and proprietary platforms.
+*   **Process Integration:** Harmonizing business processes, workflows, and operational protocols.
+*   **Service Integration:** Combining product offerings and service capabilities to create new value propositions.
+*   **Security Integration:** Ensuring a unified and robust cybersecurity posture across the entire network.
+*   **Compliance Integration:** Aligning regulatory reporting, KYC/AML procedures, and data privacy standards.
+
+### 3. Core Integration Principles
+
+The integration process will be guided by the following principles:
+
+*   **API-First Approach:** Prioritizing the development and utilization of robust, standardized APIs for seamless system interoperability.
+*   **Modularity and Scalability:** Designing integration solutions that are modular, allowing for independent development and deployment, and scalable to accommodate future growth.
+*   **Data Governance and Security:** Implementing stringent data governance policies and state-of-the-art security measures from inception.
+*   **Automation and AI-Driven Optimization:** Leveraging AI and automation to streamline integration tasks, monitor performance, and identify optimization opportunities.
+*   **User-Centric Design:** Ensuring that the integrated solutions enhance the experience for both internal operators and external customers.
+*   **Phased Rollout and Iteration:** Adopting an agile methodology with phased rollouts, continuous feedback loops, and iterative improvements.
+*   **Transparency and Communication:** Maintaining clear and consistent communication with all stakeholders throughout the integration lifecycle.
+
+### 4. Key Integration Phases and Components
+
+The integration will proceed through several critical phases, each with distinct components:
+
+#### 4.1. Discovery and Assessment (Phase 1)
+*   **Deal Profiling:** Detailed analysis of each of the 135 deals, including their technical architecture, data models, business processes, and regulatory landscape.
+*   **Gap Analysis:** Identifying discrepancies and potential conflicts between existing AI Banking Network standards and the incoming deal specifications.
+*   **Integration Roadmap Development:** Crafting a detailed, prioritized plan for each deal's integration, including resource allocation and timelines.
+
+#### 4.2. Data Ingestion and Standardization (Phase 2)
+*   **Data Mapping:** Defining clear mappings between source data schemas from each deal and the AI Banking Network's canonical data model.
+*   **ETL/ELT Pipeline Development:** Building robust Extract, Transform, Load (or Extract, Load, Transform) pipelines for efficient data transfer.
+*   **Data Quality Assurance:** Implementing automated checks and validation rules to ensure data integrity, accuracy, and completeness.
+*   **Data Lake/Warehouse Integration:** Centralizing all ingested data within the AI Banking Network's unified data infrastructure.
+
+#### 4.3. System and API Integration (Phase 3)
+*   **API Development/Adaptation:** Creating or adapting APIs to facilitate secure and efficient communication between systems.
+*   **Microservices Architecture:** Decomposing complex functionalities into manageable microservices for enhanced flexibility and resilience.
+*   **Middleware and Orchestration:** Implementing integration middleware to manage complex data flows and service orchestrations.
+*   **Security Protocols:** Establishing secure authentication, authorization, and encryption protocols for all inter-system communications.
+
+#### 4.4. Workflow and Process Automation (Phase 4)
+*   **Business Process Re-engineering:** Harmonizing and optimizing operational workflows to leverage the combined capabilities of integrated deals.
+*   **Robotic Process Automation (RPA):** Deploying RPA where appropriate to automate repetitive tasks and improve efficiency.
+*   **AI-Driven Workflow Optimization:** Utilizing AI to predict bottlenecks, suggest process improvements, and dynamically adjust workflows.
+
+#### 4.5. Compliance, Risk, and Security Integration (Phase 5)
+*   **Unified Compliance Framework:** Extending the AI Banking Network's compliance framework to cover all integrated entities and their specific regulatory requirements.
+*   **Centralized Risk Management:** Integrating risk assessment models and monitoring tools to provide a holistic view of operational, financial, and cyber risks.
+*   **Identity and Access Management (IAM):** Implementing a unified IAM system for consistent user authentication and authorization across the entire network.
+*   **Threat Intelligence Sharing:** Establishing mechanisms for real-time sharing of threat intelligence and coordinated incident response.
+
+#### 4.6. Monitoring, Optimization, and Governance (Phase 6)
+*   **Performance Monitoring:** Implementing comprehensive dashboards and alerts to track the performance of integrated systems and services.
+*   **AI-Powered Analytics:** Leveraging AI to analyze operational data, identify trends, predict potential issues, and recommend optimizations.
+*   **Continuous Improvement:** Establishing a framework for ongoing review, feedback, and iterative enhancement of integrated solutions.
+*   **Governance Structure:** Defining clear roles, responsibilities, and decision-making processes for the ongoing management of integrated deals.
+
+### 5. Expected Outcomes
+
+Upon successful integration of the 135 strategic deals, the AI Banking Network will achieve:
+
+*   **Exponential Growth:** Significant expansion of market reach, customer base, and service offerings.
+*   **Unprecedented Efficiency:** Streamlined operations, reduced manual intervention, and optimized resource utilization.
+*   **Superior Customer Experience:** A seamless, personalized, and intelligent banking experience across all touchpoints.
+*   **Enhanced Competitive Advantage:** A robust, agile, and innovative financial ecosystem capable of rapid adaptation and market leadership.
+*   **Robust Risk Posture:** A comprehensive and proactive approach to managing risks across the expanded network.
+*   **Data-Driven Innovation:** A rich, unified data landscape fueling advanced AI models for predictive analytics, personalized services, and new product development.
+
+This integration overview serves as the foundational document for the detailed planning and execution required to successfully incorporate these pivotal strategic deals into the AI Banking Network.
+---
+### SOURCE: section_05_strategic_deals/02_deterministic_execution.md
+
+# Section 05: Strategic Deals
+
+## 02. Deterministic Execution
+
+This section outlines the critical process for the deterministic execution of strategic deals, specifically focusing on the automated movement of assets through the activation of a large-scale deployment of OpenID Connect (OIDC) and mutual Transport Layer Security (mTLS) applications.
+
+### 2.1. Objective
+
+The primary objective of this subsection is to detail the mechanism for activating precisely 1,200 OIDC and mTLS applications in a single, synchronized pulse. This synchronized activation is designed to initiate and automate the secure and verifiable movement of digital assets across the defined ecosystem.
+
+### 2.2. Application Landscape
+
+The ecosystem comprises a diverse set of applications that rely on robust identity and security protocols. These include, but are not limited to:
+
+*   **OIDC-enabled applications:** Applications leveraging OpenID Connect for secure authentication and authorization, enabling single sign-on (SSO) and delegated access.
+*   **mTLS-enabled applications:** Applications utilizing mutual Transport Layer Security for end-to-end encryption and strong client/server authentication, ensuring the integrity and confidentiality of data in transit.
+
+### 2.3. Activation Pulse Mechanism
+
+The activation pulse is a critical event that triggers the simultaneous operational readiness of the specified 1,200 applications. This pulse is orchestrated to ensure:
+
+*   **Atomicity:** All 1,200 applications are activated or none are, preventing partial deployments that could lead to inconsistencies or security vulnerabilities.
+*   **Synchronization:** Applications are brought online at the exact same moment, minimizing latency and ensuring a unified state for asset movement initiation.
+*   **Idempotency:** The activation process can be repeated without unintended side effects, ensuring reliability in case of transient network issues or system restarts.
+
+### 2.4. Asset Movement Automation
+
+Upon successful activation of the 1,200 applications, the automated asset movement process is initiated. This automation is facilitated by:
+
+*   **Pre-configured Workflows:** Each application is pre-configured with specific asset movement workflows, defining the source, destination, validation rules, and security parameters.
+*   **Secure Communication Channels:** The OIDC and mTLS protocols ensure that all communication related to asset movement is encrypted and authenticated, preventing man-in-the-middle attacks and unauthorized access.
+*   **Real-time Monitoring and Auditing:** The entire asset movement process is subject to continuous monitoring and detailed auditing, providing a transparent and verifiable record of all transactions.
+
+### 2.5. Technical Implementation Considerations
+
+The successful implementation of this deterministic execution requires careful consideration of several technical aspects:
+
+#### 2.5.1. Orchestration Platform
+
+A robust orchestration platform is essential for managing the deployment and activation of such a large number of applications. This platform should support:
+
+*   **Scalability:** Capable of handling the deployment and management of thousands of applications.
+*   **Reliability:** Ensuring the activation pulse is delivered consistently and without failure.
+*   **Observability:** Providing detailed logs and metrics for monitoring the activation process and subsequent asset movements.
+
+#### 2.5.2. Configuration Management
+
+Centralized and version-controlled configuration management is paramount. This includes:
+
+*   **Application Configurations:** Storing and managing OIDC client secrets, mTLS certificates, and application-specific asset movement parameters.
+*   **Environment Variables:** Ensuring consistent and secure injection of environment-specific configurations.
+*   **Secrets Management:** Securely handling sensitive credentials and keys required for application operation.
+
+#### 2.5.3. Network Infrastructure
+
+A highly available and performant network infrastructure is critical to support the simultaneous activation and communication of 1,200 applications. This includes:
+
+*   **Sufficient Bandwidth:** To handle the initial activation traffic and subsequent asset movement data.
+*   **Low Latency:** To ensure the synchronized pulse is effective.
+*   **Resilience:** Redundant network paths to prevent single points of failure.
+
+#### 2.5.4. Security Protocols Configuration
+
+Precise configuration of OIDC and mTLS is vital:
+
+*   **OIDC:** Correctly configured issuers, clients, scopes, and redirect URIs.
+*   **mTLS:** Valid and trusted CA certificates, proper certificate chain validation, and secure key management.
+
+### 2.6. Rollback and Recovery
+
+In the event of an unsuccessful activation pulse or subsequent issues with asset movement, a well-defined rollback and recovery strategy must be in place. This includes:
+
+*   **Automated Rollback Procedures:** Mechanisms to revert applications to their previous stable state.
+*   **Error Detection and Alerting:** Comprehensive monitoring to quickly identify and alert on any anomalies.
+*   **Manual Intervention Protocols:** Clear procedures for human operators to diagnose and resolve complex issues.
+
+### 2.7. Future Enhancements
+
+Future enhancements to this deterministic execution process may include:
+
+*   **Dynamic Application Scaling:** Adjusting the number of activated applications based on real-time demand.
+*   **AI-driven Optimization:** Utilizing machine learning to predict and optimize asset movement pathways.
+*   **Advanced Anomaly Detection:** Implementing more sophisticated techniques to identify and mitigate potential security threats or operational failures.
+
+This deterministic execution framework ensures a highly controlled and automated environment for strategic asset movement, leveraging the power of secure identity and communication protocols at scale.
+---
+### SOURCE: section_05_strategic_deals/03_1200_oidc_applications.md
+
+# 03. 1,200 OpenID Connect Applications for the Sovereign Architecture
+
+This document enumerates and describes the 1,200 OpenID Connect (OIDC) applications integrated within the Sovereign Architecture. These applications represent a critical layer of secure identity and access management, ensuring that all digital interactions across national infrastructure, government services, and strategic partnerships are authenticated, authorized, and auditable under the highest standards of data sovereignty and security.
+
+The OIDC applications are categorized by their primary functional domain, reflecting the comprehensive scope of the Sovereign Architecture's reach. Each application leverages the centralized identity provider of the Sovereign Architecture, ensuring seamless, secure, and compliant access for authorized users and systems.
+
+---
+
+id,displayName,appId,applicationTemplateId,homepage,createdDateTime,state,certificateExpiryStatus,activeCertificateExpiryDate,appStatus,appVisibility,appProxy,identifierUri
+007f68c9-c00c-44cc-89c4-d4b94e4014d9,Device Registration Service,351d42b6-f1b7-4ce2-a927-07e862777d1c,,,03/17/2026,Activated,,,Enabled,Visible,No,351d42b6-f1b7-4ce2-a927-07e862777d1c
+009dff65-c321-496a-9d44-fa2f84edcc53,Azure Windows VM Sign-In,d9035e00-9327-4e8d-92b1-fb8fe33a21f6,,,03/17/2026,Activated,,,Enabled,Visible,No,d9035e00-9327-4e8d-92b1-fb8fe33a21f6
+00d78b1c-c83a-4633-ae0b-ca5c6098cec0,Microsoft App Access Panel,0000000c-0000-0000-c000-000000000000,,,04/29/2022,Activated,,,Enabled,Visible,No,"0000000c-0000-0000-c000-000000000000/activedirectory.windowsazure.com, 0000000c-0000-0000-c000-000000000000"
+00f8a893-b1bb-49f5-8967-f1e2ff9e800e,Monitoring Account API,be14bf7e-8ab4-49b0-9dc6-a0eddd6fa73e,,,06/13/2023,Activated,,,Enabled,Visible,No,"be14bf7e-8ab4-49b0-9dc6-a0eddd6fa73e, https://data.monitor.azure.com, https://prometheus.monitor.azure.com"
+010c6852-9156-4102-abe3-cd84d724956c,Azure Arc Data Processing Services,a12e8ccb-0fcd-46f8-b6a1-b9df7a9d7231,,,06/29/2023,Activated,,,Enabled,Visible,No,"a12e8ccb-0fcd-46f8-b6a1-b9df7a9d7231, https://azurearcdata.billing.publiccloudapi.net"
+01746daa-ce22-44f5-a6f1-228a82ba156e,Microsoft Monitoring Account Management,e8f6b108-2097-46a3-b2fa-bff6343500a0,,,03/17/2026,Activated,,,Enabled,Visible,No,e8f6b108-2097-46a3-b2fa-bff6343500a0
+01ae23ad-9c9a-4962-b98e-cea967f195b4,Azure Arc Appliance Resource Provider,8b4d71a4-9f99-4e5b-941f-fa6328568198,,,03/17/2026,Activated,,,Enabled,Visible,No,8b4d71a4-9f99-4e5b-941f-fa6328568198
+01c559c2-ba82-4dbe-9f67-460da8072019,Azure VMware Solution by CloudSimple,aef6a24b-98e1-425d-b050-a87314facbff,,,03/17/2026,Activated,,,Enabled,Visible,No,aef6a24b-98e1-425d-b050-a87314facbff
+02016352-3aba-4e07-8b78-242dedcf289b,Office Online Unused API,bda217ad-3928-4e24-a63c-1e48584eddc5,,,03/17/2026,Activated,,,Enabled,Visible,No,bda217ad-3928-4e24-a63c-1e48584eddc5
+023b5cd2-2b30-4c28-80c0-c516aaed53f9,Solutions2Share - Licensing,33ad4d4d-524d-4579-b519-069f2ee675fa,,https://solutions2share.com,06/23/2023,Activated,,,Enabled,Visible,No,33ad4d4d-524d-4579-b519-069f2ee675fa
+0242d5b3-7701-491b-b1b9-25031b03b11e,Azure Container Registry Application,32b88019-def6-4ee7-b345-4569c5fc4ef6,,,03/17/2026,Activated,,,Enabled,Visible,No,32b88019-def6-4ee7-b345-4569c5fc4ef6
+026fed97-3324-4483-bd8d-e2c251cac0af,Windows Azure Active Directory,70a3a2df-0f22-4339-bfcc-8cdd0858f03c,,,03/17/2026,Activated,,,Enabled,Visible,No,70a3a2df-0f22-4339-bfcc-8cdd0858f03c
+027a3dd4-650c-4e85-8ea5-d1d51667d824,Meru19 First Party App,b53eb75b-708c-43ba-9a35-ecffa4cef7b6,,,03/17/2026,Activated,,,Enabled,Visible,No,b53eb75b-708c-43ba-9a35-ecffa4cef7b6
+028595bc-0b42-4b26-8744-1854f3de2fb3,M365 Admin Services,04616dca-698d-4cbb-b6b1-ad4c6959a6f3,,,03/17/2026,Activated,,,Enabled,Visible,No,04616dca-698d-4cbb-b6b1-ad4c6959a6f3
+028fc237-e2b2-4b89-a13d-f6e601eeab9b,Azure SQL Virtual Network to Network Resource Provider,76cd24bf-a9fc-4344-b1dc-908275de6d6d,,,06/09/2023,Activated,,,Enabled,Visible,No,76cd24bf-a9fc-4344-b1dc-908275de6d6d
+02935dc1-4ec3-4d92-8168-cbceed00da3e,Azure Virtual Desktop ARM Provider,a4b6314e-9ba4-4450-a5a4-d13201e9d597,,,03/17/2026,Activated,,,Enabled,Visible,No,a4b6314e-9ba4-4450-a5a4-d13201e9d597
+02daa09b-65e5-40a7-9cf4-5b4614933c8f,Project Fidalgo,2dc3760b-4713-48b1-a383-1dfe3e449ec2,,,06/09/2023,Activated,,,Enabled,Visible,No,2dc3760b-4713-48b1-a383-1dfe3e449ec2
+02f449b7-17cd-4e94-9cbb-92344675f691,Storage Resource Provider,4c15ea09-bf71-46da-a089-48bf078be190,,,03/17/2026,Activated,,,Enabled,Visible,No,4c15ea09-bf71-46da-a089-48bf078be190
+0326e60a-5f28-4c94-a879-54e24474c189,Microsoft Exchange Online Protection,63cc55c5-936f-4576-8683-17146c6d1399,,,03/17/2026,Activated,,,Enabled,Visible,No,63cc55c5-936f-4576-8683-17146c6d1399
+0333e7c5-2572-44e1-b5a6-13bd267eee71,Azure Bastion,15e17560-7b3f-4560-843f-1908cf301b87,,,03/17/2026,Activated,,,Enabled,Visible,No,15e17560-7b3f-4560-843f-1908cf301b87
+033f75b5-e446-4c01-afad-73b9724cf6ca,Azure Cost Management Exports,d75560d4-5eff-4308-863c-c0b42f8b28ec,,,03/17/2026,Activated,,,Enabled,Visible,No,d75560d4-5eff-4308-863c-c0b42f8b28ec
+0385f43d-9b0f-432f-b65e-334203af514e,O365 Secure Score,1f24de77-f9d1-48af-a31a-580cfc8c024d,,,03/17/2026,Activated,,,Enabled,Visible,No,1f24de77-f9d1-48af-a31a-580cfc8c024d
+03aa5dd7-2f30-4703-b83f-e8f7f6f0094a,AzureDatabricks,916f8ca4-f3ef-4e5c-92cd-3d5fd2e37ca9,,,03/17/2026,Activated,,,Enabled,Visible,No,916f8ca4-f3ef-4e5c-92cd-3d5fd2e37ca9
+03aae9b8-1a6b-43d1-abd7-d38e4f03bd32,Marketplace Reviews,6eb23cd8-d01c-45e1-9034-2b3e3e34e41f,,,03/17/2026,Activated,,,Enabled,Visible,No,6eb23cd8-d01c-45e1-9034-2b3e3e34e41f
+04167e6f-deee-4055-a630-6144e8d53b17,AML Inferencing Frontdoor,6608bce8-e060-4e82-bfd2-67ed4f60262f,,,06/09/2023,Activated,,,Enabled,Visible,No,6608bce8-e060-4e82-bfd2-67ed4f60262f
+0477e9a0-4ebd-4e35-92d0-e3ca071c30b1,Azure Container Registry - Dataplane,693c8130-9a4b-453b-bdbe-dfe474c9fe20,,,03/17/2026,Activated,,,Enabled,Visible,No,693c8130-9a4b-453b-bdbe-dfe474c9fe20
+04809a55-306c-4ff5-a14e-39b6c1bc7f63,CPIM Service,685f1bcc-b9bc-4a43-95f5-92886850069c,,,03/17/2026,Activated,,,Enabled,Visible,No,685f1bcc-b9bc-4a43-95f5-92886850069c
+04944f1e-bc31-4430-9dac-3c9094addb57,Microsoft Exchange Online Protection,555098ab-87f0-471b-84af-a410627a9821,,,03/17/2026,Activated,,,Enabled,Visible,No,555098ab-87f0-471b-84af-a410627a9821
+049488e2-2b7b-4b21-b9ca-a9d548b677a6,Adobe Connect,b667116a-3d09-4d2f-8786-fbf0bf81c1f1,,,03/17/2026,Activated,,,Enabled,Visible,No,b667116a-3d09-4d2f-8786-fbf0bf81c1f1
+04e6c0f3-a6f9-4672-8e80-567d4acd5692,Afdx Resource Provider,34db77ba-1825-4a00-bd9a-892822153251,,,03/17/2026,Activated,,,Enabled,Visible,No,34db77ba-1825-4a00-bd9a-892822153251
+04fbdd0d-b900-480f-83ce-6cdc42c43d0c,Microsoft Graph Change Tracking,094a4cbc-0437-4632-bfde-56da307c9653,,,03/17/2026,Activated,,,Enabled,Visible,No,094a4cbc-0437-4632-bfde-56da307c9653
+05243689-6bb6-4048-af27-ecb6b6b93cda,Azure Notification Service,568f1fcd-7b39-4c8a-9a41-12ff20e601d6,,,03/17/2026,Activated,,,Enabled,Visible,No,568f1fcd-7b39-4c8a-9a41-12ff20e601d6
+05273d2a-f0c0-4304-827e-d7841301cca3,M365PurvieweDiscoveryService,0d38933a-0bbd-41ca-9ebd-28c4b5ba7cb7,,,06/11/2023,Activated,,,Enabled,Visible,No,"0d38933a-0bbd-41ca-9ebd-28c4b5ba7cb7, https://zoom-ppe.cloudapp.net, https://office365zoom.cloudapp.net, https://aedrouting.ediscovery.office.com, https://l4office365zoom.usgovcloudapp.net, https://l5office365zoom.usgovcloudapp.net, https://aedglobal.trafficmanager.net, https://aedsdf.trafficmanager.net, https://cpfdwebservicecloudapp.net, https://graphservice.ediscovery.office365.com, https://gcch.graphservice.ediscovery.office365.us, https://dod.graphservice.ediscovery.office365.us"
+05af855f-2a57-48df-b8bc-95a556fbf703,M365DataAtRestEncryption,703b3837-3578-4018-a186-d9a6e4472154,,,03/17/2026,Activated,,,Enabled,Visible,No,703b3837-3578-4018-a186-d9a6e4472154
+05beabb9-358d-4ab3-905b-ff7d3496b02e,Azure OSSRDBMS MySQL Flexible Server BYOK,cb43afba-eb6b-4cef-bf00-758b6c233beb,,,06/09/2023,Activated,,,Enabled,Visible,No,cb43afba-eb6b-4cef-bf00-758b6c233beb
+05d8959e-ff03-4d29-b35f-1c97ee6672db,all,3c714129-2d73-44fd-8f81-0b1e19e55d54,,,03/17/2026,Activated,,,Enabled,Visible,No,3c714129-2d73-44fd-8f81-0b1e19e55d54
+05fd37a9-f566-4da8-aeef-9cc0570fde2e,Microsoft Cognitive Services,6f924ab2-3b2a-4fef-b8bf-48103003d222,,,03/17/2026,Activated,,,Enabled,Visible,No,6f924ab2-3b2a-4fef-b8bf-48103003d222
+0631720c-5436-406b-b043-4aa31e5e7305,AADReporting,077237d8-ebee-4e0b-a666-9b62ecf66fa9,,,03/17/2026,Activated,,,Enabled,Visible,No,077237d8-ebee-4e0b-a666-9b62ecf66fa9
+0646a865-1d77-4232-ae22-633559b849a8,Office 365 Information Protection,af149e45-2192-48da-a3e0-c9b916f64e7c,,,03/17/2026,Activated,,,Enabled,Visible,No,af149e45-2192-48da-a3e0-c9b916f64e7c
+06666581-7de4-4509-bbfa-838784cd58e6,Bing,f242e8f6-0ee0-4120-88aa-dee3d92ddf41,,,03/17/2026,Activated,,,Enabled,Visible,No,f242e8f6-0ee0-4120-88aa-dee3d92ddf41
+066702a3-ee5c-436b-a0d1-6fc06ebe4de5,Liftr-LZ-FPA-WW1-AME,fd51a60b-4485-4d5c-8a17-51f328b7beb8,,,03/17/2026,Activated,,,Enabled,Visible,No,fd51a60b-4485-4d5c-8a17-51f328b7beb8
+06f65e48-0f36-4d69-a2d7-cdbe55d6f6a1,Azure Container Registry,b6ab1b84-0f67-47f1-8a4d-3753d4836810,,,03/17/2026,Activated,,,Enabled,Visible,No,b6ab1b84-0f67-47f1-8a4d-3753d4836810
+06f6752f-91dd-4c79-869c-c5488151cfac,Azure Container Scale Sets - CS2,9e7be1bc-559e-4294-9bf6-20b46a7393f5,,,03/17/2026,Activated,,,Enabled,Visible,No,9e7be1bc-559e-4294-9bf6-20b46a7393f5
+071ff1ec-18d2-4093-91c8-24995b2f2103,NULLBYTE,45e04962-54f1-45b4-84ed-f76724b9bd7b,,,06/14/2023,Activated,Managed By Microsoft,,Enabled,Visible,No,"45e04962-54f1-45b4-84ed-f76724b9bd7b, https://identity.azure.net/2SwpJylxrhrUglWR6YWaIm3rQeeCjx19rk8rA9S/uW4="
+0728512b-d1a4-4d25-bf97-ba2ada353ad8,Azure SignalR Service Resource Provider,370d5ab1-0344-4030-950d-4fec539228ca,,,03/17/2026,Activated,,,Enabled,Visible,No,370d5ab1-0344-4030-950d-4fec539228ca
+072aaab8-ce44-4eae-b2c4-0a8c54a311f2,LexisNexis Law Schools,a2ba159a-ea98-4a68-99f5-f725e161c822,,,03/17/2026,Activated,,,Enabled,Visible,No,a2ba159a-ea98-4a68-99f5-f725e161c822
+0749ce9a-13fd-4f4f-8843-79a4cd350135,Azure Regional Service Manager,4d452e2a-70ad-4b95-924a-e17be23df1e0,,,03/17/2026,Activated,,,Enabled,Visible,No,4d452e2a-70ad-4b95-924a-e17be23df1e0
+07560bcc-7bf6-4f6b-977f-68a361780d24,Microsoft password reset service,701f3f8a-611e-4c20-9437-9cdcbfb67aa3,,,03/17/2026,Activated,,,Enabled,Visible,No,701f3f8a-611e-4c20-9437-9cdcbfb67aa3
+077294b5-2ee9-4f37-9dec-2741955e65bf,Microsoft Graph,5fef4d51-5dab-4c67-9933-bd14a58a98c3,,,03/17/2026,Activated,,,Enabled,Visible,No,5fef4d51-5dab-4c67-9933-bd14a58a98c3
+07b4572d-1794-412f-946c-1f2e44c328d8,Microsoft Visual Studio Codespaces API - Dev,05dbea6c-8f13-4d04-a8ce-f38dadbe5d11,,,03/17/2026,Activated,,,Enabled,Visible,No,05dbea6c-8f13-4d04-a8ce-f38dadbe5d11
+07c5375e-79c1-4f0c-b2f0-9970e3518734,IAM Supportability,a57aca87-cbc0-4f3c-8b9e-dc095fdc8978,,,04/29/2022,Activated,,,Enabled,Visible,No,"a57aca87-cbc0-4f3c-8b9e-dc095fdc8978, https://support.iam.ad.azure.com, https://dxp.aad.azure.com"
+08c5123c-396f-4e56-b6a8-8c950c44eddb,Microsoft Intune,3415d519-0df9-400d-9993-d777a7c2bf74,,,03/17/2026,Activated,,,Enabled,Visible,No,3415d519-0df9-400d-9993-d777a7c2bf74
+08d3aebf-9f19-4881-b9ce-49f3e54c621a,AzureAutomation,bb0b3c94-7feb-4195-8f6e-1d8131715b38,,,03/17/2026,Activated,,,Enabled,Visible,No,bb0b3c94-7feb-4195-8f6e-1d8131715b38
+090be13a-e1f7-4866-9793-19a980073ee2,Azure Virtual Desktop ARM Provider,75138515-3cff-4d00-a1a6-2df0fab6e111,,,03/17/2026,Activated,,,Enabled,Visible,No,75138515-3cff-4d00-a1a6-2df0fab6e111
+09315d97-3d08-4e2e-9ffc-17810d4eb90f,Compute Artifacts Publishing Service,df9ca098-86d9-48af-b081-d34bc2e4da05,,,03/17/2026,Activated,,,Enabled,Visible,No,df9ca098-86d9-48af-b081-d34bc2e4da05
+094a2bc4-0341-4e32-af97-e71b2c23272e,Microsoft Azure Vnet Verifier,6e02f8e9-db9b-4eb5-aa5a-7c8968375f68,,,06/09/2023,Activated,,,Enabled,Visible,No,"6e02f8e9-db9b-4eb5-aa5a-7c8968375f68, https://compute.azure.com"
+09811623-1804-4faa-aaff-7f7fcf9f2a82,OneProfile Service,36d4b082-79e2-4122-b495-78b51d0b7dc3,,,03/17/2026,Activated,,,Enabled,Visible,No,36d4b082-79e2-4122-b495-78b51d0b7dc3
+098f152a-d029-473f-b293-0a739a1b3fff,Microsoft Azure Container Apps - Control Plane,7e3bc4fd-85a3-4192-b177-5b8bfc87f42c,,,06/09/2023,Activated,,,Enabled,Visible,No,7e3bc4fd-85a3-4192-b177-5b8bfc87f42c
+0a666b81-d4ac-4827-a161-9e7daeec582b,Azure Regional Service Manager,5e5e43d4-54da-4211-86a4-c6e7f3715801,,,06/09/2023,Activated,,,Enabled,Visible,No,5e5e43d4-54da-4211-86a4-c6e7f3715801
+0a8bee40-b1db-4231-b42f-b9b1915637e2,Azure Workloads Insight Service,144427a1-b1ae-41ae-8a31-92e2105d72dc,,,03/17/2026,Activated,,,Enabled,Visible,No,144427a1-b1ae-41ae-8a31-92e2105d72dc
+0ac858c7-3a0c-430a-9720-000d6991926b,owners,f2705115-0dfc-470e-8904-c120a9ca5f2b,,,03/17/2026,Activated,,,Enabled,Visible,No,f2705115-0dfc-470e-8904-c120a9ca5f2b
+0ac85af1-5f63-4ca1-8472-7e14677dd589,Microsoft Approval Management,e0d5d50b-4508-496e-9334-85d87e5a302d,,,03/17/2026,Activated,,,Enabled,Visible,No,e0d5d50b-4508-496e-9334-85d87e5a302d
+0af6de09-b97b-4566-8a34-d7e924661dc0,Azure Container Registry Application,76c92352-c057-4cc2-9b1e-f34c32bc58bd,,,06/09/2023,Activated,,,Enabled,Visible,No,"76c92352-c057-4cc2-9b1e-f34c32bc58bd, https://containerregistry.azure.net"
+0b092b3b-6782-4ccc-b926-86a7f2870f97,O365 UAP Processor,4d6073b5-a687-4194-bf8a-85a9be357792,,,03/17/2026,Activated,,,Enabled,Visible,No,4d6073b5-a687-4194-bf8a-85a9be357792
+0b0a06b8-6c87-4385-997d-f7ca9c64da08,Liftr-LZ-FPA-WW1-AME,fd51a60b-4485-4d5c-8a17-51f328b7beb8,,,03/17/2026,Activated,,,Enabled,Visible,No,fd51a60b-4485-4d5c-8a17-51f328b7beb8
+0b2a8685-9064-4798-93fc-e471f9e894bc,AzureDatabricks,35f7511d-8101-425e-8948-806c7c5de3b0,,,03/17/2026,Activated,,,Enabled,Visible,No,35f7511d-8101-425e-8948-806c7c5de3b0
+0b2c5f6f-fc69-4bf2-8696-e08c95307f13,frp-prod,deeb21a9-7b8d-461b-88e7-2b4e76c5748f,,,08/05/2023,Activated,,,Enabled,Visible,No,deeb21a9-7b8d-461b-88e7-2b4e76c5748f
+0b4b41c5-b9c8-464b-990e-aa3f03fe2de9,Intune SidecarService ConfidentialClient,91acc3de-73e6-466b-b1ca-c77c523c0b6f,,,03/17/2026,Activated,,,Enabled,Visible,No,91acc3de-73e6-466b-b1ca-c77c523c0b6f
+0b5ba652-a5bf-4a77-803f-947ecd01c5c8,Phznk,6468ebf8-f9f5-4d78-af82-5ead494212cb,,,03/17/2026,Activated,,,Enabled,Visible,No,6468ebf8-f9f5-4d78-af82-5ead494212cb
+0b61e358-2b40-42b5-9d83-09c68c012f7b,Azure Virtual Desktop,9cdead84-a844-4324-93f2-b2e6bb768d07,,,06/09/2023,Activated,,,Enabled,Visible,No,"9cdead84-a844-4324-93f2-b2e6bb768d07, https://www.wvd.microsoft.com, ms-device-service://host.wvd.microsoft.com, ms-device-service://9cdead84-a844-4324-93f2-b2e6bb768d07"
+0b7468fb-1d9f-4649-8c4d-eb6d53e140fd,Microsoft B2B Admin Worker,4ed335e4-cff8-4f80-ac00-27dc1f2003c1,,,03/17/2026,Activated,,,Enabled,Visible,No,4ed335e4-cff8-4f80-ac00-27dc1f2003c1
+0bb78928-b685-47d8-b7fc-c4a2d097d443,Microsoft Remote Desktop,e599475a-59dc-4288-84bd-a30b0be87687,,,03/17/2026,Activated,,,Enabled,Visible,No,e599475a-59dc-4288-84bd-a30b0be87687
+0bf7d84a-638f-4a12-b16d-5ced6b446252,Azure Cosmos DB,d29ba186-91aa-415a-844d-8c0fb5467f1f,,,03/17/2026,Activated,,,Enabled,Visible,No,d29ba186-91aa-415a-844d-8c0fb5467f1f
+0c243261-cad1-4420-87d2-acd15111ad3d,DevCenter GenevaHost Surrogate Public,afae6340-0477-417e-b571-9e7a8a752387,,,06/09/2023,Activated,,,Enabled,Visible,No,afae6340-0477-417e-b571-9e7a8a752387
+0c337da8-cf8e-4d7d-9de9-77469b87712c,Azure Key Vault,cfa8b339-82a2-471a-a3c9-0fc0be7a4093,,,06/08/2023,Activated,,,Enabled,Visible,No,"cfa8b339-82a2-471a-a3c9-0fc0be7a4093, https://vault.azure.net"
+0c342b93-aedb-4cbd-8c59-22901de1612e,Microsoft.Azure.CertificateRegistration,f3c21649-0979-4721-ac85-b0216b2cf413,,,06/14/2023,Activated,,,Enabled,Visible,No,f3c21649-0979-4721-ac85-b0216b2cf413
+0c552603-58ea-43dd-988a-2afb21e68582,Microsoft Windows AutoPilot Service API,b537151f-f593-4d5c-ab79-cd9fe24d8164,,,03/17/2026,Activated,,,Enabled,Visible,No,b537151f-f593-4d5c-ab79-cd9fe24d8164
+0c5c2a90-7180-4c09-8cb6-0a85947d5720,Microsoft Visual Studio Codespaces API - Dev,4c6ad3fa-39d3-4c9d-93bd-e0b8cb6a0bba,,,03/17/2026,Activated,,,Enabled,Visible,No,4c6ad3fa-39d3-4c9d-93bd-e0b8cb6a0bba
+0c8742f5-8b2b-4267-99d4-4d969fa2a43c,Azure Notification Service,0126c646-e34d-4474-b6b2-78c46dcc62dd,,,03/17/2026,Activated,,,Enabled,Visible,No,0126c646-e34d-4474-b6b2-78c46dcc62dd
+0cc3f6f2-36bf-4000-b406-fac373bab3ec,Microsoft.EventHubs,5f35c165-2139-436f-97d0-4c53295a105f,,,03/17/2026,Activated,,,Enabled,Visible,No,5f35c165-2139-436f-97d0-4c53295a105f
+0ce56b95-51a5-4cd8-9102-ccfbb0ee75ad,Office 365 SharePoint Online,12c27be5-0e3e-4bb2-bba5-d30610c2ab78,,,03/17/2026,Activated,,,Enabled,Visible,No,12c27be5-0e3e-4bb2-bba5-d30610c2ab78
+0d056d53-bd4a-471a-97a0-c55f39e188e3,Microsoft.Azure.SyncFabric,b9f13678-9cc3-4ee6-b323-11cbd7e4232f,,,03/17/2026,Activated,,,Enabled,Visible,No,b9f13678-9cc3-4ee6-b323-11cbd7e4232f
+0d2d3ede-0848-4e7d-a12f-7ad1cbee0e8f,Jarvis Transaction Service,d24a31e1-30ef-4ce8-9a77-065910c8b945,,,03/17/2026,Activated,,,Enabled,Visible,No,d24a31e1-30ef-4ce8-9a77-065910c8b945
+0d3f0158-dfb8-4aa4-a3d9-47cbe0acb189,Azure AD Application Proxy,1e61b3a1-8130-485c-a0fc-210f1aa116d5,,,03/17/2026,Activated,,,Enabled,Visible,No,1e61b3a1-8130-485c-a0fc-210f1aa116d5
+0dcd6e20-797f-49d4-aa65-055ab0275114,Azure IoT Hub Publisher App,64f6fe4a-7c02-443c-b608-9f693461ead1,,,03/17/2026,Activated,,,Enabled,Visible,No,64f6fe4a-7c02-443c-b608-9f693461ead1
+0dcf9d68-57f0-435a-9383-cd9b694ed7ca,jocall3-13-325f9500-3bd3-48fe-b130-806f56e2e7cc,efa04eef-cce3-4ed4-aa18-3a237ae399a7,,,03/17/2026,Activated,,,Enabled,Visible,No,efa04eef-cce3-4ed4-aa18-3a237ae399a7
+0de8abe8-4290-4cb2-ba07-682d9722c6b7,A,dc9b9434-1708-4f6b-9903-57c79a4a5127,,,03/17/2026,Activated,,,Enabled,Visible,No,dc9b9434-1708-4f6b-9903-57c79a4a5127
+0e01ded1-2969-485c-bd63-e73353bd8fa6,Liftr-DT-FPA-ARM-AME,dba650ed-9577-4bc0-9b5f-ef73e2d5bdfc,,,06/09/2023,Activated,,,Enabled,Visible,No,dba650ed-9577-4bc0-9b5f-ef73e2d5bdfc
+0e27cdfb-5045-4994-986d-4c995c5197f5,Azure Maps,e893ee91-fc07-40ec-af18-883a733d17a1,,,03/17/2026,Activated,,,Enabled,Visible,No,e893ee91-fc07-40ec-af18-883a733d17a1
+0e2c13ff-8a5d-4a12-b031-223a96ef87be,OfficeServicesManager,9e4a5442-a5c9-4f6f-b03f-5b9fcaaf24b1,,,06/19/2023,Activated,,,Enabled,Visible,No,"9e4a5442-a5c9-4f6f-b03f-5b9fcaaf24b1/odc.officeapps.live.com, 9e4a5442-a5c9-4f6f-b03f-5b9fcaaf24b1, https://discovery.api.office.net, https://api.office.net"
+0e931af2-9548-44a4-8cde-706e87307bf6,OMSAuthorizationServicePROD,50d8616b-fd4f-4fac-a1c9-a6a9440d7fe0,,,11/14/2023,Activated,,,Enabled,Visible,No,50d8616b-fd4f-4fac-a1c9-a6a9440d7fe0
+0eda2e0b-a830-4110-9c83-7b1c4a8e6e12,ResourceHealthRP,b93a7e1e-f556-4235-86f1-c59cd34be6c6,,,03/17/2026,Activated,,,Enabled,Visible,No,b93a7e1e-f556-4235-86f1-c59cd34be6c6
+0edec093-5365-431c-9bc4-7f676558c909,LexisNexis Corporate Affiliations,740c270c-32b4-480d-a72d-2193b343c1a9,,,03/17/2026,Activated,,,Enabled,Visible,No,740c270c-32b4-480d-a72d-2193b343c1a9
+0eea2040-6344-4bbc-a075-990f79aff5e0,Office365 Zoom,e1b686e6-156e-4945-aa97-bb425094a140,,,03/17/2026,Activated,,,Enabled,Visible,No,e1b686e6-156e-4945-aa97-bb425094a140
+0ef3032a-9a6d-4390-ad4a-21f0f5d9b4de,StorageDataScanner,0b9f8ad4-3dbe-4b50-a16e-fc32677a8020,,,06/23/2023,Activated,Managed By Microsoft,,Enabled,Visible,No,"0b9f8ad4-3dbe-4b50-a16e-fc32677a8020, https://identity.azure.net/2SwpJylxrhrUglWR6YWaIm3rQeeCjx19rk8rA9S/uW4="
+0efecb65-58dc-4931-ac18-557be35d6eba,Azure DNS Managed Resolver,5994d8e4-5590-4b2c-8e58-0605ff8785a9,,,03/17/2026,Activated,,,Enabled,Visible,No,5994d8e4-5590-4b2c-8e58-0605ff8785a9
+0f43c568-cdce-4f8a-9994-134db1372503,Azure PHP Workloads Management,4bdbf4e1-9c9f-4ed2-93e4-be32683468c6,,,03/17/2026,Activated,,,Enabled,Visible,No,4bdbf4e1-9c9f-4ed2-93e4-be32683468c6
+0f512958-951f-4bd1-80dd-4f602d3e15f8,Office365 Shell WCSS-Server Default,a68e1e61-ad4f-45b6-897d-0a1ea8786345,,,02/17/2026,Activated,,,Enabled,Visible,No,a68e1e61-ad4f-45b6-897d-0a1ea8786345
+0fc5cdea-c2f9-45a1-92db-bd97bbace956,Azure Orbital Resource Provider,fa06503a-dd75-4d42-b73e-c32677340783,,,03/17/2026,Activated,,,Enabled,Visible,No,fa06503a-dd75-4d42-b73e-c32677340783
+10871bae-0ae8-466c-9e30-2b2ad9acbc1e,Office 365 Information Protection,67c58c0f-86a9-4f92-a8ee-b4679a30e23b,,,03/17/2026,Activated,,,Enabled,Visible,No,67c58c0f-86a9-4f92-a8ee-b4679a30e23b
+10ddce14-a38a-40d1-82b6-b0c87d292dec,O365 Secure Score,eb83e434-3279-4c92-bb92-3103cb61c2e8,,,03/17/2026,Activated,,,Enabled,Visible,No,eb83e434-3279-4c92-bb92-3103cb61c2e8
+1109946d-0650-4373-98d7-c7cbe458773d,Managed Service,313f147f-e2d2-4828-b87d-bdd54f05a2b6,,,03/17/2026,Activated,,,Enabled,Visible,No,313f147f-e2d2-4828-b87d-bdd54f05a2b6
+117dcaaa-227c-4341-b878-284bd51d05e0,OMSAuthorizationServicePROD,caac1fdc-c871-46a2-aed8-4f1266b9d71a,,,03/17/2026,Activated,,,Enabled,Visible,No,caac1fdc-c871-46a2-aed8-4f1266b9d71a
+11851336-1cb9-499e-a11c-19ce6fff2abc,Azure Advanced Threat Protection,7b7531ad-5926-4f2d-8a1d-38495ad33e17,,,06/11/2023,Activated,,,Enabled,Visible,No,"7b7531ad-5926-4f2d-8a1d-38495ad33e17, https://atp.azure.com"
+11f10218-067e-4238-840e-03391cb794d7,Azure SQL Database,d70748d0-b40a-4cb9-85f4-4b04569ab344,,,03/17/2026,Activated,,,Enabled,Visible,No,d70748d0-b40a-4cb9-85f4-4b04569ab344
+12166962-118d-4233-abaa-9eaae3acdb1b,Windows Store for Business,45a330b1-b1ec-4cc1-9161-9f03992aa49f,,,06/28/2023,Activated,,,Enabled,Visible,No,"45a330b1-b1ec-4cc1-9161-9f03992aa49f, https://onestore.microsoft.com, https://onestore.dev.microsoft.com, https://onestore.corp.microsoft.com, https://onestore-df.microsoft.com"
+12265eb8-e602-468f-a54c-aa641b02ccb8,Microsoft Intune SCCM Connector,63e61dc2-f593-4a6f-92b9-92e4d2c03d4f,,,06/11/2023,Activated,,,Enabled,Visible,No,63e61dc2-f593-4a6f-92b9-92e4d2c03d4f
+12331a5d-248f-47ab-8f52-64a4b1b76de0,Microsoft Information Protection Sync Service,14a8162d-7d32-4f15-a093-6d7b9c64094c,,,03/17/2026,Activated,,,Enabled,Visible,No,14a8162d-7d32-4f15-a093-6d7b9c64094c
+125e6cef-9d5d-41ae-967e-680b3ee26f99,Azure Compute,8c464613-b19a-4487-966f-e6b7f03c6c0b,,,03/17/2026,Activated,,,Enabled,Visible,No,8c464613-b19a-4487-966f-e6b7f03c6c0b
+12aca95a-9765-4aff-8f4b-f43b02b1e8d4,Office 365 Configure,aa9ecb1e-fd53-4aaa-a8fe-7a54de2c1334,,,04/29/2022,Activated,,,Enabled,Visible,No,"aa9ecb1e-fd53-4aaa-a8fe-7a54de2c1334/configure.office.net, aa9ecb1e-fd53-4aaa-a8fe-7a54de2c1334"
+12b98afd-5082-4099-8ebd-d10e52539b81,ACR-Tasks-Prod,fe137d24-e075-4854-98c0-ffaec13a223b,,,03/17/2026,Activated,,,Enabled,Visible,No,fe137d24-e075-4854-98c0-ffaec13a223b
+1301fa45-dc82-4727-a77d-35cf658775b9,Azure SQL Virtual Network to Network Resource Provider,213ff806-ddd9-418a-bbe6-c9f05d0cc667,,,03/17/2026,Activated,,,Enabled,Visible,No,213ff806-ddd9-418a-bbe6-c9f05d0cc667
+144d48e6-a51a-4774-ab55-044bc91ff758,ConfidentialLedger,6dece42b-57ed-402b-a409-e14abf8bee6e,,,03/17/2026,Activated,,,Enabled,Visible,No,6dece42b-57ed-402b-a409-e14abf8bee6e
+147454e8-d10f-4d7f-b5fa-c39fa1ea6be8,Azure Arc Data Processing Services,12d439be-fa09-4024-ac22-1dbd6a41a4b0,,,03/17/2026,Activated,,,Enabled,Visible,No,12d439be-fa09-4024-ac22-1dbd6a41a4b0
+148ab735-15f5-4bc7-bb80-9623ad17e1e8,Azure Service Deploy,3eab4d8f-de26-48e6-8499-473e8776cb6a,,,03/17/2026,Activated,,,Enabled,Visible,No,3eab4d8f-de26-48e6-8499-473e8776cb6a
+14d92cdb-78d6-4614-bccc-8954755af5fc,AAD Lifecycle Management,a130b74e-043a-47de-8972-c83d76e113f5,,,03/17/2026,Activated,,,Enabled,Visible,No,a130b74e-043a-47de-8972-c83d76e113f5
+14e3c999-0133-4b96-904d-98738b4f77a9,StoragePool Resource Provider,0cc545dd-3d5d-4cdb-aa33-8a36e94a947b,,,03/17/2026,Activated,,,Enabled,Visible,No,0cc545dd-3d5d-4cdb-aa33-8a36e94a947b
+150507a5-88bb-493e-b924-9924282df8ff,Domain Controller Services,2565bd9d-da50-47d4-8b85-4c97f669dc36,,https://manage.windowsazure.com/DomainControllerServices?metadata=DCS|ISV9.1|primary|z,07/08/2023,Activated,,,Enabled,Visible,No,"http://adapplicationregistry.onmicrosoft.com/manage.windowsazure.com/DomainControllerServices, 2565bd9d-da50-47d4-8b85-4c97f669dc36"
+1509f67d-0751-44b1-91e1-1303ae490e7c,Meru19 MySQL First Party App,e6f9f783-1fdb-4755-acaf-abed6c642885,,,06/09/2023,Activated,,,Enabled,Visible,No,e6f9f783-1fdb-4755-acaf-abed6c642885
+151ae7a3-304a-421b-b1a4-68cf2980287c,Microsoft Intune AndroidSync,64cf1cdf-8de9-4cae-b37d-806228be7d73,,,03/17/2026,Activated,,,Enabled,Visible,No,64cf1cdf-8de9-4cae-b37d-806228be7d73
+15216a66-b8ab-4ba2-bd07-05105baad99f,WindowsDefenderATP,fc780465-2017-40d4-a0c5-307022471b92,,,06/12/2023,Activated,,,Enabled,Visible,No,"fc780465-2017-40d4-a0c5-307022471b92, https://userrequestsgraphapiep-prd.trafficmanager.net, https://api.securitycenter.windows.com/, https://securitycenter.onmicrosoft.com/windowsatpservice, https://managementapi.securitycenter.windows.com/, https://publicapi-prd.trafficmanager.net/, https://api.securitycenter.windows.us/, https://securityoperations.microsoft.com, https://api-gov.securitycenter.microsoft.us, https://api.securitycenter.microsoft.com, https://api-us.securitycenter.microsoft.com, https://api-eu.securitycenter.microsoft.com, https://api-uk.securitycenter.microsoft.com, https://securitycenter.microsoft.com/mtp, https://api-gcc.securitycenter.microsoft.us/, https://api.securitycenter.microsoft.com/, https://api-gcc.securitycenter.microsoft.us, https://securitycenter.microsoft.com/mtp/, https://api-uk.securitycenter.microsoft.com/, https://api-eu.securitycenter.microsoft.com/, https://api-us.securitycenter.microsoft.com/, https://api-gov.securitycenter.microsoft.us/, https://securityoperations.microsoft.com/, https://api.securitycenter.windows.us, https://publicapi-prd.trafficmanager.net, https://managementapi.securitycenter.windows.com, https://securitycenter.onmicrosoft.com/windowsatpservice/, https://api.securitycenter.windows.com, https://userrequestsgraphapiep-prd.trafficmanager.net/"
+158cafeb-1da7-4180-84b3-990ea94de7a4,Microsoft Azure Policy Insights,c2f9b481-98af-4b99-90bb-c341008e32f5,,,03/17/2026,Activated,,,Enabled,Visible,No,c2f9b481-98af-4b99-90bb-c341008e32f5
+1596828f-334b-4e05-b4b3-1d61ff4b69a4,Fidalgo Dataplane Public,c5eb760f-fe68-45c3-abd9-21fedd4839dc,,,03/17/2026,Activated,,,Enabled,Visible,No,c5eb760f-fe68-45c3-abd9-21fedd4839dc
+15ae9bdf-d552-4958-a262-4a4d6d344770,AzureBackup_WBCM_Service,6e912ec0-f909-4d15-b368-7ac92ef267c9,,,03/17/2026,Activated,,,Enabled,Visible,No,6e912ec0-f909-4d15-b368-7ac92ef267c9
+15c139c1-36f5-42fa-892e-4affa777b769,Bing,3b7c4156-32ef-4e20-ab37-0e62ac8c20a8,,,03/17/2026,Activated,,,Enabled,Visible,No,3b7c4156-32ef-4e20-ab37-0e62ac8c20a8
+1635b536-e575-4ddb-a30c-93fa8a17943c,MicrosoftGuestConfiguration,930444f3-b714-4967-9051-a92a7ad820d9,,,03/17/2026,Activated,,,Enabled,Visible,No,930444f3-b714-4967-9051-a92a7ad820d9
+167c748e-699c-48b3-bb06-83aaa13179c4,EventGrid Data API,7c6cf22f-3383-46d0-affd-69fb7b0bc5fe,,,03/17/2026,Activated,,,Enabled,Visible,No,7c6cf22f-3383-46d0-affd-69fb7b0bc5fe
+16813974-9bbb-48ce-98c3-cbd14f81af69,Marketplace Caps API,467dc93e-13c7-45c8-ac04-8ad956a973df,,,03/17/2026,Activated,,,Enabled,Visible,No,467dc93e-13c7-45c8-ac04-8ad956a973df
+16e82312-ddad-492e-bef1-8b660d37c35a,My Apps,e0597f20-d4ec-4b6b-8db8-35d1c502f1a6,,,03/17/2026,Activated,,,Enabled,Visible,No,e0597f20-d4ec-4b6b-8db8-35d1c502f1a6
+16e9c0a3-22e0-4df5-84ee-8c4fa1f8f403,Azure Arc Data Services,bb55177b-a7d9-4939-a257-8ab53a3b2bc6,,,06/29/2023,Activated,,,Enabled,Visible,No,bb55177b-a7d9-4939-a257-8ab53a3b2bc6
+1708f405-d0bb-4383-ad8e-59a7da947060,Azure Container Registry,b6ab1b84-0f67-47f1-8a4d-3753d4836810,,,03/17/2026,Activated,,,Enabled,Visible,No,b6ab1b84-0f67-47f1-8a4d-3753d4836810
+1766c1e3-0231-47fa-ac87-c7d62f6c1f37,Microsoft Azure App Service,abfa0a7c-a6b6-4736-8310-5855508787cd,,,06/09/2023,Activated,,,Enabled,Visible,No,"abfa0a7c-a6b6-4736-8310-5855508787cd, https://appservice.azure.com"
+17fba29f-ceac-4521-add6-e44cb0b8d2bb,DoNotDelete-DataBoxEdgeNGatewayManagedApp,f175c195-e443-4cd4-93a4-21f73c6ce185,,,03/17/2026,Activated,,,Enabled,Visible,No,f175c195-e443-4cd4-93a4-21f73c6ce185
+181904bc-53fb-4161-944d-a103b9d4e91c,Intune Partner Data Delivery Service,370b45ca-153a-430e-9ae2-1087ad1105e9,,,03/17/2026,Activated,,,Enabled,Visible,No,370b45ca-153a-430e-9ae2-1087ad1105e9
+183023dc-acb5-42ac-956d-645cda0c57df,Azure PHP Workloads Management,956d0409-2046-4490-bdaf-0fc63b3a4f62,,,03/17/2026,Activated,,,Enabled,Visible,No,956d0409-2046-4490-bdaf-0fc63b3a4f62
+184c7175-7926-405e-87fd-12c5446572d6,Azure DevOps,499b84ac-1321-427f-aa17-267ca6975798,,,06/22/2023,Activated,,,Enabled,Visible,No,"499b84ac-1321-427f-aa17-267ca6975798, https://wcus0.app.vssps.visualstudio.com, https://app.vssps.visualstudio.com/, https://app.vssps.vsallin.net/, https://analytics.dev.azure.com/"
+186dd255-7853-43be-b273-0338b659e9ae,Zapier,af9f339d-848c-4c00-93fe-43034189ffcd,,,03/17/2026,Activated,,,Enabled,Visible,No,af9f339d-848c-4c00-93fe-43034189ffcd
+18a0bfab-d92e-4e47-9c97-9e31ef29bdc8,Azure Multi-Factor Auth Connector,8acf1ed2-bed5-4412-a054-c9ff78811725,,,03/17/2026,Activated,,,Enabled,Visible,No,8acf1ed2-bed5-4412-a054-c9ff78811725
+18a12c5f-2b5f-4f61-af0c-30d178762901,Office365DirectorySynchronizationService,18af356b-c4fd-4f52-9899-d09d21397ab7,,,06/12/2023,Activated,,,Enabled,Visible,No,18af356b-c4fd-4f52-9899-d09d21397ab7
+18abccb3-8dae-4bb4-8668-f8b7960aad0d,Networking-MNC,4f41779f-4019-4d62-9b3c-4702d6e5083a,,,03/17/2026,Activated,,,Enabled,Visible,No,4f41779f-4019-4d62-9b3c-4702d6e5083a
+18d93d82-589f-4736-a22c-65d8bf13b019,Azure Addons Application,592b4bb6-6801-4a0c-96d2-9ba69cf6a475,,,03/17/2026,Activated,,,Enabled,Visible,No,592b4bb6-6801-4a0c-96d2-9ba69cf6a475
+18ef7319-4736-46d7-b6d0-365d695068bf,Azns AAD Webhook,d3640b62-626e-4e87-8e05-f937b356c8b0,,,03/17/2026,Activated,,,Enabled,Visible,No,d3640b62-626e-4e87-8e05-f937b356c8b0
+19040023-a54a-458f-ac0d-210c0db00d02,Microsoft Threat Protection,58276c5d-db80-49ee-ae0c-2d4b16a91557,,,03/17/2026,Activated,,,Enabled,Visible,No,58276c5d-db80-49ee-ae0c-2d4b16a91557
+1909eb0f-8053-4cdc-a973-1bd5d0824e68,Microsoft.SMIT,2edf7523-4f38-4771-886e-fa5a73fae7ad,,,03/17/2026,Activated,,,Enabled,Visible,No,2edf7523-4f38-4771-886e-fa5a73fae7ad
+19205acc-fcc8-44ea-855d-9dc34e532c98,Azure Container Scale Sets - CS2,9e7be1bc-559e-4294-9bf6-20b46a7393f5,,,03/17/2026,Activated,,,Enabled,Visible,No,9e7be1bc-559e-4294-9bf6-20b46a7393f5
+192261a5-c96c-4080-990e-69fc0fd57308,Intune Grouping and Targeting Client Prod,39e79150-e7c6-4dbf-a3b1-1cc0ac9910a9,,,03/17/2026,Activated,,,Enabled,Visible,No,39e79150-e7c6-4dbf-a3b1-1cc0ac9910a9
+192c9ab9-612f-4797-bc01-9acd603f2c23,Azure Credential Configuration Endpoint Service,e540267f-73b5-427e-9afd-118164dd4fc7,,,03/16/2026,Activated,,,Enabled,Visible,No,e540267f-73b5-427e-9afd-118164dd4fc7
+195a766d-2a06-470d-ba44-0d9f63ff0767,workspace/computes/james2,c89f8db6-fa91-4972-9d99-26a0395b2cfa,,,03/17/2026,Activated,,,Enabled,Visible,No,c89f8db6-fa91-4972-9d99-26a0395b2cfa
+1965ee46-2128-4570-81b7-ddd5074f741a,ResourceHealthRP,8bdebf23-c0fe-4187-a378-717ad86f6a53,,,06/09/2023,Activated,,,Enabled,Visible,No,8bdebf23-c0fe-4187-a378-717ad86f6a53
+19bf0f8c-9091-4a9b-becf-8424d005fdae,Domain Controller Services,d87dcbc6-a371-462e-88e3-28ad15ec4e64,,,06/09/2023,Activated,,,Enabled,Visible,No,d87dcbc6-a371-462e-88e3-28ad15ec4e64
+19dc39de-9a6b-48b4-a9de-632369e92660,Azure Workloads Connector Service,ccd9bd98-a2a4-4486-893a-3c624b1b7d2d,,,03/17/2026,Activated,,,Enabled,Visible,No,ccd9bd98-a2a4-4486-893a-3c624b1b7d2d
+19ed6e7d-143d-430b-8a5e-62dbfafb9c6f,AD Hybrid Health,6d9e6422-1e6b-4bdd-af4a-a81771bc4d1c,,,03/17/2026,Activated,,,Enabled,Visible,No,6d9e6422-1e6b-4bdd-af4a-a81771bc4d1c
+1a073f1a-4cf3-4cbc-8314-50074ab21cd2,Demeter.WorkerRole,4c460752-8ca2-46c6-9b98-f16be385e7c4,,,03/17/2026,Activated,,,Enabled,Visible,No,4c460752-8ca2-46c6-9b98-f16be385e7c4
+1a1a3c27-53b3-4616-a3cb-216a89d9dfef,Azure Maps,570cba61-83cf-4e4f-9230-589bb8bf8385,,,03/17/2026,Activated,,,Enabled,Visible,No,570cba61-83cf-4e4f-9230-589bb8bf8385
+1a248809-f44a-42c2-9a7b-1e0ea746b456,Windows Azure Service Management API,7a2bd543-1a51-402b-9614-c37a8b631024,,,03/17/2026,Activated,,,Enabled,Visible,No,7a2bd543-1a51-402b-9614-c37a8b631024
+1a3bf41b-94d2-497e-a99a-3837907cb908,Microsoft Azure Alerts Management,07aebf4c-ec6f-44a5-873e-97d76dc39af1,,,03/17/2026,Activated,,,Enabled,Visible,No,07aebf4c-ec6f-44a5-873e-97d76dc39af1
+1a50fa75-e1aa-4cd2-a338-076ca53cc338,Microsoft.IntelligentITDigitalTwin,cd929fcb-cd60-4c6b-88ff-270a9ef90020,,,03/17/2026,Activated,,,Enabled,Visible,No,cd929fcb-cd60-4c6b-88ff-270a9ef90020
+1a6c7cb4-1e17-4c5c-b83c-c2198d745c3a,Azure SAP Workloads Management,ea21b132-560f-4b0b-9876-903b6bca7b9d,,,06/14/2023,Activated,,,Enabled,Visible,No,"ea21b132-560f-4b0b-9876-903b6bca7b9d, https://pod01-userrp.ecy.waaservice.azure.com"
+1a7b565e-1da2-48e4-89e3-0a317eccdc85,Azure Managed HSM RP,1341df96-0b28-43da-ba24-7a6ce39be816,,,06/08/2023,Activated,,,Enabled,Visible,No,1341df96-0b28-43da-ba24-7a6ce39be816
+1a85769e-5177-4480-9af9-caa1acd6dfe1,Microsoft Device Management Checkin,fec8215c-3122-443a-857e-715979944531,,,03/17/2026,Activated,,,Enabled,Visible,No,fec8215c-3122-443a-857e-715979944531
+1a8711e8-b364-4132-a5c2-aa44e329d2ac,Microsoft Graph,753654f2-a6d0-40b4-8123-fdc71cbea1a0,,,03/17/2026,Activated,,,Enabled,Visible,No,753654f2-a6d0-40b4-8123-fdc71cbea1a0
+1ac07ebf-1efc-4c08-b953-12269ee02b3d,Pciroot0x0,2204ea4e-dc6c-419d-b351-985126ace9e7,,,03/17/2026,Activated,,,Enabled,Visible,No,2204ea4e-dc6c-419d-b351-985126ace9e7
+1ac64aaa-64da-414b-8e1a-f2dada090c78,CosmosDBMongoClusterPrivateEndpoint,e95a6071-4f90-4971-84e2-492d9323345b,,,07/22/2023,Activated,,,Enabled,Visible,No,e95a6071-4f90-4971-84e2-492d9323345b
+1b1a80ac-c82c-4a03-8502-d07cbded1624,CABProvisioning,5da7367f-09c8-493e-8fd4-638089cddec3,,,06/11/2023,Activated,,,Enabled,Visible,No,5da7367f-09c8-493e-8fd4-638089cddec3
+1b2568e6-1488-4843-a3ad-bf1a3c792f9f,Azure Machine Learning Services,b81589da-26c9-4b42-abdc-cbc98c0feecc,,,03/17/2026,Activated,,,Enabled,Visible,No,b81589da-26c9-4b42-abdc-cbc98c0feecc
+1b4547b4-81bc-4b0b-9e6f-bedc2de6855a,Microsoft Cognitive Services,7ebb0a2d-2cbb-4ccf-985b-94b47ba87d8d,,,03/17/2026,Activated,,,Enabled,Visible,No,7ebb0a2d-2cbb-4ccf-985b-94b47ba87d8d
+1b6c9d22-40bd-4f07-b42c-a93616eae8d6,Substrate Instant Revocation Pipeline,32f22cfe-be6b-4935-b49e-df2b538ec301,,,03/17/2026,Activated,,,Enabled,Visible,No,32f22cfe-be6b-4935-b49e-df2b538ec301
+1b808f55-ec34-4559-8566-3a7b8e0d4125,AML Inferencing Frontdoor,20437225-bfe6-4643-b582-f01972f7818d,,,03/17/2026,Activated,,,Enabled,Visible,No,20437225-bfe6-4643-b582-f01972f7818d
+1b824f88-2188-47ab-80e3-c07aed0f5266,Intune CMDeviceService,14452459-6fa6-4ec0-bc50-1528a1a06bf0,,,06/11/2023,Activated,,,Enabled,Visible,No,14452459-6fa6-4ec0-bc50-1528a1a06bf0
+1ba77b0d-f6c3-40b0-adb4-3b38accd8684,Azure Monitor for SAP Solutions,39495caf-cc21-4d03-b6b0-8c4a973cf213,,,06/14/2023,Activated,,,Enabled,Visible,No,"39495caf-cc21-4d03-b6b0-8c4a973cf213, https://pod01-monitor.ecy.waaservice.azure.com"
+1bc3ef9e-5fba-4539-a5ef-e293938edfe8,admin,ae3dca17-184a-4da6-92c6-a0567df39576,,,06/14/2023,Activated,,,Enabled,Visible,No,ae3dca17-184a-4da6-92c6-a0567df39576
+1bd67629-99c0-42cd-a839-ca6880103f53,Azure Spring Cloud Service Runtime Auth,c9d55b2b-ebfd-49af-9118-ac09f2017662,,,03/17/2026,Activated,,,Enabled,Visible,No,c9d55b2b-ebfd-49af-9118-ac09f2017662
+1be6c4b8-64a9-43c3-8784-1d752a861409,Microsoft Graph Connectors Core,f8f7a2aa-e116-4ba6-8aea-ca162cfa310d,,,06/19/2023,Activated,,,Enabled,Visible,No,"f8f7a2aa-e116-4ba6-8aea-ca162cfa310d, https://substrate.office.com/cdapi"
+1c1fe189-4ac5-482f-bc1e-a6bab506256c,Azure Machine Learning Singularity,5f7b0235-8f09-4067-a438-d1c3f6db0c9c,,,03/17/2026,Activated,,,Enabled,Visible,No,5f7b0235-8f09-4067-a438-d1c3f6db0c9c
+1c2aa31b-78b9-4030-afe4-d18c6ce6efd9,Marketplace SaaS v2,5b712e99-51a3-41ce-86ff-046e0081c5c0,,,06/08/2023,Activated,,,Enabled,Visible,No,5b712e99-51a3-41ce-86ff-046e0081c5c0
+1c2e1268-9567-4dea-8dc3-3a7c98d7b644,AzureAutomation,fc75330b-179d-49af-87dd-3b1acf6827fa,,,06/09/2023,Activated,,,Enabled,Visible,No,fc75330b-179d-49af-87dd-3b1acf6827fa
+1c414298-7fb7-4787-80e3-0eea35e54e38,Groupies Web Service,d2a8a553-eba5-4225-b783-72571c944158,,,03/17/2026,Activated,,,Enabled,Visible,No,d2a8a553-eba5-4225-b783-72571c944158
+1c4d53eb-dd75-45a7-9a6c-4b0a005f1b6a,asmcontainerimagescanner,41d4ae65-78f9-4ee3-b7bb-0b5f25e77622,,,03/17/2026,Activated,,,Enabled,Visible,No,41d4ae65-78f9-4ee3-b7bb-0b5f25e77622
+1c669968-ea29-45cc-8db4-a4b478c7d452,AzureBackupReporting,3b2fa68d-a091-48c9-95be-88d572e08fb7,,,06/16/2023,Activated,,,Enabled,Visible,No,3b2fa68d-a091-48c9-95be-88d572e08fb7
+1c80fc5d-395d-4e7a-88b4-9664b92da891,AzNet Security Guard,1e0bfe93-1b16-4ca8-b161-8dab8d5a824a,,,03/17/2026,Activated,,,Enabled,Visible,No,1e0bfe93-1b16-4ca8-b161-8dab8d5a824a
+1c911f81-7dc3-47d6-a2a2-f5c069133659,Meru19 MySQL First Party App,678ae231-c753-4236-9c87-1a3c7134bd2e,,,03/17/2026,Activated,,,Enabled,Visible,No,678ae231-c753-4236-9c87-1a3c7134bd2e
+1ca4b65a-ae47-4678-91b9-1e4273ff1fdd,Azure Reserved Instance Application,dca290e5-ba91-45a1-9517-2d3833735e49,,,03/17/2026,Activated,,,Enabled,Visible,No,dca290e5-ba91-45a1-9517-2d3833735e49
+1cd58fd1-3897-4aae-9c01-0dd134807068,Microsoft_Azure_Support,75b368b5-b401-4efb-8bf7-ebfad200d084,,,03/17/2026,Activated,,,Enabled,Visible,No,75b368b5-b401-4efb-8bf7-ebfad200d084
+1ced5899-0a72-40c6-864f-6d15098d840c,Azure Maps Resource Provider,daa3c97a-1c39-40d8-af37-d78da23a29ae,,,03/17/2026,Activated,,,Enabled,Visible,No,daa3c97a-1c39-40d8-af37-d78da23a29ae
+1d06bdfc-c2f9-4296-9804-4ec751c38cb5,Microsoft.SecurityDevOps Resource Provider,f1450a30-6e97-46d2-ab71-21d049756bf4,,,03/17/2026,Activated,,,Enabled,Visible,No,f1450a30-6e97-46d2-ab71-21d049756bf4
+1d0bbfa2-0c91-45f9-9ba9-3b3e2dc7c389,Microsoft Service Trust,d6fdaa33-e821-4211-83d0-cf74736489e1,,,06/11/2023,Activated,,,Enabled,Visible,No,"https://gccm.complianceposturemanagement.office.net, https://isr.complianceposturemanagement.office.net, https://sov.complianceposturemanagement.office.net, https://gccm.complianceposturemanagement.office365.us, api://d6fdaa33-e821-4211-83d0-cf74736489e1, https://ita.complianceposturemanagement.office.net, https://ppe.complianceposturemanagement.office.net, https://int.complianceposturemanagement.office.net, https://zaf.complianceposturemanagement.office.net, https://swe.complianceposturemanagement.office.net, https://sgp.complianceposturemanagement.office.net, https://qat.complianceposturemanagement.office.net, https://prv.complianceposturemanagement.office.net, https://pol.complianceposturemanagement.office.net, https://nor.complianceposturemanagement.office.net, https://lam.complianceposturemanagement.office.net, https://kor.complianceposturemanagement.office.net, https://jpn.complianceposturemanagement.office.net, https://ind.complianceposturemanagement.office.net, https://gbr.complianceposturemanagement.office.net, https://fra.complianceposturemanagement.office.net, https://deu.complianceposturemanagement.office.net, https://che.complianceposturemanagement.office.net, https://can.complianceposturemanagement.office.net, https://bra.complianceposturemanagement.office.net, https://are.complianceposturemanagement.office.net, https://aus.complianceposturemanagement.office.net, https://nam.complianceposturemanagement.office.net, https://eur.complianceposturemanagement.office.net, https://apc.complianceposturemanagement.office.net, d6fdaa33-e821-4211-83d0-cf74736489e1, https://servicetrust.microsoft.com"
+1d0c7ce6-5684-46bf-bb35-1eb1d66ce7e1,ConnectedClusterIdentityForHIS,b318191c-e36b-481a-9262-029e3f0c0cda,,,03/17/2026,Activated,,,Enabled,Visible,No,b318191c-e36b-481a-9262-029e3f0c0cda
+1d0f5e8a-c45b-44df-b426-def3f2ed4b0c,Azure Cost Management Scheduled Actions,55c883d7-d7de-4335-9b0b-b015a6a43ed1,,,03/17/2026,Activated,,,Enabled,Visible,No,55c883d7-d7de-4335-9b0b-b015a6a43ed1
+1d5317a4-1be3-446f-ab42-abc9cadfd2dd,swissfranc,d472e698-1734-435a-a3b8-1c48bf7f76ca,,,06/27/2023,Activated,Managed By Microsoft,,Enabled,Visible,No,"d472e698-1734-435a-a3b8-1c48bf7f76ca, https://identity.azure.net/Ml01NjYdroucA0ZYhv0poTtYQFwhTUvae47x6tjBNfM="
+1d718a9d-062a-4512-9a55-1920eba4da92,Azure Windows VM Sign-In,c68ad5da-a188-4d41-befa-093ee0f4131f,,,03/17/2026,Activated,,,Enabled,Visible,No,c68ad5da-a188-4d41-befa-093ee0f4131f
+1da9fa0f-265e-4467-8de2-84f386718907,ProductsLifecycleApp,f5c19bb6-0624-4fa3-99d3-57bb097bb49a,,,03/17/2026,Activated,,,Enabled,Visible,No,f5c19bb6-0624-4fa3-99d3-57bb097bb49a
+1dd0b77d-2e26-46f0-99dc-95c0ec2841f2,Microsoft.SMIT,2edf7523-4f38-4771-886e-fa5a73fae7ad,,,03/17/2026,Activated,,,Enabled,Visible,No,2edf7523-4f38-4771-886e-fa5a73fae7ad
+1debb35e-f917-4bff-9549-0c3dd0e5bb96,Enterprise File Sync Admin Service,c03594ff-1168-40fb-aef7-eb9f1edf7278,,,06/15/2023,Activated,,,Enabled,Visible,No,c03594ff-1168-40fb-aef7-eb9f1edf7278
+1e77d72e-5382-4e9f-8b86-f2c3605a784f,Microsoft Device Management EMM API,8ae6a0b1-a07f-4ec9-927a-afb8d39da81c,,,06/11/2023,Activated,,,Enabled,Visible,No,"8ae6a0b1-a07f-4ec9-927a-afb8d39da81c, https://api.dm-selfhost.microsoft.com, https://api.dm-beta.microsoft.com, https://api.dm.microsoft.com, https://api.dm-mig.microsoft.com"
+1ea745f5-018a-4724-ab5b-aa81136a3c84,Hyper-V Recovery Manager,b8340c3b-9267-498f-b21a-15d5547fd85e,,,06/16/2023,Activated,,,Enabled,Visible,No,b8340c3b-9267-498f-b21a-15d5547fd85e
+1f4bc0d4-69df-41ac-b8c3-3b01473be40e,Compute Recommendation Service,b9a92e36-2cf8-4f4e-bcb3-9d99e00e14ab,,,06/09/2023,Activated,,,Enabled,Visible,No,"b9a92e36-2cf8-4f4e-bcb3-9d99e00e14ab, api://b9a92e36-2cf8-4f4e-bcb3-9d99e00e14ab"
+1f50202c-5faa-4d57-b8ee-96f71ccf7044,Azure Kubernetes Service AAD Server,533a6461-763b-4902-a5c9-32275d2a5b31,,,03/17/2026,Activated,,,Enabled,Visible,No,533a6461-763b-4902-a5c9-32275d2a5b31
+1f9a485b-059f-4070-aea1-2edcaedba745,Azure Spring Cloud Marketplace Integration,797c65e7-17ef-4b82-bc08-57887cab8007,,,03/17/2026,Activated,,,Enabled,Visible,No,797c65e7-17ef-4b82-bc08-57887cab8007
+1fb33ca4-62cd-436a-a203-ec72f1d8769b,MicrosoftGuestConfiguration,70a4bce2-9d62-473c-a178-ef6714743a5b,,,03/17/2026,Activated,,,Enabled,Visible,No,70a4bce2-9d62-473c-a178-ef6714743a5b
+1fc5e612-9ba8-4804-99a1-659ef14f62f8,Microsoft.SMIT,2edf7523-4f38-4771-886e-fa5a73fae7ad,,,03/17/2026,Activated,,,Enabled,Visible,No,2edf7523-4f38-4771-886e-fa5a73fae7ad
+1fda397d-b3de-48c0-be9f-b1958deb6e9f,Azure Management Groups,362b5d12-879f-413d-bb68-26ec19b6eae4,,,03/17/2026,Activated,,,Enabled,Visible,No,362b5d12-879f-413d-bb68-26ec19b6eae4
+1fe3ee64-ac63-4806-ba57-1a9d8f7bc7a2,ClusterConfigToAKS,580aecea-b17e-49dd-935a-16e09cdb5af6,,,03/17/2026,Activated,,,Enabled,Visible,No,580aecea-b17e-49dd-935a-16e09cdb5af6
+1ff2da31-08dd-42c7-91bc-da5818fc056d,Office 365 Exchange Online,00000002-0000-0ff1-ce00-000000000000,,,06/11/2023,Activated,,,Enabled,Visible,No,"https://outlook.office.com, 00000002-0000-0ff1-ce00-000000000000/outlook.office365.com, 00000002-0000-0ff1-ce00-000000000000/mail.office365.com, 00000002-0000-0ff1-ce00-000000000000/outlook.com, 00000002-0000-0ff1-ce00-000000000000/*.outlook.com, 00000002-0000-0ff1-ce00-000000000000, https://ps.compliance.protection.outlook.com, https://outlook-sdf.office.com/, https://outlook-sdf.office365.com/, https://outlook.office365.com:443/, https://outlook.office.com/, https://outlook.office365.com/, https://outlook.com/, https://ps.protection.outlook.com/, https://outlook-tdf.office.com/, https://outlook-tdf-2.office.com/, https://ps.outlook.com"
+200347dc-b577-40bd-909b-27e7569915b9,CCM TAGS,cd3c7949-3a17-41bc-8069-825fc5af5dd7,,,03/17/2026,Activated,,,Enabled,Visible,No,cd3c7949-3a17-41bc-8069-825fc5af5dd7
+2016c6f6-9922-4c6a-a2ad-faed2b6e4462,Microsoft Service Trust,cc888415-eaa0-4d15-b3e8-0a575bf3c121,,,03/17/2026,Activated,,,Enabled,Visible,No,cc888415-eaa0-4d15-b3e8-0a575bf3c121
+20959602-ee99-41bb-be9c-c61b0518b684,AzureUpdateCenter,07f851e8-2423-4e3d-aa45-50dff77f4f45,,,03/17/2026,Activated,,,Enabled,Visible,No,07f851e8-2423-4e3d-aa45-50dff77f4f45
+20c90825-f736-4907-8b74-236009605935,Microsoft People Cards Service,394866fc-eedb-4f01-8536-3ff84b16be2a,,,11/06/2023,Activated,,,Enabled,Visible,No,"api://394866fc-eedb-4f01-8536-3ff84b16be2a, 394866fc-eedb-4f01-8536-3ff84b16be2a, https://loki.delve.office.com/, https://gcc.loki.delve.office.com/, https://gcchigh.loki.office365.us/, https://dod.loki.office365.us/"
+211c9b24-ca6b-45ef-a258-22b6efaab46c,AzureSupportCenter,37182072-3c9c-4f6a-a4b3-b3f91cacffce,,,04/29/2022,Activated,,,Enabled,Visible,No,37182072-3c9c-4f6a-a4b3-b3f91cacffce
+2151b1c4-57a4-42df-99a5-9a41285a1c6d,Microsoft Graph,5c2bbe19-6aca-4300-ab77-69c3aedb1353,,,03/17/2026,Activated,,,Enabled,Visible,No,5c2bbe19-6aca-4300-ab77-69c3aedb1353
+216d7e83-1b39-4b2c-aadf-c0392be0afe1,AzureBackup_WBCM_Service,c505e273-0ba0-47e7-a0bd-f48042b4524d,,,03/17/2026,Activated,,,Enabled,Visible,No,c505e273-0ba0-47e7-a0bd-f48042b4524d
+216df1b0-f177-4b35-ab03-9a53de2af1a6,Azure Container Scale Sets - CS2,9e7be1bc-559e-4294-9bf6-20b46a7393f5,,,03/17/2026,Activated,,,Enabled,Visible,No,9e7be1bc-559e-4294-9bf6-20b46a7393f5
+2175a73a-995d-4428-b20b-aa512fa3d395,Microsoft Intune API,5847fdb3-4725-4184-88f3-10331450e05b,,,03/17/2026,Activated,,,Enabled,Visible,No,5847fdb3-4725-4184-88f3-10331450e05b
+21825fbd-49dd-4652-93a4-041cc2cf4a64,Microsoft Azure AD Identity Protection,a3dfc3c6-2c7d-4f42-aeec-b2877f9bce97,,,06/12/2023,Activated,,,Enabled,Visible,No,"a3dfc3c6-2c7d-4f42-aeec-b2877f9bce97, https://ipcapi-eu.azure.com, https://ipcapi-us.azure.com/, https://na.prod.graph.ipc.msidentity.com/, https://eu.prod.graph.ipc.msidentity.com/, https://jp.prod.graph.ipc.msidentity.com/, https://ipcapi-jp.azure.com/"
+21ac617f-f786-4199-9ce6-6f48b6bd7c49,IAM Supportability,a57aca87-cbc0-4f3c-8b9e-dc095fdc8978,,,03/17/2026,Activated,,,Enabled,Visible,No,"a57aca87-cbc0-4f3c-8b9e-dc095fdc8978, https://support.iam.ad.azure.com, https://dxp.aad.azure.com"
+221a066c-291f-43fd-a883-0eeb918233ce,Azure Advisor,dc549daa-2578-4a85-afcf-4790f00ad613,,,03/17/2026,Activated,,,Enabled,Visible,No,dc549daa-2578-4a85-afcf-4790f00ad613
+22aba6e1-fdcc-4076-9765-0e476d4443eb,Azure Region Move Orchestrator Application,f36beba1-89a8-4f71-b9ce-6a125e61cb24,,,03/17/2026,Activated,,,Enabled,Visible,No,f36beba1-89a8-4f71-b9ce-6a125e61cb24
+22da7427-876d-48b9-a8ce-d837672b97ee,Microsoft Intune Service Discovery,41ad0c7e-911e-4564-8e1c-13e78c586452,,,03/17/2026,Activated,,,Enabled,Visible,No,41ad0c7e-911e-4564-8e1c-13e78c586452
+231b486e-9896-4e82-8955-a4df7f259d07,Marketplace SaaS v2,267dd9f8-59ea-4f59-8d54-4cb3a97a3769,,,03/17/2026,Activated,,,Enabled,Visible,No,267dd9f8-59ea-4f59-8d54-4cb3a97a3769
+2330a9d3-230f-4003-857e-d6cad977dc00,AzureDnsFrontendApp,a0be0c72-870e-46f0-9c49-c98333a996f7,,,06/09/2023,Activated,,,Enabled,Visible,No,a0be0c72-870e-46f0-9c49-c98333a996f7
+234dae6f-9fa1-41b0-bec0-d3100dbe9d42,ProductsLifecycleApp,c09dc6d6-3bff-482b-8e40-68b3ad65f3fa,,,11/23/2024,Activated,,,Enabled,Visible,No,c09dc6d6-3bff-482b-8e40-68b3ad65f3fa
+234ebb5a-f6ba-4325-9094-37e9ec17cd07,IAMTenantCrawler,66244124-575c-4284-92bc-fdd00e669cea,,,06/15/2023,Activated,,,Enabled,Visible,No,66244124-575c-4284-92bc-fdd00e669cea
+2367b8ce-6b70-49c8-a262-d447705ab934,Microsoft Device Management Checkin,68ae8a96-8e10-4153-9005-8b2d8f6b0024,,,03/17/2026,Activated,,,Enabled,Visible,No,68ae8a96-8e10-4153-9005-8b2d8f6b0024
+23c294fe-6ca3-481e-a001-a55057529f24,Azure HDInsight Cluster API,46270623-7eba-43d3-a74a-44762023690c,,,03/17/2026,Activated,,,Enabled,Visible,No,46270623-7eba-43d3-a74a-44762023690c
+23c539ad-e070-4c03-bcf2-d129932a0688,Domain Controller Services,0a747e75-6b9d-464b-baa3-b22723693fce,,,03/17/2026,Activated,,,Enabled,Visible,No,0a747e75-6b9d-464b-baa3-b22723693fce
+23ec3e76-2677-4b02-a37f-3229dc192bbf,Cortana at Work Service,a966abdb-6cf3-4e02-9553-e3d68dfd7931,,,03/17/2026,Activated,,,Enabled,Visible,No,a966abdb-6cf3-4e02-9553-e3d68dfd7931
+24297649-ae52-4608-9a5f-6d6e325f092b,Azure Compute,579d9c9d-4c83-4efc-8124-7eba65ed3356,,,06/09/2023,Activated,,,Enabled,Visible,No,"579d9c9d-4c83-4efc-8124-7eba65ed3356, https://compute.azure.com"
+246d3d65-2c6b-4efb-a836-a7e79dd7926d,Azure PHP Workloads Management,956d0409-2046-4490-bdaf-0fc63b3a4f62,,,03/17/2026,Activated,,,Enabled,Visible,No,956d0409-2046-4490-bdaf-0fc63b3a4f62
+249c939d-bd00-44dc-99fc-97a9ff022070,Azure ESTS Service,c3b116cb-b643-4e8a-96cf-8ba2f63e3d31,,,03/17/2026,Activated,,,Enabled,Visible,No,c3b116cb-b643-4e8a-96cf-8ba2f63e3d31
+25144850-c6a2-4d4c-be31-a6ed64e4ebcf,IPSubstrate,2205fff2-3f76-4fa8-a8da-3f8e06ee4f28,,,03/17/2026,Activated,,,Enabled,Visible,No,2205fff2-3f76-4fa8-a8da-3f8e06ee4f28
+251a1cee-72fc-4352-91bd-1be3b1d7288d,GatewayRP,5dcb322c-3998-487c-94e4-47ab82878c02,,,03/17/2026,Activated,,,Enabled,Visible,No,5dcb322c-3998-487c-94e4-47ab82878c02
+25285151-f49f-4ef6-a9ad-fd35ff96a487,GatewayRP,486c78bf-a0f7-45f1-92fd-37215929e116,,,06/09/2023,Activated,,,Enabled,Visible,No,486c78bf-a0f7-45f1-92fd-37215929e116
+255f5299-9bcb-44e1-803a-109165fea1b9,Dynamic Alerts,17d8e27d-1e26-49a7-a39a-c0af2af003bf,,,03/17/2026,Activated,,,Enabled,Visible,No,17d8e27d-1e26-49a7-a39a-c0af2af003bf
+25be28a9-31d5-41f3-b708-1c4a22bce416,Microsoft.ConnectedVMwarevSphere Resource Provider,5a29e8ad-977c-434a-ab55-d182f0160834,,,03/17/2026,Activated,,,Enabled,Visible,No,5a29e8ad-977c-434a-ab55-d182f0160834
+2619b541-fa7d-4fd2-b493-07747fc7c1ea,Azure Multi-Factor Auth Client,981f26a1-7f43-403b-a875-f8b09b8cd720,,,06/11/2023,Activated,,,Enabled,Visible,No,981f26a1-7f43-403b-a875-f8b09b8cd720
+2627c40e-5e31-489f-b53f-abb1df5b20a9,IAM Supportability,9df037cc-72cc-4a05-b281-2aa94e4440a5,,,03/17/2026,Activated,,,Enabled,Visible,No,9df037cc-72cc-4a05-b281-2aa94e4440a5
+26291a0a-bf83-488c-845d-023f9e43808a,Azure SQL Managed Instance to Microsoft.Network,6e536bfd-6504-4797-81e7-04a5bf67eded,,,03/17/2026,Activated,,,Enabled,Visible,No,6e536bfd-6504-4797-81e7-04a5bf67eded
+264388e5-cc08-4d3b-9ed2-c2c6f020eab0,Office 365 SharePoint Online,079467d1-6d49-45ec-9e1e-7c84aa427487,,,03/17/2026,Activated,,,Enabled,Visible,No,079467d1-6d49-45ec-9e1e-7c84aa427487
+264d9cac-5206-4212-bc7d-5db84fdf3d66,RPSaaS MetaRP for Wandisco.Fusion,5c49ba46-c5d3-4c2e-ab34-70d643ed274d,,,03/16/2026,Activated,,,Enabled,Visible,No,5c49ba46-c5d3-4c2e-ab34-70d643ed274d
+266613f3-85da-4184-b57b-6dcd2e77c8da,Microsoft password reset service,19d8ac77-70fa-4b8c-9137-ecba142f692b,,,03/17/2026,Activated,,,Enabled,Visible,No,19d8ac77-70fa-4b8c-9137-ecba142f692b
+269d3034-0e06-42f1-8fb2-10dfb55de731,Azure DNS,19947cfd-0303-466c-ac3c-fcc19a7a1570,,,06/09/2023,Activated,,,Enabled,Visible,No,19947cfd-0303-466c-ac3c-fcc19a7a1570
+26a831c0-4145-4a54-a814-1578f3dfa128,Office 365 Client Admin,1c7e451a-3951-42ac-a8a7-44c3a80f0391,,,03/17/2026,Activated,,,Enabled,Visible,No,1c7e451a-3951-42ac-a8a7-44c3a80f0391
+26b06514-251e-4dc1-829f-49dd4b360f37,Substrate Instant Revocation Pipeline,32f22cfe-be6b-4935-b49e-df2b538ec301,,,03/17/2026,Activated,,,Enabled,Visible,No,32f22cfe-be6b-4935-b49e-df2b538ec301
+27668aab-e1d0-44d7-97a4-57ab3e4b3796,Azure Multi-Factor Auth StrongAuthenticationService,10362207-5834-484b-abff-46a65a5759b6,,,03/17/2026,Activated,,,Enabled,Visible,No,10362207-5834-484b-abff-46a65a5759b6
+2774ac7f-a1de-43fd-8198-c83d69e0939f,Managed Service,66c6d0d1-f2e7-4a18-97a9-ed10f3347016,,,06/14/2023,Activated,,,Enabled,Visible,No,66c6d0d1-f2e7-4a18-97a9-ed10f3347016
+278a3ad3-1481-4b1f-be30-13f496eadaf4,Azure Graph,f69ca18c-b378-4276-9b81-8e948c63f01d,,,03/17/2026,Activated,,,Enabled,Visible,No,f69ca18c-b378-4276-9b81-8e948c63f01d
+27a06199-93b9-4931-b1a2-855f2d42f2e3,Microsoft Graph,00000003-0000-0000-c000-000000000000,,,04/29/2022,Activated,,,Enabled,Visible,No,"00000003-0000-0000-c000-000000000000/ags.windows.net, 00000003-0000-0000-c000-000000000000, https://canary.graph.microsoft.com, https://graph.microsoft.com, https://ags.windows.net, https://graph.microsoft.us, https://graph.microsoft.com/, https://dod-graph.microsoft.us, https://canary.graph.microsoft.com/, https://graph.microsoft.us/, https://dod-graph.microsoft.us/"
+2832c7ad-8883-432f-8ff1-cfc27ea644d4,Microsoft Container Registry,a2c52df3-cc14-4297-adc7-32eb79c9882c,,,03/17/2026,Activated,,,Enabled,Visible,No,a2c52df3-cc14-4297-adc7-32eb79c9882c
+289be8b0-a5f3-4817-b7c0-abe8facbd321,Microsoft.MileIQ,330e198b-630f-4830-a5fe-0ec92b179756,,,03/17/2026,Activated,,,Enabled,Visible,No,330e198b-630f-4830-a5fe-0ec92b179756
+28b1e393-0816-4e94-aab3-f5a6f93a430e,Azure Search Management,408992c7-2af6-4ff1-92e3-65b73d2b5092,,,06/25/2023,Activated,,,Enabled,Visible,No,408992c7-2af6-4ff1-92e3-65b73d2b5092
+291afb3d-f19e-4dee-bcc5-94d0fe7be213,12,bad90dcc-0470-4243-9742-bb573e59048d,,,03/17/2026,Activated,,,Enabled,Visible,No,bad90dcc-0470-4243-9742-bb573e59048d
+2926c3e6-60ac-40e1-a9a4-9dfbc65913c5,Microsoft Substrate Management,4c9bf263-eba1-4516-9f87-cac1c13a5330,,,03/17/2026,Activated,,,Enabled,Visible,No,4c9bf263-eba1-4516-9f87-cac1c13a5330
+295aee71-22e0-40bf-9359-dd425fb11591,Azure Machine Learning Services,b81589da-26c9-4b42-abdc-cbc98c0feecc,,,03/17/2026,Activated,,,Enabled,Visible,No,b81589da-26c9-4b42-abdc-cbc98c0feecc
+29762fcb-eaa1-40e0-b3e4-d53f-abb1df5b20a9,Azure Container Scale Sets - CS2,9e7be1bc-559e-4294-9bf6-20b46a7393f5,,,03/17/2026,Activated,,,Enabled,Visible,No,9e7be1bc-559e-4294-9bf6-20b46a7393f5
+299c3b7b-1e54-4c54-ab26-208bbe666640,Azure SQL Managed Instance to Azure AD Resource Provider,7de090a4-0445-445a-af56-d90f5d06205e,,,03/17/2026,Activated,,,Enabled,Visible,No,7de090a4-0445-445a-af56-d90f5d06205e
+29e375e8-3989-4476-8d2d-f935568e1b34,Compute Recommendation Service,e990c6fe-9073-45f4-a283-19c6c63cdd0c,,,03/17/2026,Activated,,,Enabled,Visible,No,e990c6fe-9073-45f4-a283-19c6c63cdd0c
+2a19db6f-40e2-4349-a222-74ffad485366,Backup Management Service,262044b1-e2ce-469f-a196-69ab7ada62d3,,,06/16/2023,Activated,,,Enabled,Visible,No,262044b1-e2ce-469f-a196-69ab7ada62d3
+2a209073-6a49-4f1f-b76d-040b881f1da0,Azure Smart Alerts,3af5a1e8-2459-45cb-8683-bcd6cccbcc13,,,06/09/2023,Activated,,,Enabled,Visible,No,3af5a1e8-2459-45cb-8683-bcd6cccbcc13
+2a24c308-5534-428c-95aa-06c3a0be3eb7,Lexis.com,24d43a38-175e-414d-b343-c01d89cad783,,,03/17/2026,Activated,,,Enabled,Visible,No,24d43a38-175e-414d-b343-c01d89cad783
+2a27dadc-e3e8-4fea-b99e-dc51818d6ee1,Storage Resource Provider,a6aa9161-5291-40bb-8c5c-923b567bee3b,,,06/08/2023,Activated,,,Enabled,Visible,No,a6aa9161-5291-40bb-8c5c-923b567bee3b
+2a3d25ca-b669-40ed-97b0-28d0e1e8e6c0,Microsoft Azure AD Identity Protection,a3dfc3c6-2c7d-4f42-aeec-b2877f9bce97,,,06/12/2023,Activated,,,Enabled,Visible,No,"a3dfc3c6-2c7d-4f42-aeec-b2877f9bce97, https://ipcapi-eu.azure.com, https://ipcapi-us.azure.com/, https://na.prod.graph.ipc.msidentity.com/, https://eu.prod.graph.ipc.msidentity.com/, https://jp.prod.graph.ipc.msidentity.com/, https://ipcapi-jp.azure.com/"
+2a99a091-efb6-42a1-a432-4517a9f7f5f9,Windows Azure Security Resource Provider,4f4b3f31-6b86-42d7-89b5-74a14b64f415,,,03/17/2026,Activated,,,Enabled,Visible,No,4f4b3f31-6b86-42d7-89b5-74a14b64f415
+2aadada3-6e2b-4836-bb4e-37f54aac44fb,GitHub Actions API,4435c199-c3da-46b9-a61d-76de3f2c9f82,,,06/09/2023,Activated,,,Enabled,Visible,No,4435c199-c3da-46b9-a61d-76de3f2c9f82
+2abfbf51-0e94-487b-a3ae-349c1f46af71,Azuresicks,9eed7ef2-ace8-4c4c-b32a-07bbb6f257ff,,,03/17/2026,Activated,,,Enabled,Visible,No,9eed7ef2-ace8-4c4c-b32a-07bbb6f257ff
+2ad2ec5e-141d-4a17-b6d9-a9671b6a4c55,Office365 Shell WCSS-Server Default,a68e1e61-ad4f-45b6-897d-0a1ea8786345,,,02/17/2026,Activated,,,Enabled,Visible,No,a68e1e61-ad4f-45b6-897d-0a1ea8786345
+2ae24700-c95d-471a-aa23-dd4a3d5bbb33,workspace,e0a4a73d-a887-4cca-9902-06df55e0e325,,,03/17/2026,Activated,,,Enabled,Visible,No,e0a4a73d-a887-4cca-9902-06df55e0e325
+2b23f240-e6d8-45aa-8d4b-83ccafbb74fc,Microsoft.ExtensibleRealUserMonitoring,43a7aab6-e774-4cbc-b184-1182c89ea556,,,03/17/2026,Activated,,,Enabled,Visible,No,43a7aab6-e774-4cbc-b184-1182c89ea556
+2bdf3830-435d-492d-a46a-cb0ae219a424,Azure Container Scale Sets - CS2,971e5d8f-2462-4f22-b16d-0428ccdf17ce,,,03/17/2026,Activated,,,Enabled,Visible,No,971e5d8f-2462-4f22-b16d-0428ccdf17ce
+2c0b51a2-a004-4abe-8754-6f8d893f105f,Azure AD Identity Governance - Directory Management,f6d351d9-3030-4a3e-9288-1a44fce54dcd,,,03/17/2026,Activated,,,Enabled,Visible,No,f6d351d9-3030-4a3e-9288-1a44fce54dcd
+2c0e69d9-6b4d-4239-ad4f-11b61b22d534,Office365 Shell SS-Server,e8bdeda8-b4a3-4eed-b307-5e2456238a77,,,06/19/2023,Activated,,,Enabled,Visible,No,"https://ss.wwprod.officeshell.core.microsoft, e8bdeda8-b4a3-4eed-b307-5e2456238a77, https://suite.office.net"
+2c5d9fbb-6c85-4203-a386-88953c81087e,Microsoft Office 365 Portal,e9874966-7dd2-4ad2-928c-c518490bb5d3,,,03/17/2026,Activated,,,Enabled,Visible,No,e9874966-7dd2-4ad2-928c-c518490bb5d3
+2c6e4dd9-a4b0-4d80-ae64-c7431fb7467f,Azure Machine Learning Services Asset Notification,818a8c03-18ff-4723-9fd5-11104505a5c5,,,03/17/2026,Activated,,,Enabled,Visible,No,818a8c03-18ff-4723-9fd5-11104505a5c5
+2ca64f19-a09e-444d-b858-51d7db6a2f7b,Linkedin,3a28f179-c904-46e0-93a2-08bbc66fd993,,,03/17/2026,Activated,,,Enabled,Visible,No,3a28f179-c904-46e0-93a2-08bbc66fd993
+2cc16d9b-6f77-4ec0-a9f2-9cde3b8de4c6,Microsoft Defender For Cloud XDR,8da6c3c3-2415-4e89-b5a6-d82078aff81e,,,03/17/2026,Activated,,,Enabled,Visible,No,8da6c3c3-2415-4e89-b5a6-d82078aff81e
+2cdd7ec1-5a21-42fd-9350-6aab10542d0b,Azure Cognitive Search,45ccef87-78d2-4ca1-ad79-d8ccf009c1de,,,03/17/2026,Activated,,,Enabled,Visible,No,45ccef87-78d2-4ca1-ad79-d8ccf009c1de
+2cdd9734-654c-4776-a237-64ef487bbc68,Azure Guest Container Update Manager,60e01ed1-d628-4c46-9031-44ac8b95ccc9,,,03/17/2026,Activated,,,Enabled,Visible,No,60e01ed1-d628-4c46-9031-44ac8b95ccc9
+2cf7ac9d-d1b6-4b99-91e5-97644ee6a088,Azns AAD Webhook,461e8683-5575-4561-ac7f-899cc907d62a,,,06/09/2023,Activated,,,Enabled,Visible,No,461e8683-5575-4561-ac7f-899cc907d62a
+2d0abee7-67e1-4cf9-b88f-d7d23d300f0e,Hyper-V Recovery Manager,74e1eeb9-5a7c-41ae-9e74-b793855f85e1,,,03/17/2026,Activated,,,Enabled,Visible,No,74e1eeb9-5a7c-41ae-9e74-b793855f85e1
+2d0d7531-3a8a-4cc6-bc56-8891754bd8e0,Liftr Datadog RPaaS,00514e87-7f17-4c05-b91b-90fe133e849f,,,03/16/2026,Activated,,,Enabled,Visible,No,00514e87-7f17-4c05-b91b-90fe133e849f
+2d290efd-ef67-4501-85fd-35951737d279,Azure Compute,95253ab7-71d6-4e08-a31a-f829cf831b47,,,03/17/2026,Activated,,,Enabled,Visible,No,95253ab7-71d6-4e08-a31a-f829cf831b47
+2d2b442b-9015-4d17-9884-93ff9c52ce8b,Quickbooks Other Intuit Service Intuit App Center,4c7096d6-ea4f-48d9-9613-2de6a011f5f1,,,03/17/2026,Activated,,,Enabled,Visible,No,4c7096d6-ea4f-48d9-9613-2de6a011f5f1
+2d5025a7-a7a4-4c9f-9e18-bd3b52154402,Autonomous Development Platform,f2d395a2-78c8-4670-9e5d-bdf04d6c4b54,,,03/17/2026,Activated,,,Enabled,Visible,No,f2d395a2-78c8-4670-9e5d-bdf04d6c4b54
+2d94c8ed-9ca1-45bf-9f1a-f7231af5150e,Liftr-DT-FPA-WW1-AME,ac2bca53-3965-411c-a3d3-cf0d432a275f,,,03/17/2026,Activated,,,Enabled,Visible,No,ac2bca53-3965-411c-a3d3-cf0d432a275f
+2da5144c-4423-485e-961c-df6b63659ad4,Microsoft Monitoring Account Management,af53b171-08d6-464a-8663-e40a5c44eafa,,,03/17/2026,Activated,,,Enabled,Visible,No,af53b171-08d6-464a-8663-e40a5c44eafa
+2df4cf4d-3549-4311-9365-ebc1c93f24b6,ViewPoint,4f867550-58ec-4344-9c2e-d5e66c483aac,,,03/17/2026,Activated,,,Enabled,Visible,No,4f867550-58ec-4344-9c2e-d5e66c483aac
+2e004ba9-e8c9-4058-9517-fbc0b8da6a36,Azure Edge Zones storage backend,05d97c70-cb7c-4e66-8138-d5ca7c59d206,,,06/08/2023,Activated,,,Enabled,Visible,No,05d97c70-cb7c-4e66-8138-d5ca7c59d206
+2e1d0592-fb66-4d0e-835f-854bbc69d83b,Azure AD Identity Governance - Directory Management,f6d351d9-3030-4a3e-9288-1a44fce54dcd,,,03/17/2026,Activated,,,Enabled,Visible,No,f6d351d9-3030-4a3e-9288-1a44fce54dcd
+2e7caee3-a90f-4c2e-8bc6-fe4dd333a104,K8 Bridge,319f651f-7ddb-4fc6-9857-7aef9250bd05,,,06/29/2023,Activated,,,Enabled,Visible,No,319f651f-7ddb-4fc6-9857-7aef9250bd05
+2e8dbdba-1f00-473f-b643-669b921cb3d3,Azure Data Warehouse Polybase,7b952e04-3f7a-4fd3-b839-03ffd2ecb1bf,,,03/17/2026,Activated,,,Enabled,Visible,No,7b952e04-3f7a-4fd3-b839-03ffd2ecb1bf
+2e9d5459-4a06-4ccb-9d79-e4f594f6e881,AAD Request Verification Service - PROD,532932c3-2cda-44f3-98e1-d49941f497f6,,,03/17/2026,Activated,,,Enabled,Visible,No,532932c3-2cda-44f3-98e1-d49941f497f6
+2ea3a9c8-18c5-4370-8fa1-25a6b6fdd584,Azure Management Groups,f2c304cf-8e7e-4c3f-8164-16299ad9d272,,,06/18/2023,Activated,,,Enabled,Visible,No,f2c304cf-8e7e-4c3f-8164-16299ad9d272
+2ebdf722-2eaa-4bd1-9c43-69fadc3c7f8c,Application Assessment,32abb148-9710-4bc5-a650-be0228733979,,,03/17/2026,Activated,,,Enabled,Visible,No,32abb148-9710-4bc5-a650-be0228733979
+2ec986fd-70c2-4a9e-9287-534e051ab2c7,M365 Admin Services,6b91db1b-f05b-405a-a0b2-e3f60b28d645,,,06/19/2023,Activated,,,Enabled,Visible,No,"6b91db1b-f05b-405a-a0b2-e3f60b28d645, https://recommendations.microsoft.com, https://m365adminservices.microsoft.com"
+2ecb9ea4-8394-4b3d-9ef8-3046e2ec0c8b,EventGrid Data API,be71ee66-1a3e-4dbc-b65d-81d0e935a98e,,,03/17/2026,Activated,,,Enabled,Visible,No,be71ee66-1a3e-4dbc-b65d-81d0e935a98e
+2eeefab8-e363-45b3-8d00-03d579f990c5,Microsoft Intune IW Service,855b46b2-2c30-4810-96a3-2950e49fd270,,,03/17/2026,Activated,,,Enabled,Visible,No,855b46b2-2c30-4810-96a3-2950e49fd270
+2ef16743-c7e7-4bb8-b592-577e18448757,Azure Key Vault Managed HSM Key Governance Service,658bc1d0-03a3-4a8a-9899-fbe0e28e0a0f,,,03/17/2026,Activated,,,Enabled,Visible,No,658bc1d0-03a3-4a8a-9899-fbe0e28e0a0f
+2f46f9d4-fbee-4493-b35a-8ffb70b2371c,Microsoft Mixed Reality,4450615f-ed28-4751-9801-e44ae4761aa6,,,03/17/2026,Activated,,,Enabled,Visible,No,4450615f-ed28-4751-9801-e44ae4761aa6
+2f5052ad-7f7b-4968-b0ad-938de2aec209,ADP,ffaed797-2d95-47e8-adb4-7b09bd456e3a,,,03/17/2026,Activated,,,Enabled,Visible,No,ffaed797-2d95-47e8-adb4-7b09bd456e3a
+2f7a8fe6-d467-40dc-baaa-869fdbf0d3ef,console-m365d,b9a35640-8443-47f9-a132-5f2116a926fa,,,03/17/2026,Activated,,,Enabled,Visible,No,b9a35640-8443-47f9-a132-5f2116a926fa
+2f817854-f2e4-43c0-95a3-eb210d543aa1,Microsoft Azure Container Apps,b945f59b-1491-422d-a399-d378845e870d,,,03/17/2026,Activated,,,Enabled,Visible,No,b945f59b-1491-422d-a399-d378845e870d
+2ae24700-c95d-471a-aa23-dd4a3d5bbb33,Azure PHP Workloads Management,956d0409-2046-4490-bdaf-0fc63b3a4f62,,,03/17/2026,Activated,,,Enabled,Visible,No,956d0409-2046-4490-bdaf-0fc63b3a4f62
+2ebdf722-2eaa-4bd1-9c43-69fadc3c7f8c,IAM TenantCrawler,66244124-575c-4284-92bc-fdd00e669cea,,,06/15/2023,Activated,,,Enabled,Visible,No,66244124-575c-4284-92bc-fdd00e669cea
+2ec986fd-70c2-4a9e-9287-534e051ab2c7,Azure Machine Learning Authorization App 1,22998d62-d046-4882-b601-6803c469f37f,,,03/17/2026,Activated,,,Enabled,Visible,No,22998d62-d046-4882-b601-6803c469f37f
+2ecb9ea4-8394-4b3d-9ef8-3046e2ec0c8b,EventGrid Data API,be71ee66-1a3e-4dbc-b65d-81d0e935a98e,,,03/17/2026,Activated,,,Enabled,Visible,No,be71ee66-1a3e-4dbc-b65d-81d0e935a98e
+2eeefab8-e363-45b3-8d00-03d579f990c5,Microsoft Intune IW Service,855b46b2-2c30-4810-96a3-2950e49fd270,,,03/17/2026,Activated,,,Enabled,Visible,No,855b46b2-2c30-4810-96a3-2950e49fd270
+2ef16743-c7e7-4bb8-b592-577e18448757,Azure Key Vault Managed HSM Key Governance Service,658bc1d0-03a3-4a8a-9899-fbe0e28e0a0f,,,03/17/2026,Activated,,,Enabled,Visible,No,658bc1d0-03a3-4a8a-9899-fbe0e28e0a0f
+2f46f9d4-fbee-4493-b35a-8ffb70b2371c,Microsoft Mixed Reality,4450615f-ed28-4751-9801-e44ae4761aa6,,,03/17/2026,Activated,,,Enabled,Visible,No,4450615f-ed28-4751-9801-e44ae4761aa6
+2f5052ad-7f7b-4968-b0ad-938de2aec209,ADP,ffaed797-2d95-47e8-adb4-7b09bd456e3a,,,03/17/2026,Activated,,,Enabled,Visible,No,ffaed797-2d95-47e8-adb4-7b09bd456e3a
+2f7a8fe6-d467-40dc-baaa-869fdbf0d3ef,Azure Monitor System,2bfadfd4-5369-444e-921d-99d5eedfd63e,,,03/17/2026,Activated,,,Enabled,Visible,No,2bfadfd4-5369-444e-921d-99d5eedfd63e
+2f817854-f2e4-43c0-95a3-eb210d543aa1,IPSubstrate,4c8f074c-e32b-4ba7-b072-0f39d71daf51,,,03/17/2026,Activated,,,Enabled,Visible,No,4c8f074c-e32b-4ba7-b072-0f39d71daf51
+2ff0e74c-1030-4feb-8120-bc48145a0c04,Azscsp-1688038210495,25361c9b-387e-4173-8652-002ef4d0bff0,,,06/29/2023,Activated,,,Enabled,Visible,No,25361c9b-387e-4173-8652-002ef4d0bff0
+2ff1563e-0b61-453f-8f0e-1df4141c453d,Microsoft Visual Studio Services API,c94c3dd8-3365-4a40-9c14-26cf4d62352d,,,03/17/2026,Activated,,,Enabled,Visible,No,c94c3dd8-3365-4a40-9c14-26cf4d62352d
+301cf706-3608-4f55-a1d1-0933e5d179dc,Azure Machine Learning Services Asset Notification,8bf357d0-461c-41c2-a6bc-56fcaf027fe2,,,03/17/2026,Activated,,,Enabled,Visible,No,8bf357d0-461c-41c2-a6bc-56fcaf027fe2
+30b47c74-1097-4adc-8730-715b7389fd51,OMSAuthorizationServicePROD,696d3ca3-408c-4487-9e3d-885d242a479b,,,03/17/2026,Activated,,,Enabled,Visible,No,696d3ca3-408c-4487-9e3d-885d242a479b
+30c3b959-0fe8-41e1-9ad3-44e7f1009a5d,Vault,994e04e6-df11-4792-925e-1c199642f93f,,,03/17/2026,Activated,,,Enabled,Visible,No,994e04e6-df11-4792-925e-1c199642f93f
+30d88658-0fb7-49c9-b3f3-2c81ede7aa1d,Azure SQL Database,cba2561d-6f26-4347-a7f6-42ee7e36dc90,,,03/17/2026,Activated,,,Enabled,Visible,No,cba2561d-6f26-4347-a7f6-42ee7e36dc90
+310a6222-5927-4449-9c80-1ed548e50b83,Hybrid Connectivity RP,e18cedde-9458-482f-9dd1-558c597ac42e,,,06/24/2023,Activated,,,Enabled,Visible,No,"e18cedde-9458-482f-9dd1-558c597ac42e, api://e18cedde-9458-482f-9dd1-558c597ac42e"
+310b5505-fda0-43e5-8366-091beb14f934,O365 Demeter,d3bb437f-d2bd-4e20-8c3a-a84c806b1911,,,03/17/2026,Activated,,,Enabled,Visible,No,d3bb437f-d2bd-4e20-8c3a-a84c806b1911
+314c9315-ed50-4a87-b737-a49d2d2bfb5b,Azure AD Application Proxy,0ad7573b-ebb4-4b6f-9f59-e9641488f437,,,03/17/2026,Activated,,,Enabled,Visible,No,0ad7573b-ebb4-4b6f-9f59-e9641488f437
+318e07c1-da91-4480-8a3f-9f75b32c9deb,Audit GraphAPI Application,4f8a3af9-d3da-4531-94aa-124e9794cddb,,,03/17/2026,Activated,,,Enabled,Visible,No,4f8a3af9-d3da-4531-94aa-124e9794cddb
+31e1a4d8-6608-4220-a370-d9a526387c67,Microsoft Azure Policy Insights,ba174709-6b26-4fed-8f93-98a6d5a450c1,,,03/17/2026,Activated,,,Enabled,Visible,No,ba174709-6b26-4fed-8f93-98a6d5a450c1
+31e2c8a8-3f17-4b70-a520-c176dd5c5f7b,Azure Monitor Log Search Alerts,d54c0091-2dcc-4c92-8c0f-86e163445407,,,03/17/2026,Activated,,,Enabled,Visible,No,d54c0091-2dcc-4c92-8c0f-86e163445407
+320403c7-26f1-4903-8000-b5862ed87a63,Microsoft.CustomProviders RP,e86d396c-30b5-45cf-a2df-4815424d1903,,,03/17/2026,Activated,,,Enabled,Visible,No,e86d396c-30b5-45cf-a2df-4815424d1903
+32249ff5-6965-4def-8d72-e25b1f0bea4e,Azure Backup NRP Application,48c0cc08-8a2f-4349-886d-bafe0e26005e,,,03/17/2026,Activated,,,Enabled,Visible,No,48c0cc08-8a2f-4349-886d-bafe0e26005e
+323164c2-00ff-44a0-8fe5-74ddc7a74b3d,Office 365 Configure,ba277803-fbdf-4844-b406-a3f904265656,,,03/17/2026,Activated,,,Enabled,Visible,No,ba277803-fbdf-4844-b406-a3f904265656
+323af725-4808-4898-976b-9732fb91afea,Azure Spring Cloud Resource Provider,c3394b3d-491c-4db3-8b22-7dfad6ac50f6,,,03/17/2026,Activated,,,Enabled,Visible,No,c3394b3d-491c-4db3-8b22-7dfad6ac50f6
+325584a5-724a-4ba9-b17c-6991a2174855,Intuit Online Payroll,958d2f19-e453-47d8-bd89-7f6ed9f61880,,,03/17/2026,Activated,,,Enabled,Visible,No,958d2f19-e453-47d8-bd89-7f6ed9f61880
+3261b2a9-5ea7-49af-9442-dd7799c333b9,Microsoft Azure Container Apps - Data Plane,d3d2296f-425b-4ae4-9b59-62ec0468836b,,,03/17/2026,Activated,,,Enabled,Visible,No,d3d2296f-425b-4ae4-9b59-62ec0468836b
+32881ee0-6d67-40c2-a566-31edf752d833,Centralized Deployment,4b7b5809-5309-4f44-92a2-6c349093db97,,,03/17/2026,Activated,,,Enabled,Visible,No,4b7b5809-5309-4f44-92a2-6c349093db97
+32bff6ae-9e39-4ecb-9c8b-6b358de4c8f5,Microsoft_Azure_Support,09a8af9b-5d87-43dd-8b6d-676f79f3614b,,,03/17/2026,Activated,,,Enabled,Visible,No,09a8af9b-5d87-43dd-8b6d-676f79f3614b
+32c6d10a-2f0f-4d21-8ac4-c625cd658450,Office 365 SharePoint Online,ea379c04-926f-46d4-b3f1-3755b13b2835,,,03/17/2026,Activated,,,Enabled,Visible,No,ea379c04-926f-46d4-b3f1-3755b13b2835
+32d986ca-e532-476c-b5f7-6c2329ad3d47,AzureQuantum,41d863de-8768-442a-8da1-d9a5c8588cfa,,,03/17/2026,Activated,,,Enabled,Visible,No,41d863de-8768-442a-8da1-d9a5c8588cfa
+330fdb7b-33db-48d5-b267-c3317dbddc43,Azure Machine Learning OpenAI,3d5fe3ec-8e44-46cd-b65b-2da429ac8cad,,,03/17/2026,Activated,,,Enabled,Visible,No,3d5fe3ec-8e44-46cd-b65b-2da429ac8cad
+33565fd0-af62-4766-9c33-933294589643,Exchange Office Graph Client for AAD - Noninteractive,a7e9c98b-4b0a-41be-a6dc-6d40c0c8a557,,,03/17/2026,Activated,,,Enabled,Visible,No,a7e9c98b-4b0a-41be-a6dc-6d40c0c8a557
+336d28fe-5379-43f4-8918-043b7dadb16d,Metrics Monitor API,8cc12e9d-91aa-4258-810a-08a8ffb680f3,,,03/17/2026,Activated,,,Enabled,Visible,No,8cc12e9d-91aa-4258-810a-08a8ffb680f3
+33823d66-cbc9-4613-baeb-1bfcf8a74c06,Azure Credential Configuration Endpoint Service,6f1cd867-63f9-4edd-8f47-d0f19734b352,,,03/17/2026,Activated,,,Enabled,Visible,No,6f1cd867-63f9-4edd-8f47-d0f19734b352
+33e95467-deff-4b61-a0be-83d601f1fb78,MarketplaceAPI ISV,01c46ed1-156b-4a63-8899-fb207a53d3f9,,,03/17/2026,Activated,,,Enabled,Visible,No,01c46ed1-156b-4a63-8899-fb207a53d3f9
+3415238a-2ac3-46ae-904d-30450fdd734f,HIS AAD Private Clouds App,df5d4ff0-69a4-4956-a015-c5e14c62a00d,,,03/17/2026,Activated,,,Enabled,Visible,No,df5d4ff0-69a4-4956-a015-c5e14c62a00d
+34532b88-a038-432e-a597-2a10e18764b7,AzNet Security Guard,367d1639-8b02-4e39-b215-ae7b79075ff2,,,03/17/2026,Activated,,,Enabled,Visible,No,367d1639-8b02-4e39-b215-ae7b79075ff2
+34618f80-986b-462e-aea6-082b8ec152e8,Microsoft Device Management Checkin,ca0a114d-6fbc-46b3-90fa-2ec954794ddb,,,06/11/2023,Activated,,,Enabled,Visible,No,"ca0a114d-6fbc-46b3-90fa-2ec954794ddb, https://checkin.dm-selfhost.microsoft.com, https://checkin.dm-beta.microsoft.com, https://checkin.dm.microsoft.com, https://checkin.dm-mig.microsoft.com"
+349ea92d-b41c-4938-9e08-f33e805d8cf2,Microsoft Graph,5c2bbe19-6aca-4300-ab77-69c3aedb1353,,,03/17/2026,Activated,,,Enabled,Visible,No,5c2bbe19-6aca-4300-ab77-69c3aedb1353
+3565370b-068c-4537-baa0-5aa99fd5e429,Azure Device Update,7a60c6ad-c8d4-470c-aa50-f15da39a641d,,,03/17/2026,Activated,,,Enabled,Visible,No,7a60c6ad-c8d4-470c-aa50-f15da39a641d
+3570f8fe-79f0-435e-a5e1-bb6e30b850d9,Compute Usage Provider,a303894e-f1d8-4a37-bf10-67aa654a0596,,,06/09/2023,Activated,,,Enabled,Visible,No,a303894e-f1d8-4a37-bf10-67aa654a0596
+357ace20-210d-4114-b717-6da1e31d7b8d,Microsoft Cloud App Security,8446158a-a89e-4328-8465-98c82e78656a,,,03/17/2026,Activated,,,Enabled,Visible,No,8446158a-a89e-4328-8465-98c82e78656a
+358ad374-c290-4192-bf3d-1e747dcdd8f2,Azure Maps Resource Provider,608f6f31-fed0-4f7b-809f-90f6c9b3de78,,,06/14/2023,Activated,,,Enabled,Visible,No,608f6f31-fed0-4f7b-809f-90f6c9b3de78
+35dd85f8-50a2-46da-9e09-abae43d1af77,workspace,53ad8a64-bcd1-4c96-9cd5-45d5a891d7d2,,,06/11/2023,Activated,Managed By Microsoft,,Enabled,Visible,No,"53ad8a64-bcd1-4c96-9cd5-45d5a891d7d2, https://identity.azure.net/SG9ProqSVjAgFqPic7og948jf4ByCoVugeDe+6n/sPA="
+35fba203-22a3-4f15-b407-92651253bba0,Azure Machine Learning OpenAI,3d5fe3ec-8e44-46cd-b65b-2da429ac8cad,,,03/17/2026,Activated,,,Enabled,Visible,No,3d5fe3ec-8e44-46cd-b65b-2da429ac8cad
+36271e13-a556-4235-ad11-734968b7349c,Liftr-SW-FPA-WW1-AME,1d2aa03b-849a-4fd4-8c53-a868349311ad,,,03/17/2026,Activated,,,Enabled,Visible,No,1d2aa03b-849a-4fd4-8c53-a868349311ad
+36430e6c-51e9-4574-a3db-bef473a9fcc1,Microsoft Partner,b4c499bf-a977-44d6-a097-66c136f8c092,,,03/17/2026,Activated,,,Enabled,Visible,No,b4c499bf-a977-44d6-a097-66c136f8c092
+366a9dd9-2158-45bb-b738-7b8de0c8f599,Microsoft Mobile Application Management Backend,354b5b6d-abd6-4736-9f51-1be80049b91f,,,09/14/2023,Activated,,,Enabled,Visible,No,354b5b6d-abd6-4736-9f51-1be80049b91f
+369c0b2e-dc8e-4828-8056-5a7a0576fb0b,Azure Time Series Insights,3a881107-0ad0-4826-b288-451f829bd625,,,03/17/2026,Activated,,,Enabled,Visible,No,3a881107-0ad0-4826-b288-451f829bd625
+36c9a385-5b1d-462b-90dd-435db774739e,Microsoft.Azure.DomainRegistration,e44f4544-cc6b-4aee-aa33-a491da5e4c3c,,,03/17/2026,Activated,,,Enabled,Visible,No,e44f4544-cc6b-4aee-aa33-a491da5e4c3c
+36fa1b47-aa17-4526-98ce-4525a9def05d,Azure Hilo cluster API access,5ddf5f64-9135-47e8-ab25-12cf18804b0c,,,03/17/2026,Activated,,,Enabled,Visible,No,5ddf5f64-9135-47e8-ab25-12cf18804b0c
+3705de64-6e1a-4b4e-9acd-65e054dc4e3f,Azure AD Application Proxy,47ee738b-3f1a-4fc7-ab11-37e4822b007e,,,06/11/2023,Activated,,,Enabled,Visible,No,"https://cloudwebappproxy.net/, 47ee738b-3f1a-4fc7-ab11-37e4822b007e, https://public.msgraph.msappproxy.net:8082/, https://public.msgraph.msappproxy.net/, https://proxy.cloudwebappproxy.net/registerapp, https://canary.msgraph.msappproxy.net/, https://canary.msgraph.msappproxy.net:8082/, https://wcus1.msgraph.msappproxy.net/, https://wcus1.msgraph.msappproxy.net:8082/, https://aus1.msgraph.msappproxy.net/, https://aus1.msgraph.msappproxy.net:8082/, https://asia1.msgraph.msappproxy.net/, https://asia1.msgraph.msappproxy.net:8082/, https://eur1.msgraph.msappproxy.net/, https://eur1.msgraph.msappproxy.net:8082/, https://nam1.msgraph.msappproxy.net/, https://nam1.msgraph.msappproxy.net:8082/"
+37120dd1-e140-47ab-93bb-fb4df86ccd54,Azure Key Vault Managed HSM,5c1a28de-14f1-49c4-980a-f0ac20de1cfa,,,03/17/2026,Activated,,,Enabled,Visible,No,5c1a28de-14f1-49c4-980a-f0ac20de1cfa
+3720f0f1-6326-4af5-8348-8a0bea41d64c,Azure SQL Managed Instance to Microsoft.Network,76c7f279-7959-468f-8943-3954880e0d8c,,,03/17/2026,Activated,,,Enabled,Visible,No,76c7f279-7959-468f-8943-3954880e0d8c
+37270fae-cfa4-4f80-842b-8c628f1911c7,Azure Percept Resource Provider,730ff412-7e5e-4c2c-adc7-19584f191b4e,,,03/17/2026,Activated,,,Enabled,Visible,No,730ff412-7e5e-4c2c-adc7-19584f191b4e
+374655fc-82f0-4adb-8e46-271ab556ca43,Microsoft Azure AD Identity Protection,a3dfc3c6-2c7d-4f42-aeec-b2877f9bce97,,,06/12/2023,Activated,,,Enabled,Visible,No,"a3dfc3c6-2c7d-4f42-aeec-b2877f9bce97, https://ipcapi-eu.azure.com, https://ipcapi-us.azure.com/, https://na.prod.graph.ipc.msidentity.com/, https://eu.prod.graph.ipc.msidentity.com/, https://jp.prod.graph.ipc.msidentity.com/, https://ipcapi-jp.azure.com/"
+37a5a884-0d0d-47f2-a5a9-21912c31a2ae,Azure AD Identity Protection,607baff9-7f04-4c0e-8471-88d9607d0d12,,,03/17/2026,Activated,,,Enabled,Visible,No,607baff9-7f04-4c0e-8471-88d9607d0d12
+37e1a67d-27ea-4577-b294-6f7d9bcd18ea,Azure Backup NRP Application,48c0cc08-8a2f-4349-886d-bafe0e26005e,,,03/17/2026,Activated,,,Enabled,Visible,No,48c0cc08-8a2f-4349-886d-bafe0e26005e
+37e6c3dd-122b-49f1-b433-668eb2d63973,Intune DiagnosticService,b694927b-8c60-4a64-b966-e6a711279db2,,,03/17/2026,Activated,,,Enabled,Visible,No,b694927b-8c60-4a64-b966-e6a711279db2
+37f8f4da-67c7-430e-956f-1a4934517797,AzureBackupReporting,f2361624-0f48-49a2-b13e-3657213b014b,,,03/17/2026,Activated,,,Enabled,Visible,No,f2361624-0f48-49a2-b13e-3657213b014b
+381b18cd-46ff-4dcc-b2e4-e2420ae89b83,Windows 365,581440b2-ce3e-4522-a79d-cd24693cb8d8,,,03/17/2026,Activated,,,Enabled,Visible,No,581440b2-ce3e-4522-a79d-cd24693cb8d8
+3829fbe8-0162-43e1-b091-c9218c91dda1,Mdm,fb335315-4164-4c92-9888-5f419b8effb4,,,03/17/2026,Activated,,,Enabled,Visible,No,fb335315-4164-4c92-9888-5f419b8effb4
+384546ac-b949-414f-a5a2-dd2479f45e92,Compute Artifacts Publishing Service,caaee48e-caa0-47f4-9875-81eb838d38ed,,,03/17/2026,Activated,,,Enabled,Visible,No,caaee48e-caa0-47f4-9875-81eb838d38ed
+3865e23c-19f5-4902-bdd8-4316a0958b9e,Microsoft Invitation Acceptance Portal,75210151-d86a-4cc0-8e10-d795dfea3ea0,,,03/17/2026,Activated,,,Enabled,Visible,No,75210151-d86a-4cc0-8e10-d795dfea3ea0
+387536a1-9653-46ee-b4b7-7af05695babd,Windows Azure Active Directory,00000002-0000-0000-c000-000000000000,,,04/29/2022,Activated,,,Enabled,Visible,No,"https://graph.windows.net, 00000002-0000-0000-c000-000000000000/graph.microsoftazure.us, 00000002-0000-0000-c000-000000000000/graph.windows.net, 00000002-0000-0000-c000-000000000000/directory.windows.net, 00000002-0000-0000-c000-000000000000, https://graph.windows.net/, https://graph.microsoftazure.us"
+38d38c88-7bcc-4989-9f16-5132aab00737,AzNS EventHub Action,eae885d8-6b9c-4bb2-8562-c8b2bbdd73f6,,,03/17/2026,Activated,,,Enabled,Visible,No,eae885d8-6b9c-4bb2-8562-c8b2bbdd73f6
+38f203f2-afa5-4663-90f8-4b45bbe69c9c,Skype for Business Online,00000004-0000-0ff1-ce00-000000000000,,,06/11/2023,Activated,,,Enabled,Visible,No,"00000004-0000-0ff1-ce00-000000000000/*.infra.lync.com, 00000004-0000-0ff1-ce00-000000000000/*.online.lync.com, 00000004-0000-0ff1-ce00-000000000000, https://api.skypeforbusiness.com/"
+39872e6e-80c3-4600-93a8-d207b70707d7,Quickbooks Other Intuit Service Intuit App Center,4c7096d6-ea4f-48d9-9613-2de6a011f5f1,,,03/17/2026,Activated,,,Enabled,Visible,No,4c7096d6-ea4f-48d9-9613-2de6a011f5f1
+3989c701-7deb-444e-bd4f-f9f51bcf1520,Azure Service Connector Resource Provider,54b75f7a-df53-4687-84d5-016db77d5e00,,,03/17/2026,Activated,,,Enabled,Visible,No,54b75f7a-df53-4687-84d5-016db77d5e00
+39c42aec-f57b-42df-9fde-c5efc0b3f38b,James-122,180ea131-b555-45dd-9eda-2b2861bbb949,,,03/17/2026,Activated,,,Enabled,Visible,No,180ea131-b555-45dd-9eda-2b2861bbb949
+39cc9a0e-a04b-4887-bff9-187edd110eaf,Azure Machine Learning Singularity,35ef02a5-7c4e-481f-af1a-87809aa1b897,,,03/17/2026,Activated,,,Enabled,Visible,No,35ef02a5-7c4e-481f-af1a-87809aa1b897
+3a9249c6-1676-4125-b488-eaf342ed50c4,ClusterConfigToArcZone,c84cc767-774d-41b8-9494-b30d581ab868,,,03/17/2026,Activated,,,Enabled,Visible,No,c84cc767-774d-41b8-9494-b30d581ab868
+3a928c16-73e2-45e0-a433-f276d4f7452f,Microsoft Power Platform Service,39662d89-bcad-4d95-967b-6eb0efb2637a,,,03/17/2026,Activated,,,Enabled,Visible,No,39662d89-bcad-4d95-967b-6eb0efb2637a
+3ab9ccde-18b8-480e-8349-294871e90f85,Event Hub MSI App,6201d19e-14fb-4472-a2d6-5634a5c97568,,,06/11/2023,Activated,,,Enabled,Visible,No,6201d19e-14fb-4472-a2d6-5634a5c97568
+3ac91080-42fb-4011-be0b-8cf51a295ada,Azure SQL Database Backup To Azure Backup Vault,e4ab13ed-33cb-41b4-9140-6e264582cf85,,,06/11/2023,Activated,,,Enabled,Visible,No,e4ab13ed-33cb-41b4-9140-6e264582cf85
+3afec51b-079c-44ad-b91b-8e798c4993cf,Azure AD Identity Protection,c9fa2796-22af-412b-beaf-ffd68e58bc58,,,03/17/2026,Activated,,,Enabled,Visible,No,c9fa2796-22af-412b-beaf-ffd68e58bc58
+3b243764-1da8-47ff-9156-5776af1a9f9a,Azure Graph,9c10574c-658e-43ca-a976-1ef78b315755,,,03/17/2026,Activated,,,Enabled,Visible,No,9c10574c-658e-43ca-a976-1ef78b315755
+3b46b453-6179-49c8-9e40-e2dedce8e807,Azure Cosmos DB,661d8756-be74-4a8a-a112-898f8c88911c,,,03/17/2026,Activated,,,Enabled,Visible,No,661d8756-be74-4a8a-a112-898f8c88911c
+3b67c749-b9f3-4b26-8bdb-e9efcd85595a,MicrosoftMigrateProject,aa9f0153-cde6-4bc5-a4df-7356f38eb488,,,03/17/2026,Activated,,,Enabled,Visible,No,aa9f0153-cde6-4bc5-a4df-7356f38eb488
+3b9339eb-0f1b-4a93-ae0d-bff04d6358cc,FRPGatewayProd,50076383-52dc-4679-a94c-94a69a71659e,,,03/17/2026,Activated,,,Enabled,Visible,No,50076383-52dc-4679-a94c-94a69a71659e
+3c390f2f-7219-4fba-b993-26da203ef5cc,Azure Machine Learning OpenAI,cdd27165-077d-4be5-bac0-7764b2c7d644,,,03/17/2026,Activated,,,Enabled,Visible,No,cdd27165-077d-4be5-bac0-7764b2c7d644
+3c9e0673-270a-4f16-9bb9-092aa8373669,Azure Cosmos DB,5ac7208e-44a6-4f1b-be18-166eb8d75170,,,03/17/2026,Activated,,,Enabled,Visible,No,5ac7208e-44a6-4f1b-be18-166eb8d75170
+3cc73274-119a-4907-93f5-7c1b3cebfbdb,Azure Edge Zones storage,1609d3a1-0db2-4818-b854-fe1614f0718a,,,06/08/2023,Activated,,,Enabled,Visible,No,"1609d3a1-0db2-4818-b854-fe1614f0718a, https://edgestorage.azure.com"
+3ccfa7cf-b475-4dc7-91a4-788b352afcbb,Azure Edge Zones storage,b68acb03-f51a-42fb-b3e0-89b679fad9a6,,,03/17/2026,Activated,,,Enabled,Visible,No,b68acb03-f51a-42fb-b3e0-89b679fad9a6
+3d2af562-d3aa-4e4f-9e37-01e17fab80ae,Office365DirectorySynchronizationService,7c37bb28-08d8-465f-ab6f-ea07ee0c80b4,,,03/17/2026,Activated,,,Enabled,Visible,No,7c37bb28-08d8-465f-ab6f-ea07ee0c80b4
+3d78922e-a6cd-4810-b1d0-5416ec26d841,Azure SQL Managed Instance to Microsoft.Network,76c7f279-7959-468f-8943-3954880e0d8c,,,06/11/2023,Activated,,,Enabled,Visible,No,76c7f279-7959-468f-8943-3954880e0d8c
+3d8ba715-bb47-4227-9a4d-ee2a032311de,Azure Cosmos DB Virtual Network To Network Resource Provider,846960ed-ce56-49cf-8b18-f92cd08fae49,,,03/17/2026,Activated,,,Enabled,Visible,No,846960ed-ce56-49cf-8b18-f92cd08fae49
+3d95e2c1-dddb-4640-ba7f-0d94939359ee,Microsoft Azure AD Identity Protection,b52bd2b1-e1c8-4171-91f6-07d4d3d4d4db,,,03/17/2026,Activated,,,Enabled,Visible,No,b52bd2b1-e1c8-4171-91f6-07d4d3d4d4db
+3da6a922-d8ef-4a2e-9d4b-15d8428f4c6d,Microsoft Azure Policy Insights,ba174709-6b26-4fed-8f93-98a6d5a450c1,,,03/17/2026,Activated,,,Enabled,Visible,No,ba174709-6b26-4fed-8f93-98a6d5a450c1
+3db521a9-83c0-4004-b87b-9549faced51a,Site-reco-q49-asr-automationaccount,abdf8604-87f0-4f44-810c-00ed37ed6239,,,06/16/2023,Activated,Managed By Microsoft,,Enabled,Visible,No,"abdf8604-87f0-4f44-810c-00ed37ed6239, https://identity.azure.net/gteFbd7JTvPp1YBZ9bP+qM95bQe8gZWLCbb9nIVqQYM="
+3db7e1fd-2c4d-436c-a44a-81a2da518b51,NetworkVerifier,b2c6efe6-5625-4a1a-b7b4-8fa58c6e30d9,,,03/17/2026,Activated,,,Enabled,Visible,No,b2c6efe6-5625-4a1a-b7b4-8fa58c6e30d9
+3dc898c1-deb2-43c4-a4ad-d34118a9949a,Liftr Nginx RP Auth,eb6744fe-05ae-4d87-ad81-2cc8311b28fb,,,03/17/2026,Activated,,,Enabled,Visible,No,eb6744fe-05ae-4d87-ad81-2cc8311b28fb
+3de668bf-be6c-4ea9-b76d-7669a0a34ae0,Application Insights API,0bcf03ec-989d-4f0f-a606-74e28ec67de8,,,03/17/2026,Activated,,,Enabled,Visible,No,0bcf03ec-989d-4f0f-a606-74e28ec67de8
+3dfeb1b3-6e34-4294-9385-ccd92f104e12,App,2c3ba2d7-110d-4e2f-8c18-2aa1e27970ce,,,03/17/2026,Activated,,,Enabled,Visible,No,2c3ba2d7-110d-4e2f-8c18-2aa1e27970ce
+3e6a0f80-4330-4a8f-ad2e-32d9702f97e0,Office 365 Management APIs,149f5cb9-e324-4006-a932-a8de68e3696e,,,03/17/2026,Activated,,,Enabled,Visible,No,149f5cb9-e324-4006-a932-a8de68e3696e
+3e6ff64e-28e6-4166-9996-152fee57bc92,Bing,9ea1ad79-fdb6-4f9a-8bc3-2b70f96e34c7,,,06/11/2023,Activated,,,Enabled,Visible,No,"9ea1ad79-fdb6-4f9a-8bc3-2b70f96e34c7, https://www.bing.com, https://www2.bing.com, https://6.bing.com, https://4.bing.com, https://2.bing.com, https://www.bing.com, https://cn.bing.com, https://msbbotservice.microsoft.com"
+3ed55a6c-ee82-48d5-a7a1-4551cc1ce3f8,Microsoft Mobile Application Management,7589348c-cc11-4ee7-ae8d-0b183f99790a,,,03/17/2026,Activated,,,Enabled,Visible,No,7589348c-cc11-4ee7-ae8d-0b183f99790a
+3ed7c513-f7bc-4579-9972-cba756719d37,Microsoft Rights Management Services,6479f41a-65ff-4a41-b5fa-c966f8a5f6ff,,,03/16/2026,Activated,,,Enabled,Visible,No,6479f41a-65ff-4a41-b5fa-c966f8a5f6ff
+3efecd9f-8870-4806-b36a-7553fd2e8000,Azure API for DICOM,d1603dff-50a4-46f5-b6e4-d68a8d67018b,,,03/17/2026,Activated,,,Enabled,Visible,No,d1603dff-50a4-46f5-b6e4-d68a8d67018b
+3f00f294-e9c3-42c2-b0be-1a87975719f4,Logicalicak,d87c5684-686c-4ed1-868c-561f3b6cd8d3,,,03/17/2026,Activated,,,Enabled,Visible,No,d87c5684-686c-4ed1-868c-561f3b6cd8d3
+3f17c121-9ccd-44c1-97f4-abfdd47f7656,Azure Resource Graph,509e4652-da8d-478d-a730-e9d4a1996ca4,,,06/08/2023,Activated,,,Enabled,Visible,No,509e4652-da8d-478d-a730-e9d4a1996ca4
+3f6308e5-c552-4b09-b3a8-cd6d36003f15,O365.servicecommunications.microsoft.com,13708134-750d-4838-a435-ca35e80f92ad,,,03/17/2026,Activated,,,Enabled,Visible,No,13708134-750d-4838-a435-ca35e80f92ad
+3f9f5b91-f509-40d2-be5a-0bb8b30b92a2,Azure Machine Learning Authorization App 2,59fa203a-de39-4d1f-a18b-eb48cd87f573,,,03/17/2026,Activated,,,Enabled,Visible,No,59fa203a-de39-4d1f-a18b-eb48cd87f573
+3fae750b-9b56-4a25-a00e-af27e19c2bec,ProductsLifecycleApp,42f5b287-591c-45af-a2df-9b18c9ecfd09,,,03/17/2026,Activated,,,Enabled,Visible,No,42f5b287-591c-45af-a2df-9b18c9ecfd09
+3fc97f17-bb91-414d-9035-a2ef002587e5,Microsoft.connectedopenstack,c89248ea-6708-454f-a487-5e368e5125ea,,,03/17/2026,Activated,,,Enabled,Visible,No,c89248ea-6708-454f-a487-5e368e5125ea
+401e4a0d-9ce6-4660-8858-2f25f819baf0,Microsoft Monitoring Account Management,e158b4a5-21ab-442e-ae73-2e19f4e7d763,,,06/13/2023,Activated,,,Enabled,Visible,No,"e158b4a5-21ab-442e-ae73-2e19f4e7d763, https://management.monitor.azure.com"
+40833115-ace1-48c3-a1b6-79c26261bfe2,SAP Analytics Cloud,208f48ed-2ce8-4c58-9dc9-2140db2e6aec,,,03/17/2026,Activated,,,Enabled,Visible,No,208f48ed-2ce8-4c58-9dc9-2140db2e6aec
+4144be75-bbb6-4640-a3fa-914387ec8092,Liftr-DT-FPA-WW1-AME,fa65f58f-e83d-4dec-bc9c-85612b9fa586,,,03/17/2026,Activated,,,Enabled,Visible,No,fa65f58f-e83d-4dec-bc9c-85612b9fa586
+415e52a7-14be-4a4b-b8ea-a2a0b078cf70,Cortana at Work Bing Services,c39a57d6-6415-4217-97a0-3ebe87474b24,,,03/17/2026,Activated,,,Enabled,Visible,No,c39a57d6-6415-4217-97a0-3ebe87474b24
+4168b189-b19a-43df-b072-255d20684703,Databricks Resource Provider,515c5a50-7088-47fb-913a-b187e77af69f,,,03/17/2026,Activated,,,Enabled,Visible,No,515c5a50-7088-47fb-913a-b187e77af69f
+41af5faf-abea-4223-8ed0-a96f2e29c90d,Microsoft.SecurityDevOps Resource Provider,b2c79fde-de77-41be-aad4-95896efd4a37,,,03/17/2026,Activated,,,Enabled,Visible,No,b2c79fde-de77-41be-aad4-95896efd4a37
+41c83ed0-40da-40fa-9e51-833caedae189,Microsoft Azure Signup Portal,a5b8a8f1-323b-4739-947d-90881baabcb5,,,03/17/2026,Activated,,,Enabled,Visible,No,a5b8a8f1-323b-4739-947d-90881baabcb5
+41fd3d4c-61e4-4647-9840-e4ee32409e38,Managed Service Identity,919f62e4-c57f-4faf-9d87-f358eb98b94f,,,03/17/2026,Activated,,,Enabled,Visible,No,919f62e4-c57f-4faf-9d87-f358eb98b94f
+420ea42c-b94e-4d99-b152-4422e338e929,Azure Machine Learning Authorization App 1,fb9de05a-fecc-4642-b3ca-66b9d4434d4d,,,06/09/2023,Activated,,,Enabled,Visible,No,fb9de05a-fecc-4642-b3ca-66b9d4434d4d
+42425841-0f2f-491a-bdf2-b79467d6eb2b,Azure Dedicated HSM,bc41056e-767f-4aa5-b033-dc47df420f3f,,,03/17/2026,Activated,,,Enabled,Visible,No,bc41056e-767f-4aa5-b033-dc47df420f3f
+425f279e-416f-417a-979f-b39b81602048,PowerApps Service,475226c6-020e-4fb2-8a90-7a972cbfc1d4,,,06/25/2023,Activated,,,Enabled,Visible,No,"475226c6-020e-4fb2-8a90-7a972cbfc1d4, https://service.powerapps.com, https://api.powerapps.com, https://service.powerapps.com/, https://api.powerapps.com/"
+42b5f468-5c86-4f86-843c-b5526633072d,AzureDataShare,17c5c518-3e42-46ca-ab12-fb735542adf6,,,03/17/2026,Activated,,,Enabled,Visible,No,17c5c518-3e42-46ca-ab12-fb735542adf6
+4313dc7e-1852-4188-9d97-f083a14663c5,Access IoT Hub Device Provisioning Service,3a2c6366-aaf3-4f08-be91-a3faa2542518,,,03/17/2026,Activated,,,Enabled,Visible,No,3a2c6366-aaf3-4f08-be91-a3faa2542518
+438e3073-4380-4021-8803-9cac6022546f,Domain Controller Services,2919d5a9-4884-4b34-bebe-7389ad36d8b5,,,03/17/2026,Activated,,,Enabled,Visible,No,2919d5a9-4884-4b34-bebe-7389ad36d8b5
+43a33eda-4ee9-410f-9d07-3ee3febb6c09,Microsoft Azure App Service,7fca1697-6b7c-46c5-9053-09f7d31445e7,,,03/17/2026,Activated,,,Enabled,Visible,No,7fca1697-6b7c-46c5-9053-09f7d31445e7
+44255964-b091-431b-bac2-b38ccbe17ccb,Azure Service Fabric Resource Provider,12f02b8e-103f-4f0a-958f-7d619483ea15,,,03/17/2026,Activated,,,Enabled,Visible,No,12f02b8e-103f-4f0a-958f-7d619483ea15
+443981b1-871d-45b0-a745-23dd07282296,Windows 365,581440b2-ce3e-4522-a79d-cd24693cb8d8,,,03/17/2026,Activated,,,Enabled,Visible,No,581440b2-ce3e-4522-a79d-cd24693cb8d8
+443e1691-7550-4121-be2c-723123e99b26,AAD Terms Of Use,6c96f206-cc28-4515-9f81-dc072ddbc474,,,03/17/2026,Activated,,,Enabled,Visible,No,6c96f206-cc28-4515-9f81-dc072ddbc474
+445d7f19-c356-4926-9262-2f0633575a41,Microsoft.MileIQ.Dashboard,e207b89a-583f-47d6-866f-125f32abaf95,,,03/17/2026,Activated,,,Enabled,Visible,No,e207b89a-583f-47d6-866f-125f32abaf95
+44b85f3e-1f73-4f32-9a83-0a84c9f87318,Azure Help Resource Provider,fd225045-a727-45dc-8caa-77c8eb1b9521,,,07/04/2023,Activated,,,Enabled,Visible,No,fd225045-a727-45dc-8caa-77c8eb1b9521
+4568b811-66aa-42bc-8b7c-00d9447274e0,Microsoft.Azure.CertificateRegistration,1683b6f9-8aee-4838-9255-68b953efdb86,,,03/17/2026,Activated,,,Enabled,Visible,No,1683b6f9-8aee-4838-9255-68b953efdb86
+4585dc89-54f9-4e96-b9a8-35af113ef10b,ExP Studio,6cf0932e-c844-4cc8-9139-b6d3f365b1d2,,,03/17/2026,Activated,,,Enabled,Visible,No,6cf0932e-c844-4cc8-9139-b6d3f365b1d2
+45a73eb0-7514-4b4a-9460-bea251183bbd,Azure Logic Apps,c32456e8-2004-4379-a322-04f298fb149c,,,03/17/2026,Activated,,,Enabled,Visible,No,c32456e8-2004-4379-a322-04f298fb149c
+45a8db57-269a-4df5-a90f-c507c7e6e524,Microsoft App Access Panel,8c6901b9-b989-452e-a1b6-e39640fef2d5,,,03/17/2026,Activated,,,Enabled,Visible,No,8c6901b9-b989-452e-a1b6-e39640fef2d5
+45c8113e-88cb-46fb-86f5-b28f68aa2e73,Meru19 MySQL First Party App,7a946f87-8233-4fc5-9e72-e655513797c8,,,03/17/2026,Activated,,,Enabled,Visible,No,7a946f87-8233-4fc5-9e72-e655513797c8
+46140c2f-b69d-4534-ad18-4a22c7b398fc,Microsoft Visual Studio Services API,9bd5ab7f-4031-4045-ace9-6bebbad202f6,,,06/09/2023,Activated,,,Enabled,Visible,No,9bd5ab7f-4031-4045-ace9-6bebbad202f6
+4639a5ef-d9aa-4235-a8e9-b4d31aee5fde,DeploymentScheduler,8bbf8725-b3ca-4468-a217-7c8da873186e,,,06/11/2023,Activated,,,Enabled,Visible,No,8bbf8725-b3ca-4468-a217-7c8da873186e
+464ead35-a596-4300-bb75-e1b0737386c0,Application Insights Configuration Service,1b182cff-feda-4b40-ba4d-d5d20761b878,,,03/17/2026,Activated,,,Enabled,Visible,No,1b182cff-feda-4b40-ba4d-d5d20761b878
+4656eca9-f90e-475f-b897-c740d557a139,Microsoft Azure Alerts Management,0e97151d-d300-4c74-abc9-f3d5f585699e,,,03/17/2026,Activated,,,Enabled,Visible,No,0e97151d-d300-4c74-abc9-f3d5f585699e
+465b15b4-ff5c-40f5-a12d-635132fc9221,DeploymentScheduler,15219221-c214-4b38-89df-f0da491ae8ad,,,03/17/2026,Activated,,,Enabled,Visible,No,15219221-c214-4b38-89df-f0da491ae8ad
+467f522c-007e-4720-a0d1-3552ab02cd36,Azure DevOps,306eeb3b-324b-4c4c-b88d-f6c625a2c3db,,,03/17/2026,Activated,,,Enabled,Visible,No,306eeb3b-324b-4c4c-b88d-f6c625a2c3db
+4683a927-d934-4754-b8b4-ec76149cb544,OneProfile Service,c9326cc0-f7b8-4bab-8d55-230fcf0e71ef,,,03/17/2026,Activated,,,Enabled,Visible,No,c9326cc0-f7b8-4bab-8d55-230fcf0e71ef
+468f89e5-a901-4976-b2c9-7efa839f77da,Request Approvals Read Platform,d8c767ef-3e9a-48c4-aef9-562696539b39,,,06/11/2023,Activated,,,Enabled,Visible,No,d8c767ef-3e9a-48c4-aef9-562696539b39
+469f09c9-8473-4f64-9efe-da2a37fa0de7,NetworkVerifier,8b43f70a-62a7-4fd4-b0a5-0feb3d5e39f9,,,03/17/2026,Activated,,,Enabled,Visible,No,8b43f70a-62a7-4fd4-b0a5-0feb3d5e39f9
+46e5983c-343f-4e3c-98f4-8fc64da8048b,AAD Request Verification Service - PROD,b9361c9a-4833-4249-b616-ade0cea7b6d9,,,03/17/2026,Activated,,,Enabled,Visible,No,b9361c9a-4833-4249-b616-ade0cea7b6d9
+471a6fc9-403b-4c62-8bab-8c2343fdc4d5,Microsoft Azure AD Identity Protection,a3dfc3c6-2c7d-4f42-aeec-b2877f9bce97,,,06/12/2023,Activated,,,Enabled,Visible,No,"a3dfc3c6-2c7d-4f42-aeec-b2877f9bce97, https://ipcapi-eu.azure.com, https://ipcapi-us.azure.com/, https://na.prod.graph.ipc.msidentity.com/, https://eu.prod.graph.ipc.msidentity.com/, https://jp.prod.graph.ipc.msidentity.com/, https://ipcapi-jp.azure.com/"
+4740cfc6-cf88-4e7f-8d1e-cdf7ccf0e80d,Microsoft Azure Policy Insights,ba174709-6b26-4fed-8f93-98a6d5a450c1,,,03/17/2026,Activated,,,Enabled,Visible,No,ba174709-6b26-4fed-8f93-98a6d5a450c1
+47bf6d83-ec96-4c60-9e8a-a176444ac23b,Azure AD Identity Protection,607baff9-7f04-4c0e-8471-88d9607d0d12,,,03/17/2026,Activated,,,Enabled,Visible,No,607baff9-7f04-4c0e-8471-88d9607d0

@@ -1,0 +1,28 @@
+namespace: kronos-mcp-markets
+
+pythonAgents:
+  enabled: true
+  replicas: 3
+  image: ghcr.io/kronos-apex/mcp-python:1.1.0
+  port: 8000
+  frameworks:
+    - claude-agents-sdk
+    - google-adk
+    - langgraph
+  dryRunDefault: true
+  requireHitl: true
+
+javaGateway:
+  enabled: true
+  replicas: 2
+  image: ghcr.io/kronos-apex/mcp-java-gateway:1.1.0
+  port: 8080
+
+observability:
+  otelCollectorEndpoint: http://otel-collector:4317
+  grafanaDashboardEnabled: true
+  prometheusScrape: true
+
+openshift:
+  routeEnabled: true
+  tlsTermination: edge

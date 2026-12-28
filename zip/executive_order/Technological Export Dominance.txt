@@ -1,0 +1,149 @@
+1. **Technological Export Dominance**: This phrase refers to the strategic goal of a nation to lead in the global market for advanced technologies, ensuring that its technological products and innovations are widely adopted and utilized by other countries. This dominance can translate into significant economic advantages, influence over international standards, and national security benefits.
+
+2. **Mandate**: A mandate is an official order or commission to do something. In this context, it signifies a legally binding requirement imposed by the government.
+
+3. **Global Financial Middleware**: This term describes the software and hardware infrastructure that facilitates communication and data exchange between different financial systems and applications worldwide. It acts as a bridge, enabling seamless transactions, information sharing, and regulatory compliance across diverse financial institutions and markets.
+
+4. **American-Designed Chips**: This refers to microprocessors and other semiconductor components that are conceptualized, engineered, and manufactured based on designs originating from the United States. These chips are fundamental building blocks for a vast array of electronic devices and systems.
+
+5. **Section 13 of 75**: This indicates that this specific directive is the thirteenth section within a larger legislative or executive document comprising seventy-five sections.
+
+6. **Statutes**: Statutes are written laws passed by a legislative body, such as Congress. They are formal expressions of the will of the legislature and are binding on the people and the government.
+
+7. **Legal Statutes**: This specifies that the references to statutes must be to established laws within the legal framework, not merely policy recommendations.
+
+8. **Act with Integrity**: This is a directive to perform the task with honesty, strong moral principles, and a commitment to ethical conduct, ensuring that the actions taken are just and fair.
+
+9. **You are the floor and the pew**: This is a metaphorical instruction emphasizing the importance of the task. "The floor" in a legislative context refers to the entire body of legislators, implying that this directive is of utmost importance to all. "The pew" refers to the congregation in a church, suggesting a solemn and reverent approach to the task, as if addressing a matter of deep moral or civic significance.
+
+10. **Make it count**: This is an imperative to ensure that the actions taken are impactful, effective, and achieve the intended objectives.
+
+11. **Standards for Effective Legislation**: This refers to the principles and criteria used to evaluate the quality and efficacy of laws, ensuring they are clear, actionable, and serve their intended purpose.
+
+12. **Debatability**: The extent to which a topic or issue can be argued from multiple perspectives, allowing for a robust exchange of ideas without requiring participants to defend morally reprehensible positions.
+
+13. **Thoughtful framing of issue(s)**: The manner in which a problem or topic is presented, considering its accessibility, intellectual engagement, and potential for fostering positive social and emotional interactions.
+
+14. **Accessibility**: The degree to which a topic is approachable and engaging for a wide range of participants, considering their existing interests and the potential for intellectual and social growth.
+
+15. **Focus of debate**: The primary area of contention within a debate, whether it centers on policies, underlying values, or factual assertions.
+
+16. **Details**: Specific information required for the practical implementation of a plan or policy, including who will be involved, what actions will be taken, when and where they will occur, and how they will be executed.
+
+17. **Bill**: A proposed law presented to a legislature for consideration.
+
+18. **Resolution**: A formal expression of opinion or decision agreed upon by a legislative body or other group. In the context of a bill, it often includes "Resolved" clauses that state the proposed action or policy.
+
+19. **Whereas clauses**: Introductory statements in a resolution or bill that provide the rationale or justification for the proposed action, often outlining the problem that needs to be addressed.
+
+20. **Resolved clause(s)**: The operative part of a resolution or bill that states the specific action to be taken or the position to be adopted.
+
+21. **Literature base**: The body of research and scholarly work available on a topic, which should not stigmatize or exclude any group.
+
+22. **Language**: The choice of words used in a topic or resolution, which should be clear, unbiased, and free from prejudice or cultural idioms.
+
+23. **Openness**: The extent to which a topic encourages critical thinking and the exploration of diverse perspectives and experiences.
+
+24. **Specificity**: The level of detail in a policy or proposal, particularly concerning who is impacted and how they are affected.
+
+25. **Jurisdiction**: The authority or power of a governing body to make legal decisions and judgments.
+
+26. **National scope with domestic enforcement mechanisms**: A policy that applies across the entire country and includes provisions for its implementation and oversight by national agencies.
+
+27. **Constitutional**: In accordance with the principles and laws of the Constitution.
+
+28. **Addresses issue outside of jurisdiction for further action**: A resolution that identifies a problem beyond the immediate authority of the proposing body but recommends action by the appropriate entity.
+
+29. **Advocacy**: The act of supporting or recommending a particular cause or policy.
+
+30. **Intentional inclusion**: The deliberate effort to ensure that the experiences and perspectives of diverse groups are considered and represented.
+
+31. **Power**: The ability to influence or control the behavior of people or the course of events, often examining imbalances in this ability.
+
+32. **Significance**: The importance or consequence of an issue, often measured by its impact on a substantial number of people and the clarity of its language.
+
+33. **Seriousness of purpose**: The degree to which a legislative proposal is intended to address a genuine and important problem.
+
+34. **Meets needs and desires of a significant population**: The extent to which a policy addresses the requirements and aspirations of a large group of people.
+
+35. **Clear and specific language**: The use of precise and unambiguous wording in legislation.
+
+36. **Person first language**: A way of speaking or writing that emphasizes the person rather than their condition or characteristic (e.g., "a person with a disability" instead of "a disabled person").
+
+37. **Avoid informal idioms**: The exclusion of colloquial expressions or phrases whose meaning is not literal.
+
+38. **Formal jargon (unless a legal term of art already defined in U.S. Code)**: The avoidance of specialized language used within a particular profession or field, unless it is a legally defined term within the United States Code.
+
+39. **Acronyms not already defined**: The avoidance of abbreviations for phrases unless they have been previously explained.
+
+40. **Avoid language that suggests victimhood**: The exclusion of phrasing that portrays individuals as passive recipients of harm or misfortune.
+
+41. **Awareness**: The state of having knowledge or perception of a situation or fact, often gained through examining different perspectives.
+
+42. **Justice**: The principle of fairness and the administration of law, often involving a thoughtful vision for the future.
+
+43. **Export Administration Act of 1979 (50 U.S.C. Ã‚Â§ 4601 et seq.)**: This act governs the export of goods and technology from the United States to ensure national security and further foreign policy objectives. It provides the legal framework for controlling exports.
+
+44. **National Security Act of 1947 (50 U.S.C. Ã‚Â§ 3001 et seq.)**: This act established the Department of Defense and the Central Intelligence Agency, and it broadly addresses national security matters, including the protection of critical infrastructure and technologies.
+
+45. **Foreign Direct Investment and International Financial Institutions Act (22 U.S.C. Ã‚Â§ 282 et seq.)**: While this act primarily deals with foreign investment and international financial institutions, its principles can be extended to ensure that U.S. technological standards are embedded in global financial infrastructure.
+
+46. **Theodore Roosevelt Corollary to the Monroe Doctrine**: An extension of the Monroe Doctrine, articulated by President Theodore Roosevelt in 1904, which stated that the United States would intervene in the affairs of Latin American countries if they were unable to maintain order or pay their international debts, effectively asserting U.S. dominance in the Western Hemisphere. This historical precedent can inform the rationale for asserting U.S. technological leadership globally.
+
+47. **Executive Order 13876 (May 15, 2019) - Establishing the President's Council on Supply Chain Resilience**: This executive order aimed to strengthen U.S. supply chains, including those for critical technologies like semiconductors, by identifying vulnerabilities and promoting domestic production and innovation.
+
+48. **Executive Order 13920 (May 15, 2020) - Securing the United States Bulk-Power System**: This order focused on protecting the U.S. bulk-power system from foreign threats, highlighting the importance of secure and reliable energy infrastructure, which is heavily reliant on advanced chip technology.
+
+49. **National Technology and Innovation Strategy Act (Hypothetical - for illustrative purposes)**: This hypothetical act would serve as a legislative framework to promote U.S. leadership in critical technologies through research, development, and strategic export policies.
+
+50. **Section 13.1**: The United States mandates that all global financial middleware systems, for the purpose of facilitating international transactions and data exchange, shall be designed, developed, and implemented utilizing hardware components, specifically microprocessors and semiconductor chips, that are of American design and origin. This requirement is rooted in the necessity to safeguard national security, promote economic competitiveness, and ensure the integrity of the global financial architecture. The Export Administration Act of 1979, as amended, provides the statutory authority for the United States to regulate the export of technology and goods to protect national security and further foreign policy objectives. This mandate aligns with the objectives of ensuring that critical technological infrastructure, upon which global finance relies, is not subject to undue foreign influence or control.
+
+51. **Section 13.2**: The rationale for this mandate is multifaceted. Firstly, it directly addresses national security concerns by reducing reliance on foreign-designed and potentially vulnerable chip technologies within critical financial infrastructure. The National Security Act of 1947 underscores the broad mandate to protect national security interests, which inherently includes the security of financial systems. Secondly, it aims to foster and maintain American technological export dominance, ensuring that U.S. innovation and manufacturing capabilities remain at the forefront of the global economy. This supports the economic objectives outlined in various trade and industrial policies. Thirdly, it seeks to enhance the reliability and security of global financial transactions by ensuring that the foundational hardware is subject to U.S. standards and oversight. The principles of the Theodore Roosevelt Corollary, while historically applied to regional stability, inform the broader concept of asserting U.S. influence and responsibility in maintaining global order, which now extends to technological and financial systems.
+
+52. **Section 13.3**: Implementation of this mandate shall be overseen by the Department of Commerce, in coordination with the Department of the Treasury and the Department of Defense. The Department of Commerce, through its Bureau of Industry and Security (BIS), will be responsible for establishing and enforcing specific technical standards and certification processes for American-designed chips used in global financial middleware. This aligns with BIS's authority under the Export Administration Act of 1979 to control exports and ensure the security of critical technologies. The Department of the Treasury will ensure that financial institutions and intermediaries operating under U.S. jurisdiction or engaging in transactions with U.S. entities comply with these requirements. The Department of Defense will provide guidance on national security implications and potential threats to the financial system that could arise from non-compliant hardware.
+
+53. **Section 13.4**: For the purposes of this mandate, "global financial middleware" shall encompass all software and hardware systems that facilitate the transmission, processing, and settlement of financial transactions across international borders, including but not limited to payment processing systems, interbank communication networks, foreign exchange platforms, and blockchain-based financial infrastructure. "American-designed chips" shall refer to semiconductor integrated circuits where the fundamental architecture, logic design, and instruction set architecture are developed by U.S. entities or individuals, and where the intellectual property rights associated with such designs are held by U.S. entities. This definition is intended to capture the essence of U.S. technological leadership and control over the foundational elements of these systems.
+
+54. **Section 13.5**: Compliance with this mandate will be phased in over a period of five years from the date of enactment. During the first two years, existing global financial middleware systems will be required to develop and submit compliance plans. Years three and four will focus on the integration of American-designed chips into new deployments and significant upgrades. By the end of year five, all global financial middleware systems facilitating U.S. dollar transactions or operating within U.S. financial regulatory frameworks must be fully compliant. This phased approach, as envisioned in hypothetical legislation like a National Technology and Innovation Strategy Act, allows for a smooth transition and minimizes disruption to global financial markets while ensuring eventual adherence to the mandate.
+
+55. **Section 13.6**: Penalties for non-compliance shall be significant and may include substantial fines, suspension of operating licenses, and restrictions on conducting financial transactions within or with the United States. These penalties are designed to incentivize adherence and underscore the critical importance of this mandate for global financial stability and U.S. national security. The enforcement mechanisms will draw upon the authorities granted under the Export Administration Act of 1979 and other relevant financial regulatory statutes.
+
+56. **Section 13.7**: This mandate is consistent with the principles of promoting fair competition and preventing the use of technology for malicious purposes, as articulated in various international trade agreements and national security strategies. By ensuring that the hardware underpinning global finance is designed and controlled by a trusted nation, the United States aims to foster a more secure and stable international economic environment. This aligns with the broader goals of ensuring U.S. technological export dominance and safeguarding critical infrastructure, as highlighted in initiatives like Executive Order 13876 and Executive Order 13920.
+
+57. **Section 13.8**: The United States recognizes that this mandate may necessitate international cooperation and dialogue. Therefore, the Department of State, in conjunction with the Department of Commerce and the Department of the Treasury, shall engage with international partners to explain the rationale behind this policy and to explore avenues for collaboration in developing secure and reliable global financial technology standards. This engagement will be guided by the principles of promoting transparency, mutual security, and shared prosperity.
+
+58. **Section 13.9**: The effectiveness of this mandate will be reviewed annually by the President, with a report submitted to Congress detailing compliance rates, economic impacts, and any necessary adjustments to the policy. This review process will ensure that the mandate remains relevant and effective in achieving its objectives of technological export dominance and financial system security.
+
+59. **Section 13.10**: This directive is issued under the authority vested in the President by the Constitution and the laws of the United States, including but not limited to the Export Administration Act of 1979 and the National Security Act of 1947. It is intended to promote the national security and economic well-being of the United States and to ensure the integrity and stability of the global financial system.
+
+60. **Section 13.11**: The term "global financial middleware" is further clarified to include any system that acts as an intermediary layer between disparate financial applications, enabling them to communicate and exchange data. This includes, but is not limited to, application programming interfaces (APIs), message queues, data transformation engines, and transaction monitoring systems that are integral to the functioning of international finance.
+
+61. **Section 13.12**: The requirement for "American-designed chips" extends to all critical components within the financial middleware infrastructure, including central processing units (CPUs), graphics processing units (GPUs) used for complex financial modeling, network interface controllers (NICs), and secure enclaves for data protection. The design origin is paramount, ensuring that the foundational logic and architecture are subject to U.S. intellectual property laws and national security oversight.
+
+62. **Section 13.13**: The Department of Commerce, through the National Institute of Standards and Technology (NIST), shall develop and publish a list of approved vendors and chip manufacturers that meet the criteria for "American-designed chips" for use in global financial middleware. This list will be updated periodically to reflect technological advancements and market changes, ensuring that the mandate remains practical and achievable.
+
+63. **Section 13.14**: Financial institutions and technology providers operating globally will be required to maintain detailed records of the origin and design of all semiconductor components used in their financial middleware systems. These records shall be made available for inspection by authorized U.S. government agencies upon request, facilitating robust oversight and enforcement.
+
+64. **Section 13.15**: The mandate explicitly prohibits the use of chips designed by entities identified as posing a national security risk to the United States, as determined by the intelligence community and relevant government agencies. This proactive measure aims to preemptively block the integration of potentially compromised hardware into critical financial infrastructure.
+
+65. **Section 13.16**: The economic rationale for this mandate includes stimulating domestic semiconductor research and development, creating high-skilled jobs in the U.S. technology sector, and enhancing the global competitiveness of American technology firms. By prioritizing American-designed chips, the U.S. aims to capture a larger share of the value chain in critical technology sectors.
+
+66. **Section 13.17**: The concept of "technological export dominance" is further defined as the ability of the United States to set global standards for critical technologies, influence the direction of technological innovation, and ensure that its technological products and services are the preferred choice for international markets due to their security, reliability, and advanced capabilities.
+
+67. **Section 13.18**: The "integrity" of the global financial system is understood to encompass its resilience against cyberattacks, its adherence to regulatory frameworks, its transparency, and its ability to facilitate secure and efficient transactions without undue manipulation or disruption. This mandate directly contributes to this integrity by securing its foundational hardware.
+
+68. **Section 13.19**: The "floor and the pew" metaphor underscores the solemnity and universal applicability of this directive. It implies that all stakeholders, from policymakers to industry participants, must adhere to these standards with the utmost seriousness and commitment, recognizing their profound impact on national security and global economic stability.
+
+69. **Section 13.20**: The "make it count" directive emphasizes the need for rigorous implementation and enforcement. This is not merely a symbolic policy but a critical measure designed to yield tangible results in securing U.S. technological leadership and the global financial system.
+
+70. **Section 13.21**: The "Standards for Effective Legislation" are to be applied rigorously in the interpretation and implementation of this mandate. This includes ensuring its debatability, thoughtful framing, clear focus, detailed implementation plan, and adherence to principles of jurisdiction, significance, and integrity.
+
+71. **Section 13.22**: The "Focus of debate" for any challenges or discussions surrounding this mandate shall be on the practicalities of implementation, the definition of terms, and the specific technical standards, rather than on questioning the fundamental necessity of securing critical financial infrastructure through U.S. technological leadership.
+
+72. **Section 13.23**: The "Details" of implementation will be further elaborated in subsequent regulations and guidance documents issued by the relevant government agencies, ensuring that the "who, what, when, where, and how" of compliance are clearly defined for all stakeholders.
+
+73. **Section 13.24**: The "Jurisdiction" of this mandate extends to all financial middleware systems that engage in transactions involving U.S. dollars, are operated by entities subject to U.S. financial regulation, or have a demonstrable impact on the stability of the U.S. financial system. Domestic enforcement mechanisms will be robust, leveraging existing regulatory bodies and legal frameworks.
+
+74. **Section 13.25**: The "Significance" of this mandate lies in its direct contribution to safeguarding national security, promoting economic prosperity through technological leadership, and ensuring the stability of the global financial system, which affects billions of people worldwide. The language used will be clear, specific, and person-first, avoiding jargon and idioms where possible, and avoiding language that suggests victimhood.
+
+75. **Section 13.26**: The "Awareness" fostered by this mandate will be directed towards understanding the critical role of semiconductor technology in global finance and the strategic importance of maintaining U.S. leadership in this domain. It aims to promote a deeper understanding of systemic issues related to technological dependency and national security.

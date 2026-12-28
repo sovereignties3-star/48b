@@ -1,0 +1,931 @@
+{
+  "wallet": {
+    "ownerName": "James Burvelo O'Callaghan III",
+    "ownerEmail": "sovereignties3@gmail.com",
+    "holderAddress": "0x71C8360E34bb6F0f01344428b715C8271eD8b4e7",
+    "joc3Balance": 65,
+    "lifetimeEarnedJoc3": 65,
+    "lifetimeRedeemedJoc3": 0,
+    "lifetimeSavedUsd": 0,
+    "ipfsPinnedCount": 3,
+    "tokensMintedCount": 3,
+    "joc3UsdRate": 1
+  },
+  "forms": [
+    {
+      "id": "form-free-lunch-checkin",
+      "title": "Daily Fast-Food & Lunch Pulse Check-In",
+      "category": "fast-food",
+      "description": "Answer 3 quick dining & API feedback questions. Instantly pins your anonymous preference dataset to IPFS, mints an ERC-20 Data Token, and pays 16.00 JOC3 — enough for a $0.00 Chipotle Bowl or McDonald’s Meal.",
+      "rewardJoc3": 16,
+      "rewardUsdValue": 16,
+      "recommendedPerkId": "perk-chipotle-bowl",
+      "submissionsCount": 1,
+      "fields": [
+        {
+          "key": "craving",
+          "label": "What are you ordering today?",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Chipotle Chicken Burrito Bowl",
+            "McDonald’s Quarter Pounder Meal",
+            "Chick-fil-A Spicy Deluxe",
+            "Starbucks Iced Shaken Espresso + Pastry",
+            "Sweetgreen Harvest Bowl"
+          ]
+        },
+        {
+          "key": "zipCode",
+          "label": "Pickup ZIP Code",
+          "type": "text",
+          "required": true,
+          "placeholder": "33132"
+        },
+        {
+          "key": "experienceNote",
+          "label": "Menu & Speed Feedback",
+          "type": "textarea",
+          "required": true,
+          "placeholder": "Share menu preference or pickup notes to increase dataset value..."
+        }
+      ],
+      "createdAt": "2026-12-26T22:39:05.959Z"
+    },
+    {
+      "id": "form-crm-partner-intake",
+      "title": "CRM Contact & Consortium Partner Onboarding",
+      "category": "crm-intake",
+      "description": "Add a verified partner or team stakeholder into the CRM People/Organization registry, auto-pin their onboarding record to IPFS, and earn 24.00 JOC3.",
+      "rewardJoc3": 24,
+      "rewardUsdValue": 24,
+      "recommendedPerkId": "perk-kroger-grocery",
+      "submissionsCount": 0,
+      "fields": [
+        {
+          "key": "fullName",
+          "label": "Contact Full Name",
+          "type": "text",
+          "required": true,
+          "placeholder": "Maya Lin"
+        },
+        {
+          "key": "email",
+          "label": "Work Email",
+          "type": "email",
+          "required": true,
+          "placeholder": "maya@partner-alliance.org"
+        },
+        {
+          "key": "organization",
+          "label": "Company / Chapter",
+          "type": "text",
+          "required": true,
+          "placeholder": "Builders Guild Miami"
+        },
+        {
+          "key": "tier",
+          "label": "Access Tier",
+          "type": "select",
+          "required": true,
+          "options": [
+            "VIP",
+            "Builder",
+            "Partner",
+            "Member"
+          ]
+        }
+      ],
+      "createdAt": "2026-12-26T22:39:05.959Z"
+    },
+    {
+      "id": "form-identity-sso-attest",
+      "title": "Identity Services Workspace & Zero-Trust Verification",
+      "category": "identity-kyc",
+      "description": "Complete workspace identity verification (/api/v1/Services/AuthenticateEmail & provisionLogins). Mints 28.00 JOC3 and unlocks DoorDash/Uber delivery credits or Marqeta Virtual Card funding.",
+      "rewardJoc3": 28,
+      "rewardUsdValue": 28,
+      "recommendedPerkId": "perk-marqeta-dining-card",
+      "submissionsCount": 0,
+      "fields": [
+        {
+          "key": "email",
+          "label": "Account Email",
+          "type": "email",
+          "required": true,
+          "placeholder": "sovereignties3@gmail.com"
+        },
+        {
+          "key": "tenantName",
+          "label": "Workspace Tenant Name",
+          "type": "text",
+          "required": true,
+          "placeholder": "Miami Heat Unified Alliance"
+        },
+        {
+          "key": "scopePreference",
+          "label": "Authorized Workspace Scope",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Full CRM + IPFS + Perks",
+            "Finance & QuickBooks Bridge",
+            "Partner Merchant Ordering"
+          ]
+        }
+      ],
+      "createdAt": "2026-12-26T22:39:05.959Z"
+    },
+    {
+      "id": "form-developer-api-telemetry",
+      "title": "Workspace API & Multi-Rail Telemetry Survey",
+      "category": "cloud-dev",
+      "description": "Evaluate endpoint latency across QuickBooks, Citibank, Kroger, Uber, and CRM/Identity APIs. Pins benchmark to IPFS and credits 20.00 JOC3 toward cloud/dev & coffee perks.",
+      "rewardJoc3": 20,
+      "rewardUsdValue": 20,
+      "recommendedPerkId": "perk-starbucks-duo",
+      "submissionsCount": 0,
+      "fields": [
+        {
+          "key": "favoriteRail",
+          "label": "Top Connected Integration",
+          "type": "select",
+          "required": true,
+          "options": [
+            "IPFS + ERC-20 Chain 7773001",
+            "QuickBooks + AI Ingest",
+            "Citibank OpenAPI + Visa Direct",
+            "Kroger + Uber Logistics",
+            "CRM + Identity Services"
+          ]
+        },
+        {
+          "key": "nextApiIdea",
+          "label": "Next Partner API to Connect",
+          "type": "text",
+          "required": true,
+          "placeholder": "e.g. Taco Bell Rewards, Spotify, AWS Billing"
+        },
+        {
+          "key": "rating",
+          "label": "Workflow Speed (1-5)",
+          "type": "rating",
+          "required": true,
+          "placeholder": "5"
+        }
+      ],
+      "createdAt": "2026-12-26T22:39:05.959Z"
+    }
+  ],
+  "submissions": [
+    {
+      "id": "sub-genesis-01",
+      "formId": "form-free-lunch-checkin",
+      "formTitle": "Daily Fast-Food & Lunch Pulse Check-In",
+      "submittedBy": "sovereignties3@gmail.com",
+      "answers": {
+        "craving": "Chipotle Chicken Burrito Bowl",
+        "zipCode": "33132",
+        "experienceNote": "Instant QR mobile shelf pickup linked to IPFS data dividend."
+      },
+      "rewardJoc3": 16,
+      "rewardUsdValue": 16,
+      "ipfsCid": "bafkreidadfqze5654muh37rskdl3pnezmb37b7lfsdxcimilxv2l7bw6oi",
+      "gatewayUrl": "/ipfs/bafkreidadfqze5654muh37rskdl3pnezmb37b7lfsdxcimilxv2l7bw6oi",
+      "tokenAddress": "0x987402AEb92Cc6faD4A006811a1b851dc0f9B78C",
+      "tokenSymbol": "CRMST037C",
+      "autoClaimedPerk": null,
+      "createdAt": "2026-12-26T22:39:05.959Z"
+    }
+  ],
+  "partnerCatalog": [
+    {
+      "id": "perk-chipotle-bowl",
+      "brand": "Chipotle",
+      "title": "Chicken Burrito Bowl + Chips & Guac",
+      "category": "fast-food",
+      "description": "Redeem via Chipotle Mobile Ordering & Rewards API with instant QR counter pickup or Uber/DoorDash dispatch.",
+      "retailPriceUsd": 14.85,
+      "costJoc3": 14.85,
+      "outOfPocketUsd": 0,
+      "apiProvider": "Chipotle Digital Ordering & Rewards API",
+      "apiEndpoint": "POST /api/fastfood/orders",
+      "caloriesOrSpec": "890 cal · High-Protein Bowl",
+      "stores": [
+        "Brickell City Centre #1842",
+        "Downtown Miami Flagler #2091",
+        "SF Market St #1104"
+      ],
+      "linkedTab": "uber"
+    },
+    {
+      "id": "perk-mcdonalds-meal",
+      "brand": "McDonald's",
+      "title": "Quarter Pounder w/ Cheese Extra Value Meal",
+      "category": "fast-food",
+      "description": "Global Mobile Order & Pay coupon API voucher. Includes medium fries & fountain drink with 4-digit kiosk pickup code.",
+      "retailPriceUsd": 11.49,
+      "costJoc3": 11.49,
+      "outOfPocketUsd": 0,
+      "apiProvider": "McDonald's Global Offer & Kiosk API",
+      "apiEndpoint": "POST /api/fastfood/orders",
+      "caloriesOrSpec": "1,120 cal · Mobile Kiosk Code",
+      "stores": [
+        "Biscayne Blvd #4412",
+        "Coral Gables Miracle Mile #3109",
+        "Mission Bay #1982"
+      ],
+      "linkedTab": "uber"
+    },
+    {
+      "id": "perk-chickfila-meal",
+      "brand": "Chick-fil-A",
+      "title": "Spicy Deluxe Sandwich Meal + Waffle Fries",
+      "category": "fast-food",
+      "description": "Drive-Thru & Curbside Mobile Express API claim with instant kitchen check-in token.",
+      "retailPriceUsd": 12.65,
+      "costJoc3": 12.65,
+      "outOfPocketUsd": 0,
+      "apiProvider": "Chick-fil-A One Curbside API",
+      "apiEndpoint": "POST /api/fastfood/orders",
+      "caloriesOrSpec": "970 cal · Curbside Express",
+      "stores": [
+        "Dadeland Plaza #0821",
+        "Wynwood Annex #1405",
+        "Aventura Commons #2210"
+      ],
+      "linkedTab": "uber"
+    },
+    {
+      "id": "perk-starbucks-duo",
+      "brand": "Starbucks",
+      "title": "Venti Iced Shaken Espresso + Butter Croissant",
+      "category": "coffee",
+      "description": "Starbucks Card & Barista Order-Ahead API pass ready in ~4 minutes at any participating store.",
+      "retailPriceUsd": 10.25,
+      "costJoc3": 10.25,
+      "outOfPocketUsd": 0,
+      "apiProvider": "Starbucks Clover Order-Ahead API",
+      "apiEndpoint": "POST /api/fastfood/orders",
+      "caloriesOrSpec": "390 cal · Ready in 4 min",
+      "stores": [
+        "Brickell Bay Drive #9921",
+        "Coconut Grove #5521",
+        "SoMa 2nd St #3381"
+      ]
+    },
+    {
+      "id": "perk-sweetgreen-bowl",
+      "brand": "Sweetgreen",
+      "title": "Harvest Bowl + Sparkling Yuzu Pass",
+      "category": "fast-food",
+      "description": "Fresh kitchen pickup & Outpost locker drop via Sweetgreen Kitchen API.",
+      "retailPriceUsd": 16.95,
+      "costJoc3": 16.95,
+      "outOfPocketUsd": 0,
+      "apiProvider": "Sweetgreen Outpost & Loyalty API",
+      "apiEndpoint": "POST /api/fastfood/orders",
+      "caloriesOrSpec": "705 cal · Chef Curated",
+      "stores": [
+        "Wynwood Outpost #114",
+        "Brickell Station #209",
+        "Union Square #088"
+      ]
+    },
+    {
+      "id": "perk-dominos-pizza",
+      "brand": "Domino's",
+      "title": "Artisan 2-Topping Medium Pizza + Parmesan Bites",
+      "category": "fast-food",
+      "description": "Direct Pizza Tracker & Carryout/Delivery voucher backed by IPFS settlement receipt.",
+      "retailPriceUsd": 15.99,
+      "costJoc3": 15.99,
+      "outOfPocketUsd": 0,
+      "apiProvider": "Domino's Tracker & Carryout API",
+      "apiEndpoint": "POST /api/fastfood/orders",
+      "caloriesOrSpec": "Live Tracker · Carryout / Delivery",
+      "stores": [
+        "Miami Midtown #4190",
+        "South Beach 5th #3310",
+        "Austin Congress #2801"
+      ],
+      "linkedTab": "uber"
+    },
+    {
+      "id": "perk-kroger-grocery",
+      "brand": "Kroger + Citibank",
+      "title": "$25.00 Fresh Groceries & Pantry Locker Credit",
+      "category": "groceries",
+      "description": "Credits your connected Kroger Developer Cart (`/api/kroger/cart`) and unlocks zero-dollar pickup.",
+      "retailPriceUsd": 25,
+      "costJoc3": 25,
+      "outOfPocketUsd": 0,
+      "apiProvider": "Kroger Catalog V2 & Locker Pickup API",
+      "apiEndpoint": "/api/kroger/cart",
+      "caloriesOrSpec": "Instant Cart Voucher · Connected Tab",
+      "stores": [
+        "Kroger Fulfillment Hub #771",
+        "Harris Teeter Express #214"
+      ],
+      "linkedTab": "kroger"
+    },
+    {
+      "id": "perk-uber-delivery",
+      "brand": "Uber Eats & Rides",
+      "title": "$18.00 Courier Delivery & Priority Ride Pass",
+      "category": "delivery",
+      "description": "Dispatches zero-fee food courier or downtown ride via connected Uber Integration Console (`/api/uber/products`).",
+      "retailPriceUsd": 18,
+      "costJoc3": 18,
+      "outOfPocketUsd": 0,
+      "apiProvider": "Uber Direct & DoorDash Drive Bridge",
+      "apiEndpoint": "/api/uber/products",
+      "caloriesOrSpec": "Priority Courier · ~18 min ETA",
+      "stores": [
+        "Metro Zone A",
+        "Brickell / Wynwood Courier Mesh"
+      ],
+      "linkedTab": "uber"
+    },
+    {
+      "id": "perk-marqeta-dining-card",
+      "brand": "Marqeta / Visa JIT",
+      "title": "$20.00 Single-Use Virtual Dining & Coffee Card",
+      "category": "virtual-card",
+      "description": "Mints a JIT-funded virtual Visa/Marqeta card usable at ANY restaurant or drive-thru POS worldwide, backed by your IPFS data dividend.",
+      "retailPriceUsd": 20,
+      "costJoc3": 20,
+      "outOfPocketUsd": 0,
+      "apiProvider": "Marqeta JIT + Visa Direct Suite",
+      "apiEndpoint": "/api/marqeta",
+      "caloriesOrSpec": "Apple Pay / POS Ready · $0 Fee",
+      "stores": [
+        "Anywhere Visa & Mastercard Accepted"
+      ],
+      "linkedTab": "marqeta"
+    },
+    {
+      "id": "perk-cloud-ai-credits",
+      "brand": "Kronos Cloud & AI",
+      "title": "$30.00 Workspace API, IPFS Pinning & Compute Pack",
+      "category": "cloud",
+      "description": "Covers Astra DB vectors, Confluent Kafka topics, Gemini 4 inference, and IPFS block pinning fees.",
+      "retailPriceUsd": 30,
+      "costJoc3": 30,
+      "outOfPocketUsd": 0,
+      "apiProvider": "Kronos Cloud Billing & QBO Sync",
+      "apiEndpoint": "/api/intuit/bridge",
+      "caloriesOrSpec": "500K API Calls · 50 GB IPFS Pin",
+      "stores": [
+        "Global Edge Region (us-west1 / us-east1)"
+      ],
+      "linkedTab": "bridge"
+    },
+    {
+      "id": "perk-godaddy-poynt-store",
+      "brand": "GoDaddy Poynt POS",
+      "title": "$22.00 Zero-Fee Storefront & In-Person Merchant Credit",
+      "category": "virtual-card",
+      "description": "Redeems via citibankdemobusiness.dev Poynt Commerce (fa57c4bb) & Online Store API with instant merchant receipt.",
+      "retailPriceUsd": 22,
+      "costJoc3": 22,
+      "outOfPocketUsd": 0,
+      "apiProvider": "GoDaddy Poynt Commerce & OLS API",
+      "apiEndpoint": "https://hub.commerce.godaddy.com/ea3d29ec-ef74-4ed2-ae67-5a4040d30cff/",
+      "caloriesOrSpec": "citibankdemobusiness.dev · Poynt Ready",
+      "stores": [
+        "citibankdemobusiness.dev Online Store",
+        "Poynt Terminal In-Person #fa57"
+      ],
+      "linkedTab": "crm-workspace"
+    },
+    {
+      "id": "perk-mastercard-loyalty-catalog",
+      "brand": "Mastercard LoyaltyRewards",
+      "title": "$25.00 Traditional Fulfillment & BillPay Catalog Voucher",
+      "category": "virtual-card",
+      "description": "Executes Mastercard LoyaltyRewardsCatalog (Service 1927) + BillPay (Service 1796) under Quantum Bank Connect (414808).",
+      "retailPriceUsd": 25,
+      "costJoc3": 25,
+      "outOfPocketUsd": 0,
+      "apiProvider": "Mastercard LoyaltyRewardsCatalog + Finicity",
+      "apiEndpoint": "/api/crm-economy/integrations/mastercard/invoke",
+      "caloriesOrSpec": "Service #1927 · Quantum Bank Connect",
+      "stores": [
+        "Mastercard Traditional Fulfillment Network",
+        "BillPay Participating Merchants"
+      ],
+      "linkedTab": "finicity"
+    }
+  ],
+  "redemptions": [],
+  "contacts": [
+    {
+      "id": "cnt-101",
+      "firstName": "James",
+      "lastName": "O'Callaghan III",
+      "email": "sovereignties3@gmail.com",
+      "phone": "+1-305-555-0199",
+      "organization": "High Directorate / Miami Heat Alliance",
+      "role": "Franchise Captain & Systems Architect",
+      "tier": "VIP",
+      "engagementScore": 100,
+      "joc3Earned": 25,
+      "ipfsCid": "bafkreigaj57nn27yvydts5xe7mwmwni3wtzyy72unkuscf2bf34emlh3iq",
+      "tokenSymbol": "CRMCO6550",
+      "createdAt": "2026-12-26T22:39:05.959Z"
+    },
+    {
+      "id": "cnt-102",
+      "firstName": "Elena",
+      "lastName": "Vance",
+      "email": "evance@ironquill-archive.org",
+      "phone": "+1-650-555-0142",
+      "organization": "Order of the Iron Quill",
+      "role": "Lead Archivist & Governance Analyst",
+      "tier": "Builder",
+      "engagementScore": 94,
+      "joc3Earned": 18,
+      "ipfsCid": "bafkreibtyfe26zvzpmmujpstafvy6gyj6uixm3usx5ddna3xuskov4tedy",
+      "tokenSymbol": "CRMORDD02",
+      "createdAt": "2026-12-26T22:39:05.959Z"
+    },
+    {
+      "id": "cnt-103",
+      "firstName": "Marcus",
+      "lastName": "Chen",
+      "email": "mchen@citadel-watch.io",
+      "phone": "+1-415-555-0177",
+      "organization": "Citadel Watch Security Enclave",
+      "role": "Identity & Zero-Trust Director",
+      "tier": "Partner",
+      "engagementScore": 91,
+      "joc3Earned": 22,
+      "ipfsCid": "bafkreidadfqze5654muh37rskdl3pnezmb37b7lfsdxcimilxv2l7bw6oi",
+      "tokenSymbol": "CRMST037C",
+      "createdAt": "2026-12-26T22:39:05.959Z"
+    }
+  ],
+  "organizations": [
+    {
+      "id": "org-201",
+      "name": "High Directorate & Builders Guild Collective",
+      "sector": "Financial OS & Open Infrastructure",
+      "chapter": "Miami & Global Chapters",
+      "memberCount": 2237,
+      "apiStatus": "CONNECTED",
+      "ipfsCid": "bafkreibtyfe26zvzpmmujpstafvy6gyj6uixm3usx5ddna3xuskov4tedy",
+      "createdAt": "2026-12-26T22:39:05.959Z"
+    },
+    {
+      "id": "org-202",
+      "name": "Fast-Food & Retail Perks Exchange",
+      "sector": "Hospitality, QSR & Grocery APIs",
+      "chapter": "North America POS Network",
+      "memberCount": 18420,
+      "apiStatus": "ACTIVE",
+      "ipfsCid": "bafkreidadfqze5654muh37rskdl3pnezmb37b7lfsdxcimilxv2l7bw6oi",
+      "createdAt": "2026-12-26T22:39:05.959Z"
+    },
+    {
+      "id": "org-203",
+      "name": "Order of the Iron Quill · Sovereign Treasury",
+      "sector": "IPFS Storage & ERC-20 Tokenization",
+      "chapter": "Chain 7773001",
+      "memberCount": 412,
+      "apiStatus": "SYNCED",
+      "ipfsCid": "bafkreigaj57nn27yvydts5xe7mwmwni3wtzyy72unkuscf2bf34emlh3iq",
+      "createdAt": "2026-12-26T22:39:05.959Z"
+    }
+  ],
+  "campaigns": [
+    {
+      "id": "cmp-301",
+      "channel": "EmailCommunication",
+      "subject": "Claim Your Zero-Dollar Lunch Drop via IPFS Data Credits",
+      "audience": "All Verified Workspace Stakeholders (2,237)",
+      "recipientsCount": 2237,
+      "rewardBountyJoc3": 12,
+      "status": "DISPATCHED",
+      "ipfsCid": "bafkreidadfqze5654muh37rskdl3pnezmb37b7lfsdxcimilxv2l7bw6oi",
+      "createdAt": "2026-12-26T22:39:05.959Z"
+    }
+  ],
+  "identityUsers": [
+    {
+      "userId": "88001122-3344-4555-8666-778899001122",
+      "email": "sovereignties3@gmail.com",
+      "displayName": "James Burvelo O'Callaghan III",
+      "workspaceId": "ws-kronos-prime",
+      "tenantName": "Kronos Unified Workspace",
+      "emailVerified": true,
+      "invited": true,
+      "provisioned": true,
+      "inviteToken": "inv_kronos_prime_001",
+      "bountyJoc3": 25,
+      "ipfsCid": "bafkreigaj57nn27yvydts5xe7mwmwni3wtzyy72unkuscf2bf34emlh3iq",
+      "createdAt": "2026-12-26T22:39:05.959Z"
+    }
+  ],
+  "executions": [],
+  "godaddyDigitalMarketing": {
+    "mktgasstId": "b9e957e4-3406-11ee-8336-3417ebe73f23",
+    "wsbvnextId": "558efa16-3168-4552-8fa5-da198b3d5adb",
+    "accountId": "b9e957e4-3406-11ee-8336-3417ebe73f23",
+    "definitionId": "DigitalMarketing-Editor-DoLaunchSEO-B1WpQM5af",
+    "cardId": "DigitalMarketing-Editor-DoLaunchSEO-B1WpQM5af/mktgasst,b9e957e4-3406-11ee-8336-3417ebe73f23|wsbvnext,558efa16-3168-4552-8fa5-da198b3d5adb",
+    "domainName": "citibankdemobusiness.dev",
+    "siteTitle": "#U",
+    "planType": "freemiumV1",
+    "businessCategory": "publicservicesgovt",
+    "poyntBusinessId": "fa57c4bb-b91b-4a82-b6ef-a9f3ebc79bc2",
+    "poyntStatus": "CREATED",
+    "fbPageId": "123921914136720",
+    "gmbApiAccountId": "114116240372964394428",
+    "gmbStatus": "MANUAL_VERIFICATION",
+    "yelpBusinessId": "vwkMqH0eGCArhpncZ82rSA",
+    "yelpState": "DQ_REJECTED",
+    "sevActivated": true,
+    "homepagePublished": true,
+    "areSubscribersContacts": true,
+    "isDnsReady": true,
+    "ownedProducts": [
+      "mktgasst",
+      "gocentral"
+    ],
+    "activatedProducts": [
+      "gocentral"
+    ],
+    "categoryReferrers": {
+      "google": 7,
+      "bing": 4,
+      "facebook": 3,
+      "yahoo": 3,
+      "duckduckgo": 1,
+      "yandex": 1,
+      "t": 1,
+      "myway": 1,
+      "timer4web": 1,
+      "linkedin": 1,
+      "att": 1,
+      "live": 1,
+      "aol": 1,
+      "instagram": 1,
+      "ask": 1,
+      "searchencrypt": 1,
+      "godaddy": 1,
+      "salesforce": 1
+    },
+    "actionLinks": {
+      "view": "http://citibankdemobusiness.dev",
+      "manage": "https://launch.godaddy.com/?account_uid=b9e957e4-3406-11ee-8336-3417ebe73f23&source=GO",
+      "commerceHub": "https://hub.commerce.godaddy.com/ea3d29ec-ef74-4ed2-ae67-5a4040d30cff/",
+      "commerceSellInPerson": "https://payments.godaddy.com/in-person?ventureId=ea3d29ec-ef74-4ed2-ae67-5a4040d30cff&websiteId=558efa16-3168-4552-8fa5-da198b3d5adb",
+      "poyntSetup": "https://558efa16-3168-4552-8fa5-da198b3d5adb.onlinestore.godaddy.com/admin/payment_methods?task=poyntConnect",
+      "olsAddProducts": "https://558efa16-3168-4552-8fa5-da198b3d5adb.onlinestore.godaddy.com/admin/products/new",
+      "campaign": "https://gem.apps.godaddy.com/v1/provision?accountId=b9e957e4-3406-11ee-8336-3417ebe73f23&redirectToLogin=true&path=/promotions",
+      "addSubscribers": "https://gem.apps.godaddy.com/v1/provision?accountId=b9e957e4-3406-11ee-8336-3417ebe73f23&locale=en-US&redirectToLogin=true&path=/audience_members#import",
+      "sevLaunch": "https://searchenginevisibility.godaddy.com/externalappstart?account_uid=b9e957e4-3406-11ee-8336-3417ebe73f23&marketid=en-US&appLink=VNEXT",
+      "gmbLaunch": "https://dashboard.godaddy.com/account/b9e957e4-3406-11ee-8336-3417ebe73f23/gmb",
+      "yelpLaunch": "https://dashboard.godaddy.com/account/b9e957e4-3406-11ee-8336-3417ebe73f23/yelp",
+      "fbPageCreate": "https://dashboard.godaddy.com/fbPageCreate/558efa16-3168-4552-8fa5-da198b3d5adb?accountId=b9e957e4-3406-11ee-8336-3417ebe73f23"
+    },
+    "tasksCompleted": [],
+    "lastSyncedAt": "2026-12-26T22:39:05.959Z"
+  },
+  "mastercardQuantumConnect": {
+    "developerId": "158137",
+    "username": "0dac8ce291049f4a8a8e",
+    "email": "diplomat@citibankdemobusiness.dev",
+    "firstname": "james",
+    "lastname": "ocallaghan",
+    "mpBusinessName": "citibankdemobusiness.dev",
+    "ldapId": "23c797d7-e5d7-4db2-b7a4-dd062227ad22",
+    "connectLinkStatus": "Approved",
+    "userCompanyVerified": true,
+    "features": [
+      "COMPANY_ID_JOB",
+      "NOTIFIER_MIGRATION",
+      "DEVPORTAL_MIGRATION",
+      "AMC_NOTIFIER_MIGRATION",
+      "FINICITY",
+      "MCAPI_EVENT_ENABLED",
+      "ARGUS_PLATFORM_ENABLED",
+      "MTLS_V2",
+      "COLLABORATORS_MIGRATION",
+      "MCAPI_PROJECT_EVENT_ENABLED",
+      "MCC_VERIFICATION",
+      "CLIENTHUB_US_BE",
+      "SRC_BUTTON",
+      "NEW_PROJECT_DASHBOARD"
+    ],
+    "projects": [
+      {
+        "id": "414808",
+        "uuid": "c19e0d95-e9bc-462d-bbad-2399234d3eb1",
+        "name": "Quantum Bank Connect",
+        "status": "sandbox",
+        "authType": "OAUTH10A",
+        "siteName": "citibankdemobusiness.dev",
+        "teamName": null,
+        "partnerIds": [],
+        "apis": [
+          {
+            "id": "573094",
+            "type": "AuthenticationFacilitatorAPI",
+            "serviceId": 1776,
+            "serviceName": "Authentication Facilitator",
+            "status": "Approved",
+            "sandboxStatus": "Approved",
+            "endpoint": "https://eojf6ox76t9ty4k.m.pipedream.net",
+            "isOptInForBilling": true
+          },
+          {
+            "id": "573096",
+            "type": "BillPay",
+            "serviceId": 1796,
+            "serviceName": "Bill Payment Validator",
+            "status": "Approved",
+            "sandboxStatus": "Approved",
+            "endpoint": "https://eojf6ox76t9ty4k.m.pipedream.net",
+            "isOptInForBilling": true
+          },
+          {
+            "id": "573088",
+            "type": "LoyaltyRewardsCatalog",
+            "serviceId": 1927,
+            "serviceName": "Traditional Fulfillment Service",
+            "status": "Approved",
+            "sandboxStatus": "Approved",
+            "endpoint": "https://eojf6ox76t9ty4k.m.pipedream.net",
+            "isOptInForBilling": true
+          },
+          {
+            "id": "535751",
+            "type": "MastercardSendCrossBorder",
+            "serviceId": 2028,
+            "serviceName": "Mastercard Cross-Border Services",
+            "status": "Approved",
+            "sandboxStatus": "Approved",
+            "endpoint": "https://eojf6ox76t9ty4k.m.pipedream.net",
+            "isOptInForBilling": true
+          },
+          {
+            "id": "573104",
+            "type": "bps-bpa-service",
+            "serviceId": 1808,
+            "serviceName": "Buyer Payment Agent",
+            "status": "Approved",
+            "sandboxStatus": "Approved",
+            "endpoint": "https://eojf6ox76t9ty4k.m.pipedream.net",
+            "isOptInForBilling": true
+          },
+          {
+            "id": "573098",
+            "type": "business_payment_controlls",
+            "serviceId": 2245,
+            "serviceName": "Business Payment Controls",
+            "status": "Approved",
+            "sandboxStatus": "Approved",
+            "endpoint": null,
+            "isOptInForBilling": true
+          },
+          {
+            "id": "573070",
+            "type": "open-banking-connect-ais",
+            "serviceId": 2166,
+            "serviceName": "Open Banking Connect Account Information Service",
+            "status": "Approved",
+            "sandboxStatus": "Approved",
+            "endpoint": "https://eojf6ox76t9ty4k.m.pipedream.net",
+            "isOptInForBilling": true
+          },
+          {
+            "id": "573082",
+            "type": "open-banking-connect-api",
+            "serviceId": 2168,
+            "serviceName": "Open Banking Connect Payment Initiation Service",
+            "status": "Approved",
+            "sandboxStatus": "Approved",
+            "endpoint": null,
+            "isOptInForBilling": true
+          },
+          {
+            "id": "573100",
+            "type": "transaction-notifications",
+            "serviceId": 2324,
+            "serviceName": "Transaction Notifications",
+            "status": "Approved",
+            "sandboxStatus": "Approved",
+            "endpoint": "https://eojf6ox76t9ty4k.m.pipedream.net",
+            "isOptInForBilling": true
+          }
+        ],
+        "keys": [
+          {
+            "id": "4f26e683...0000",
+            "type": "encryption-mc",
+            "name": "Jo0805110",
+            "api": "MastercardSendCrossBorder",
+            "expirationDate": "2025-03-21T01:50:01Z",
+            "status": "A",
+            "hasSignedCert": true,
+            "certificateDN": "citibankdemobusiness.dev",
+            "maskedConsumerKey": "KZAjtj...42e6!4f26e683"
+          },
+          {
+            "id": "8b1c631b...0000",
+            "type": "sandbox",
+            "name": "quantum-bank-connect-sandbox-1706301716554",
+            "api": "app.moderntreasury.com/api",
+            "expirationDate": "2025-02-23T20:42:26Z",
+            "status": "A",
+            "hasSignedCert": true,
+            "certificateDN": "citibankdemobusiness.dev",
+            "maskedConsumerKey": "KZAjtj...42e6!8b1c631b"
+          },
+          {
+            "id": "30045975...0000",
+            "type": "encryption-client",
+            "name": "open-banking-connect-aisClientEnc1706301747",
+            "api": "open-banking-connect-ais",
+            "expirationDate": "2025-02-24T20:42:27Z",
+            "status": "A",
+            "hasSignedCert": true,
+            "certificateDN": "citibankdemobusiness.dev",
+            "maskedConsumerKey": "KZAjtj...42e6!30045975"
+          },
+          {
+            "id": "e6d87172...0000",
+            "type": "encryption-client",
+            "name": "open-banking-connect-apiClientEnc1706301989",
+            "api": "open-banking-connect-api",
+            "expirationDate": "2025-02-24T20:46:29Z",
+            "status": "A",
+            "hasSignedCert": true,
+            "certificateDN": "citibankdemobusiness.dev",
+            "maskedConsumerKey": "KZAjtj...42e6!e6d87172"
+          },
+          {
+            "id": "9207ff34...0000",
+            "type": "encryption-client",
+            "name": "bps-bpa-serviceClientEnc1706303005",
+            "api": "bps-bpa-service",
+            "expirationDate": "2025-02-24T21:03:26Z",
+            "status": "A",
+            "hasSignedCert": true,
+            "certificateDN": "citibankdemobusiness.dev",
+            "maskedConsumerKey": "KZAjtj...42e6!9207ff34"
+          }
+        ]
+      },
+      {
+        "id": "d3328ea4-1784-4bc6-b525-f109a17a7c5c",
+        "uuid": "7e61b1b1-e6b1-4088-8cb3-a99544dbc1c0",
+        "name": "quantum bank",
+        "status": "sandbox",
+        "authType": "FINICITY",
+        "siteName": "citibankdemobusiness.dev",
+        "teamName": "TeamRocket",
+        "partnerIds": [
+          "2445584415156"
+        ],
+        "apis": [
+          {
+            "id": "465591",
+            "type": "open-banking",
+            "serviceId": 1443,
+            "serviceName": "Open Banking",
+            "status": "Approved",
+            "sandboxStatus": "Approved",
+            "endpoint": null,
+            "isOptInForBilling": false
+          }
+        ],
+        "keys": []
+      }
+    ],
+    "invokedCount": 0,
+    "lastInvokedAt": "2026-12-26T22:39:05.959Z"
+  },
+  "updatedAt": "2026-12-26T22:45:50.176Z",
+  "companies": [
+    {
+      "id": "co-kronos-os",
+      "name": "Kronos Apex Financial OS & Self-Funding Holding Syndicate",
+      "ticker": "KRNX",
+      "sector": "Self-Funding Sovereign FinTech & Data Crypto",
+      "domain": "kronos.local:3000",
+      "headquarters": "Miami, FL 33132 (Port 3000)",
+      "founders": "James Burvelo O'Callaghan III",
+      "initialValuationUsd": 420690000,
+      "sharePriceUsd": 42.07,
+      "sharesAuthorized": 10000000,
+      "ipoTargetUsd": 100000000,
+      "raisedUsd": 84138000,
+      "joc3GrantBalance": 4200,
+      "stage": "PUBLIC_TRADING",
+      "exhibitStatus": "EXHIBIT_B_READY",
+      "ipfsCid": "bafkreibqsojstst7itoulgkratyzy4qmarrrthrmto24cusyj2q3bydgxe",
+      "tokenSymbol": "KRNX-IPFS",
+      "notes": "Flagship self-funding engine capturing IPFS byte fees, form dividends, and 15% IPO platform underwriting fees.",
+      "fundedEvents": [
+        {
+          "id": "fund-krnx-1",
+          "source": "App Self-Funding Treasury",
+          "amountUsd": 84138000,
+          "joc3Amount": 4200,
+          "ipfsCid": "bafkreibqsojstst7itoulgkratyzy4qmarrrthrmto24cusyj2q3bydgxe",
+          "createdAt": "2026-12-26T22:45:50.162Z"
+        }
+      ],
+      "createdAt": "2026-12-26T22:45:50.162Z",
+      "updatedAt": "2026-12-26T22:45:50.162Z"
+    },
+    {
+      "id": "co-quantum-bank",
+      "name": "Quantum Bank Connect Holdings Inc.",
+      "ticker": "QBNK",
+      "sector": "Mastercard Open Banking & Finicity Rails",
+      "domain": "citibankdemobusiness.dev",
+      "headquarters": "Miami, FL · Mastercard Project #414808",
+      "founders": "James OCallaghan · TeamRocket",
+      "initialValuationUsd": 125000000,
+      "sharePriceUsd": 25,
+      "sharesAuthorized": 5000000,
+      "ipoTargetUsd": 50000000,
+      "raisedUsd": 31250000,
+      "joc3GrantBalance": 1850,
+      "stage": "IPO_FILED",
+      "exhibitStatus": "EXHIBIT_B_READY",
+      "ipfsCid": "bafkreigrmbikozvytkkvgc2qhx744p6wtycccrhrtbumdy7dd3ygpofsgm",
+      "tokenSymbol": "QBNK-IPFS",
+      "notes": "10 approved Mastercard & Finicity APIs (BillPay, LoyaltyRewards, CrossBorder Send, Open Banking Connect).",
+      "fundedEvents": [
+        {
+          "id": "fund-qbnk-1",
+          "source": "Miami Heat Coalition Pool",
+          "amountUsd": 31250000,
+          "joc3Amount": 1850,
+          "ipfsCid": "bafkreigrmbikozvytkkvgc2qhx744p6wtycccrhrtbumdy7dd3ygpofsgm",
+          "createdAt": "2026-12-26T22:45:50.162Z"
+        }
+      ],
+      "createdAt": "2026-12-26T22:45:50.162Z",
+      "updatedAt": "2026-12-26T22:45:50.162Z"
+    },
+    {
+      "id": "co-poynt-commerce",
+      "name": "Citibank Demo Business & GoDaddy Poynt Commerce Co.",
+      "ticker": "PYNT",
+      "sector": "POS Terminals, Search Referrers & Fast-Food Perks",
+      "domain": "citibankdemobusiness.dev",
+      "headquarters": "Miami, FL · Poynt fa57c4bb",
+      "founders": "Heat Coalition & Commerce Desk",
+      "initialValuationUsd": 64000000,
+      "sharePriceUsd": 16,
+      "sharesAuthorized": 4000000,
+      "ipoTargetUsd": 25000000,
+      "raisedUsd": 16000000,
+      "joc3GrantBalance": 920,
+      "stage": "FUNDED",
+      "exhibitStatus": "EXHIBIT_C_ACTIVE",
+      "ipfsCid": "bafkreieqobg6nmxvxpk2vktwqftogcmnvhmm2venhhd4c4tveisekj2hvq",
+      "tokenSymbol": "PYNT-IPFS",
+      "notes": "Linked GoDaddy wsbvnext marketing assistant, 18 search referrers, and $0.00 Poynt terminal rewards.",
+      "fundedEvents": [
+        {
+          "id": "fund-pynt-1",
+          "source": "JOC3 Data Dividend",
+          "amountUsd": 16000000,
+          "joc3Amount": 920,
+          "ipfsCid": "bafkreieqobg6nmxvxpk2vktwqftogcmnvhmm2venhhd4c4tveisekj2hvq",
+          "createdAt": "2026-12-26T22:45:50.162Z"
+        }
+      ],
+      "createdAt": "2026-12-26T22:45:50.162Z",
+      "updatedAt": "2026-12-26T22:45:50.162Z"
+    }
+  ],
+  "selfFundingTreasury": {
+    "appTreasuryUsd": 14250000,
+    "appTreasuryJoc3": 8420.5,
+    "selfFundedCycles": 3,
+    "totalCapitalAllocatedUsd": 131388000,
+    "totalIpoFeesRecycledUsd": 4250000,
+    "autonomousYieldRatePct": 13.37,
+    "treasuryCid": "bafkreievtvxkajc2jwldvnt5salnvuxsufayejr7hl3qbvkyqo4w6vucvy",
+    "lastSelfFundedAt": "2026-12-26T22:45:50.170Z",
+    "events": [
+      {
+        "id": "sf-seed-1",
+        "type": "SELF_FUND",
+        "summary": "Harvested GoDaddy referrers, Mastercard Quantum Bank tolls & IPFS byte dividends into App Treasury",
+        "usdDelta": 4250000,
+        "joc3Delta": 1200,
+        "ipfsCid": "bafkreievtvxkajc2jwldvnt5salnvuxsufayejr7hl3qbvkyqo4w6vucvy",
+        "createdAt": "2026-12-26T22:45:50.170Z"
+      }
+    ]
+  }
+}

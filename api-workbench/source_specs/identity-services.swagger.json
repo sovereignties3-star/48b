@@ -1,0 +1,1238 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "version": "v1",
+    "title": "Identity Services API"
+  },
+  "paths": {
+    "/api/v1/Services/Roots": {
+      "get": {
+        "tags": ["Services"],
+        "operationId": "ApiV1ServicesRootsGet",
+        "consumes": [],
+        "produces": [],
+        "parameters": [],
+        "responses": {
+          "200": { "description": "Success" }
+        }
+      }
+    },
+    "/api/v1/Services/ResetPassword/{userId}": {
+      "get": {
+        "tags": ["Services"],
+        "operationId": "ApiV1ServicesResetPasswordByUserIdGet",
+        "consumes": [],
+        "produces": ["application/json"],
+        "parameters": [
+          {
+            "name": "userId",
+            "in": "path",
+            "required": true,
+            "type": "string",
+            "format": "uuid"
+          },
+          {
+            "name": "returnUrl",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "schema": { "$ref": "#/definitions/PWResetResult" }
+          },
+          "404": { "description": "Not Found" }
+        }
+      }
+    },
+    "/api/v1/Services/ResetPasswordUpdation": {
+      "post": {
+        "tags": ["Services"],
+        "operationId": "ApiV1ServicesResetPasswordUpdationPost",
+        "consumes": [
+          "application/json-patch+json",
+          "application/json",
+          "text/json",
+          "application/*+json"
+        ],
+        "produces": ["application/json"],
+        "parameters": [
+          {
+            "name": "createItem",
+            "in": "body",
+            "required": false,
+            "schema": { "$ref": "#/definitions/ResetPasswordCreateItem" }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "schema": { "$ref": "#/definitions/PWResetResult" }
+          },
+          "404": { "description": "Not Found" }
+        }
+      }
+    },
+    "/api/v1/Services/ResetPasswordByText/{userId}": {
+      "get": {
+        "tags": ["Services"],
+        "operationId": "ApiV1ServicesResetPasswordByTextByUserIdGet",
+        "consumes": [],
+        "produces": ["application/json"],
+        "parameters": [
+          {
+            "name": "userId",
+            "in": "path",
+            "required": true,
+            "type": "string",
+            "format": "uuid"
+          },
+          {
+            "name": "returnUrl",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "schema": { "$ref": "#/definitions/PWResetResult" }
+          },
+          "404": { "description": "Not Found" }
+        }
+      }
+    },
+    "/api/v1/Services/InviteToken": {
+      "post": {
+        "tags": ["Services"],
+        "operationId": "ApiV1ServicesInviteTokenPost",
+        "consumes": [
+          "application/json-patch+json",
+          "application/json",
+          "text/json",
+          "application/*+json"
+        ],
+        "produces": ["application/json"],
+        "parameters": [
+          {
+            "name": "createItem",
+            "in": "body",
+            "required": false,
+            "schema": { "$ref": "#/definitions/InviteRequestCreateItem" }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "schema": { "$ref": "#/definitions/InviteResult" }
+          },
+          "400": { "description": "Bad Request" }
+        }
+      }
+    },
+    "/api/v1/Services/bulkInvite": {
+      "post": {
+        "tags": ["Services"],
+        "operationId": "ApiV1ServicesBulkInvitePost",
+        "consumes": [
+          "application/json-patch+json",
+          "application/json",
+          "text/json",
+          "application/*+json"
+        ],
+        "produces": ["application/json"],
+        "parameters": [
+          {
+            "name": "createItems",
+            "in": "body",
+            "required": false,
+            "schema": {
+              "type": "array",
+              "items": { "$ref": "#/definitions/InviteRequestCreateItem" }
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "schema": {
+              "type": "array",
+              "items": { "$ref": "#/definitions/BulkInviteResult" }
+            }
+          },
+          "400": { "description": "Bad Request" }
+        }
+      }
+    },
+    "/api/v1/Services/SendInvite": {
+      "post": {
+        "tags": ["Services"],
+        "operationId": "ApiV1ServicesSendInvitePost",
+        "consumes": [
+          "application/json-patch+json",
+          "application/json",
+          "text/json",
+          "application/*+json"
+        ],
+        "produces": ["application/json"],
+        "parameters": [
+          {
+            "name": "createItem",
+            "in": "body",
+            "required": false,
+            "schema": { "$ref": "#/definitions/SendInviteRequestCreateItem" }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "schema": { "$ref": "#/definitions/InviteResult" }
+          },
+          "400": { "description": "Bad Request" }
+        }
+      }
+    },
+    "/api/v1/Services/SendActivateWorkspaceInvite": {
+      "post": {
+        "tags": ["Services"],
+        "operationId": "ApiV1ServicesSendActivateWorkspaceInvitePost",
+        "consumes": [
+          "application/json-patch+json",
+          "application/json",
+          "text/json",
+          "application/*+json"
+        ],
+        "produces": ["application/json"],
+        "parameters": [
+          {
+            "name": "createItem",
+            "in": "body",
+            "required": false,
+            "schema": { "$ref": "#/definitions/SendInviteRequestCreateItem" }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "schema": { "$ref": "#/definitions/InviteResult" }
+          },
+          "400": { "description": "Bad Request" }
+        }
+      }
+    },
+    "/api/v1/Services/IsEmailVerified": {
+      "get": {
+        "tags": ["Services"],
+        "operationId": "ApiV1ServicesIsEmailVerifiedGet",
+        "consumes": [],
+        "produces": ["application/json"],
+        "parameters": [
+          {
+            "name": "userId",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "schema": { "$ref": "#/definitions/EmailVerifiedResult" }
+          },
+          "400": { "description": "Bad Request" }
+        }
+      }
+    },
+    "/api/v1/Services/ResendInvite": {
+      "post": {
+        "tags": ["Services"],
+        "operationId": "ApiV1ServicesResendInvitePost",
+        "consumes": [
+          "application/json-patch+json",
+          "application/json",
+          "text/json",
+          "application/*+json"
+        ],
+        "produces": ["application/json"],
+        "parameters": [
+          {
+            "name": "createItem",
+            "in": "body",
+            "required": false,
+            "schema": { "$ref": "#/definitions/SendInviteRequestCreateItem" }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "schema": { "$ref": "#/definitions/InviteResult" }
+          },
+          "400": { "description": "Bad Request" }
+        }
+      }
+    },
+    "/api/v1/Services/IsInvited": {
+      "post": {
+        "tags": ["Services"],
+        "operationId": "ApiV1ServicesIsInvitedPost",
+        "consumes": [
+          "application/json-patch+json",
+          "application/json",
+          "text/json",
+          "application/*+json"
+        ],
+        "produces": ["application/json"],
+        "parameters": [
+          {
+            "name": "createItem",
+            "in": "body",
+            "required": false,
+            "schema": { "$ref": "#/definitions/IsInvitedRequestCreateItem" }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "schema": { "$ref": "#/definitions/InviteStatusClientView" }
+          },
+          "400": { "description": "Bad Request" }
+        }
+      }
+    },
+    "/api/v1/Services/AuthenticateEmail/{email}": {
+      "get": {
+        "tags": ["Services"],
+        "operationId": "ApiV1ServicesAuthenticateEmailByEmailGet",
+        "consumes": [],
+        "produces": ["application/json"],
+        "parameters": [
+          {
+            "name": "email",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "name": "returnUrl",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "schema": { "$ref": "#/definitions/AuthEmailResult" }
+          },
+          "400": { "description": "Bad Request" }
+        }
+      }
+    },
+    "/api/v1/Services/ReAuthenticateEmail/{userId}": {
+      "get": {
+        "tags": ["Services"],
+        "operationId": "ApiV1ServicesReAuthenticateEmailByUserIdGet",
+        "consumes": [],
+        "produces": ["application/json"],
+        "parameters": [
+          {
+            "name": "userId",
+            "in": "path",
+            "required": true,
+            "type": "string",
+            "format": "uuid"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "schema": { "$ref": "#/definitions/AuthEmailResult" }
+          },
+          "400": { "description": "Bad Request" }
+        }
+      }
+    },
+    "/api/v1/Services/DeleteUser": {
+      "post": {
+        "tags": ["Services"],
+        "operationId": "ApiV1ServicesDeleteUserPost",
+        "consumes": [
+          "application/json-patch+json",
+          "application/json",
+          "text/json",
+          "application/*+json"
+        ],
+        "produces": ["application/json"],
+        "parameters": [
+          {
+            "name": "requestModel",
+            "in": "body",
+            "required": false,
+            "schema": { "$ref": "#/definitions/DeleteUserRequestModel" }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "schema": { "$ref": "#/definitions/InviteResult" }
+          },
+          "400": { "description": "Bad Request" }
+        }
+      }
+    },
+    "/api/v1/Services/RecoverDeletedUser": {
+      "post": {
+        "tags": ["Services"],
+        "operationId": "ApiV1ServicesRecoverDeletedUserPost",
+        "consumes": [
+          "application/json-patch+json",
+          "application/json",
+          "text/json",
+          "application/*+json"
+        ],
+        "produces": ["application/json"],
+        "parameters": [
+          {
+            "name": "requestModel",
+            "in": "body",
+            "required": false,
+            "schema": {
+              "type": "array",
+              "items": { "type": "string" }
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "schema": { "$ref": "#/definitions/InviteResult" }
+          },
+          "400": { "description": "Bad Request" }
+        }
+      }
+    },
+    "/api/v1/Services/UpdateUserStatus": {
+      "post": {
+        "tags": ["Services"],
+        "operationId": "ApiV1ServicesUpdateUserStatusPost",
+        "consumes": [
+          "application/json-patch+json",
+          "application/json",
+          "text/json",
+          "application/*+json"
+        ],
+        "produces": ["application/json"],
+        "parameters": [
+          {
+            "name": "requestModel",
+            "in": "body",
+            "required": false,
+            "schema": { "$ref": "#/definitions/UserRequestModel" }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "schema": { "$ref": "#/definitions/InviteResult" }
+          },
+          "400": { "description": "Bad Request" }
+        }
+      }
+    },
+    "/api/v1/Services/RegisterTenant": {
+      "post": {
+        "tags": ["Services"],
+        "operationId": "ApiV1ServicesRegisterTenantPost",
+        "consumes": [
+          "application/json-patch+json",
+          "application/json",
+          "text/json",
+          "application/*+json"
+        ],
+        "produces": ["application/json"],
+        "parameters": [
+          {
+            "name": "createItem",
+            "in": "body",
+            "required": false,
+            "schema": { "$ref": "#/definitions/TenantCreateItem" }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "schema": { "$ref": "#/definitions/InviteStatusClientView" }
+          },
+          "400": { "description": "Bad Request" }
+        }
+      }
+    },
+    "/api/v1/Services/GetInvitedUserList": {
+      "get": {
+        "tags": ["Services"],
+        "operationId": "ApiV1ServicesGetInvitedUserListGet",
+        "consumes": [],
+        "produces": ["application/json"],
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "schema": { "$ref": "#/definitions/InviteStatusClientView" }
+          },
+          "400": { "description": "Bad Request" }
+        }
+      }
+    },
+    "/api/v1/Services/UserWorkSpaceList/{IdenityId}": {
+      "post": {
+        "tags": ["Services"],
+        "operationId": "ApiV1ServicesUserWorkSpaceListByIdenityIdPost",
+        "consumes": [],
+        "produces": ["application/json"],
+        "parameters": [
+          {
+            "name": "IdenityId",
+            "in": "path",
+            "required": true,
+            "type": "string",
+            "format": "uuid"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "schema": {
+              "type": "array",
+              "items": { "$ref": "#/definitions/UserWorkSpaceClientView" }
+            }
+          },
+          "404": { "description": "Not Found" }
+        }
+      }
+    },
+    "/api/v1/Services/GetUserWorkSpaceListByIdentityId/{IdenityId}": {
+      "get": {
+        "tags": ["Services"],
+        "operationId": "ApiV1ServicesGetUserWorkSpaceListByIdentityIdByIdenityIdGet",
+        "consumes": [],
+        "produces": ["application/json"],
+        "parameters": [
+          {
+            "name": "IdenityId",
+            "in": "path",
+            "required": true,
+            "type": "string",
+            "format": "uuid"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "schema": {
+              "type": "array",
+              "items": { "$ref": "#/definitions/UserWorkSpaceClientView" }
+            }
+          },
+          "404": { "description": "Not Found" }
+        }
+      }
+    },
+    "/api/v1/Services/Authrize": {
+      "post": {
+        "tags": ["Services"],
+        "operationId": "ApiV1ServicesAuthrizePost",
+        "consumes": [
+          "application/json-patch+json",
+          "application/json",
+          "text/json",
+          "application/*+json"
+        ],
+        "produces": ["application/json"],
+        "parameters": [
+          {
+            "name": "model",
+            "in": "body",
+            "required": false,
+            "schema": { "$ref": "#/definitions/UserAuthModel" }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "schema": {
+              "type": "array",
+              "items": { "$ref": "#/definitions/UserWorkSpaceClientView" }
+            }
+          },
+          "404": { "description": "Not Found" }
+        }
+      }
+    },
+    "/api/v1/Services/AuthorizeUserAccess": {
+      "post": {
+        "tags": ["Services"],
+        "operationId": "ApiV1ServicesAuthorizeUserAccessPost",
+        "consumes": [
+          "application/json-patch+json",
+          "application/json",
+          "text/json",
+          "application/*+json"
+        ],
+        "produces": ["application/json"],
+        "parameters": [
+          {
+            "name": "model",
+            "in": "body",
+            "required": false,
+            "schema": { "$ref": "#/definitions/UserAuthModel" }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "schema": {
+              "type": "array",
+              "items": { "$ref": "#/definitions/UserWorkSpaceClientView" }
+            }
+          },
+          "404": { "description": "Not Found" }
+        }
+      }
+    },
+    "/api/v1/Services/AuthorizeUserForWorkSpace": {
+      "post": {
+        "tags": ["Services"],
+        "operationId": "ApiV1ServicesAuthorizeUserForWorkSpacePost",
+        "consumes": [
+          "application/json-patch+json",
+          "application/json",
+          "text/json",
+          "application/*+json"
+        ],
+        "produces": ["application/json"],
+        "parameters": [
+          {
+            "name": "model",
+            "in": "body",
+            "required": false,
+            "schema": { "$ref": "#/definitions/UserWorkSpaceAuthModel" }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "schema": {
+              "type": "array",
+              "items": { "$ref": "#/definitions/TokenViewModel" }
+            }
+          },
+          "404": { "description": "Not Found" }
+        }
+      }
+    },
+    "/api/v1/Services/provisionLogins": {
+      "post": {
+        "tags": ["Services"],
+        "operationId": "ApiV1ServicesProvisionLoginsPost",
+        "consumes": [
+          "application/json-patch+json",
+          "application/json",
+          "text/json",
+          "application/*+json"
+        ],
+        "produces": ["application/json"],
+        "parameters": [
+          {
+            "name": "command",
+            "in": "body",
+            "required": false,
+            "schema": { "$ref": "#/definitions/ProvisionLoginsCommand" }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "schema": {
+              "type": "array",
+              "items": { "$ref": "#/definitions/ProvisionLoginResult" }
+            }
+          },
+          "400": { "description": "Bad Request" }
+        }
+      }
+    },
+    "/api/v1/Services/RefreshToken": {
+      "post": {
+        "tags": ["Services"],
+        "operationId": "ApiV1ServicesRefreshTokenPost",
+        "consumes": [
+          "application/json-patch+json",
+          "application/json",
+          "text/json",
+          "application/*+json"
+        ],
+        "produces": ["application/json"],
+        "parameters": [
+          {
+            "name": "model",
+            "in": "body",
+            "required": false,
+            "schema": { "$ref": "#/definitions/UserRefreshTokenModel" }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "schema": {
+              "type": "array",
+              "items": { "$ref": "#/definitions/TokenViewModel" }
+            }
+          },
+          "404": { "description": "Not Found" }
+        }
+      }
+    },
+    "/api/v1/SystemEmailTemplate/definitions": {
+      "get": {
+        "tags": ["SystemEmailTemplate"],
+        "operationId": "ApiV1SystemEmailTemplateDefinitionsGet",
+        "consumes": [],
+        "produces": ["application/json"],
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "schema": {
+              "type": "array",
+              "items": { "$ref": "#/definitions/SystemEmailTemplateDefinition" }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/SystemEmailTemplate/send": {
+      "post": {
+        "tags": ["SystemEmailTemplate"],
+        "operationId": "ApiV1SystemEmailTemplateSendPost",
+        "consumes": [
+          "application/json-patch+json",
+          "application/json",
+          "text/json",
+          "application/*+json"
+        ],
+        "produces": ["application/json"],
+        "parameters": [
+          {
+            "name": "request",
+            "in": "body",
+            "required": false,
+            "schema": { "$ref": "#/definitions/SystemEmailSendRequest" }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "schema": { "$ref": "#/definitions/SystemEmailTestSendResult" }
+          },
+          "400": { "description": "Bad Request" }
+        }
+      }
+    },
+    "/api/v1/SystemEmailTemplate/sendTest": {
+      "post": {
+        "tags": ["SystemEmailTemplate"],
+        "operationId": "ApiV1SystemEmailTemplateSendTestPost",
+        "consumes": [
+          "application/json-patch+json",
+          "application/json",
+          "text/json",
+          "application/*+json"
+        ],
+        "produces": ["application/json"],
+        "parameters": [
+          {
+            "name": "request",
+            "in": "body",
+            "required": false,
+            "schema": { "$ref": "#/definitions/SystemEmailTestSendRequest" }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "schema": { "$ref": "#/definitions/SystemEmailTestSendResult" }
+          },
+          "400": { "description": "Bad Request" }
+        }
+      }
+    },
+    "/api/v1/SystemEmailTemplate/preview": {
+      "post": {
+        "tags": ["SystemEmailTemplate"],
+        "operationId": "ApiV1SystemEmailTemplatePreviewPost",
+        "consumes": [
+          "application/json-patch+json",
+          "application/json",
+          "text/json",
+          "application/*+json"
+        ],
+        "produces": ["application/json"],
+        "parameters": [
+          {
+            "name": "request",
+            "in": "body",
+            "required": false,
+            "schema": { "$ref": "#/definitions/SystemEmailPreviewRequest" }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "schema": { "$ref": "#/definitions/SystemEmailPreviewResult" }
+          },
+          "400": { "description": "Bad Request" }
+        }
+      }
+    },
+    "/api/v1/Users/{email}": {
+      "get": {
+        "tags": ["Users"],
+        "operationId": "ApiV1UsersByEmailGet",
+        "consumes": [],
+        "produces": ["application/json"],
+        "parameters": [
+          {
+            "name": "email",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "schema": { "$ref": "#/definitions/UserClientView" }
+          },
+          "403": { "description": "Forbidden" },
+          "404": { "description": "Not Found" }
+        }
+      }
+    },
+    "/api/v1/Users/{userId}": {
+      "get": {
+        "tags": ["Users"],
+        "operationId": "ApiV1UsersByUserIdGet",
+        "consumes": [],
+        "produces": ["application/json"],
+        "parameters": [
+          {
+            "name": "userId",
+            "in": "path",
+            "required": true,
+            "type": "string",
+            "format": "uuid"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "schema": { "$ref": "#/definitions/UserClientView" }
+          },
+          "404": { "description": "Not Found" }
+        }
+      }
+    }
+  },
+  "definitions": {
+    "PWResetResult": {
+      "type": "object",
+      "properties": {
+        "cToken": { "format": "uuid", "type": "string" },
+        "userId": { "format": "uuid", "type": "string" },
+        "tokenExpirationDateUTC": { "format": "date-time", "type": "string" },
+        "email": { "type": "string" }
+      }
+    },
+    "ResetPasswordCreateItem": {
+      "type": "object",
+      "properties": {
+        "userId": { "format": "uuid", "type": "string" },
+        "returnUrl": { "type": "string" },
+        "tenantDisplayName": { "type": "string" },
+        "tenantLogo": { "type": "string" }
+      }
+    },
+    "InviteRequestCreateItem": {
+      "type": "object",
+      "properties": {
+        "tenantCode": { "type": "string" },
+        "emailIds": { "type": "array", "items": { "type": "string" } },
+        "firstName": { "type": "string" },
+        "middleName": { "type": "string" },
+        "lastName": { "type": "string" },
+        "peopleId": { "format": "uuid", "type": "string" },
+        "returnUrl": { "type": "string" },
+        "createdDate": { "format": "date-time", "type": "string" },
+        "createdBy": { "format": "uuid", "type": "string" },
+        "senderId": { "format": "uuid", "type": "string" },
+        "senderEmail": { "type": "string" },
+        "senderFirstName": { "type": "string" },
+        "senderLastName": { "type": "string" }
+      }
+    },
+    "InviteResult": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "enum": ["Success", "UserAlreadyExists", "Pending", "Available", "EmailSendFailed"],
+          "type": "string"
+        },
+        "identityId": { "type": "string" },
+        "cToken": { "format": "uuid", "type": "string" },
+        "emailIds": { "type": "array", "items": { "type": "string" } },
+        "tokenExpirationDateUTC": { "format": "date-time", "type": "string" },
+        "tokenCreatedDateUTC": { "format": "date-time", "type": "string" },
+        "tokenCreatedBy": { "format": "uuid", "type": "string" },
+        "lastEmailSendStatus": { "type": "string" },
+        "lastEmailSendHttpStatusCode": { "format": "int32", "type": "integer" },
+        "lastEmailSendError": { "type": "string" },
+        "lastEmailSendAtUtc": { "format": "date-time", "type": "string" },
+        "lastEmailSendSubject": { "type": "string" },
+        "lastEmailSendRetryCount": { "format": "int32", "type": "integer" }
+      }
+    },
+    "BulkInviteResult": {
+      "type": "object",
+      "properties": {
+        "status": { "format": "int32", "type": "integer" },
+        "emailSendError": { "type": "string" },
+        "identityId": { "type": "string" },
+        "cToken": { "format": "uuid", "type": "string" },
+        "emailIds": { "type": "array", "items": { "type": "string" } },
+        "tokenExpirationDateUTC": { "format": "date-time", "type": "string" },
+        "tokenCreatedDateUTC": { "format": "date-time", "type": "string" },
+        "tokenCreatedBy": { "format": "uuid", "type": "string" },
+        "peopleId": { "format": "uuid", "type": "string" }
+      }
+    },
+    "SendInviteRequestCreateItem": {
+      "type": "object",
+      "properties": {
+        "tenantCode": { "type": "string" },
+        "emailIds": { "type": "array", "items": { "type": "string" } },
+        "firstName": { "type": "string" },
+        "middleName": { "type": "string" },
+        "lastName": { "type": "string" },
+        "cToken": { "format": "uuid", "type": "string" },
+        "returnUrl": { "type": "string" },
+        "loginPersonId": { "format": "uuid", "type": "string" },
+        "senderId": { "format": "uuid", "type": "string" },
+        "senderEmail": { "type": "string" },
+        "senderFirstName": { "type": "string" },
+        "senderLastName": { "type": "string" }
+      }
+    },
+    "EmailVerifiedResult": {
+      "type": "object",
+      "properties": {
+        "isVerified": { "type": "boolean" },
+        "email": { "type": "string" }
+      }
+    },
+    "IsInvitedRequestCreateItem": {
+      "type": "object",
+      "properties": {
+        "tenantCode": { "type": "string" },
+        "peopleId": { "format": "uuid", "type": "string" },
+        "createdDate": { "format": "date-time", "type": "string" },
+        "createdBy": { "format": "uuid", "type": "string" }
+      }
+    },
+    "InviteStatusClientView": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "enum": ["Success", "UserAlreadyExists", "Pending", "Available", "EmailSendFailed"],
+          "type": "string"
+        },
+        "tokenExpirationDateUTC": { "format": "date-time", "type": "string" },
+        "lastEmailSendStatus": { "type": "string" },
+        "lastEmailSendHttpStatusCode": { "format": "int32", "type": "integer" },
+        "lastEmailSendError": { "type": "string" },
+        "lastEmailSendAtUtc": { "format": "date-time", "type": "string" },
+        "lastEmailSendSubject": { "type": "string" },
+        "lastEmailSendRetryCount": { "format": "int32", "type": "integer" }
+      }
+    },
+    "AuthEmailResult": {
+      "type": "object",
+      "properties": {
+        "cToken": { "format": "uuid", "type": "string" },
+        "email": { "type": "string" },
+        "tokenExpirationDateUTC": { "format": "date-time", "type": "string" }
+      }
+    },
+    "DeleteUserRequestModel": {
+      "type": "object",
+      "properties": {
+        "tenantCode": { "type": "string" },
+        "emailIds": { "type": "array", "items": { "type": "string" } },
+        "firstName": { "type": "string" },
+        "middleName": { "type": "string" },
+        "lastName": { "type": "string" },
+        "peopleId": { "format": "uuid", "type": "string" },
+        "returnUrl": { "type": "string" }
+      }
+    },
+    "UserRequestModel": {
+      "type": "object",
+      "properties": {
+        "tenantCode": { "type": "string" },
+        "emailId": { "type": "string" },
+        "peopleId": { "format": "uuid", "type": "string" },
+        "identityId": { "format": "uuid", "type": "string" },
+        "isActive": { "type": "boolean" }
+      }
+    },
+    "TenantCreateItem": {
+      "type": "object",
+      "properties": {
+        "domainName": { "type": "string" },
+        "tenantCode": { "type": "string" },
+        "key": { "type": "string" }
+      }
+    },
+    "UserWorkSpaceClientView": {
+      "type": "object",
+      "properties": {
+        "tenantId": { "format": "uuid", "type": "string" },
+        "tenantName": { "type": "string" },
+        "tenantCode": { "type": "string" },
+        "logoUrl": { "type": "string" },
+        "timezone": { "type": "string" },
+        "lastLogin": { "format": "date-time", "type": "string" },
+        "isActive": { "type": "boolean" },
+        "isDeleted": { "type": "boolean" },
+        "personName": { "type": "string" },
+        "enableEventManagement": { "type": "boolean" }
+      }
+    },
+    "UserAuthModel": {
+      "type": "object",
+      "properties": {
+        "userName": { "type": "string" },
+        "password": { "type": "string" }
+      }
+    },
+    "UserWorkSpaceAuthModel": {
+      "type": "object",
+      "properties": {
+        "tenantCode": { "type": "string" },
+        "userName": { "type": "string" },
+        "password": { "type": "string" }
+      }
+    },
+    "TokenViewModel": {
+      "type": "object",
+      "properties": {
+        "refreshToken": { "type": "string" },
+        "accessToken": { "type": "string" }
+      }
+    },
+    "ProvisionLoginsCommand": {
+      "type": "object",
+      "properties": {
+        "password": { "type": "string" },
+        "people": {
+          "type": "array",
+          "items": { "$ref": "#/definitions/ProvisionLoginPerson" }
+        }
+      }
+    },
+    "ProvisionLoginPerson": {
+      "type": "object",
+      "properties": {
+        "tenantCode": { "type": "string" },
+        "peopleId": { "format": "uuid", "type": "string" },
+        "email": { "type": "string" },
+        "firstName": { "type": "string" },
+        "lastName": { "type": "string" }
+      }
+    },
+    "ProvisionLoginResult": {
+      "type": "object",
+      "properties": {
+        "peopleId": { "format": "uuid", "type": "string" },
+        "identityId": { "type": "string" },
+        "status": { "format": "int32", "type": "integer" },
+        "error": { "type": "string" }
+      }
+    },
+    "UserRefreshTokenModel": {
+      "type": "object",
+      "properties": {
+        "refreshToken": { "type": "string" }
+      }
+    },
+    "SystemEmailTemplateDefinition": {
+      "type": "object",
+      "properties": {
+        "key": { "type": "string" },
+        "name": { "type": "string" },
+        "description": { "type": "string" },
+        "chromeFile": { "type": "string" },
+        "group": { "type": "string" },
+        "supportsSender": { "type": "boolean" },
+        "subject": { "type": "string" },
+        "macros": {
+          "type": "array",
+          "items": { "$ref": "#/definitions/SystemEmailMacroDefinition" }
+        },
+        "blocks": {
+          "type": "array",
+          "items": { "$ref": "#/definitions/SystemEmailBlockDefinition" }
+        },
+        "style": { "$ref": "#/definitions/SystemEmailStyle" },
+        "optional": { "type": "boolean" },
+        "triggers": {
+          "type": "array",
+          "items": { "$ref": "#/definitions/SystemEmailTrigger" }
+        },
+        "editable": { "type": "boolean" }
+      }
+    },
+    "SystemEmailMacroDefinition": {
+      "type": "object",
+      "properties": {
+        "name": { "type": "string" },
+        "description": { "type": "string" }
+      }
+    },
+    "SystemEmailBlockDefinition": {
+      "type": "object",
+      "properties": {
+        "key": { "type": "string" },
+        "label": { "type": "string" },
+        "help": { "type": "string" },
+        "multiline": { "type": "boolean" },
+        "allowsHtml": { "type": "boolean" },
+        "rich": { "type": "boolean" },
+        "canHide": { "type": "boolean" },
+        "after": { "type": "string" },
+        "sharedAcrossGroup": { "type": "boolean" },
+        "default": { "type": "string" }
+      }
+    },
+    "SystemEmailStyle": {
+      "type": "object",
+      "properties": {
+        "buttonColor": { "type": "string" },
+        "buttonRadius": { "type": "string" },
+        "pageBackground": { "type": "string" },
+        "panelBackground": { "type": "string" },
+        "cardRadius": { "type": "string" },
+        "cardShadow": { "type": "string" },
+        "fontFamily": { "type": "string" },
+        "textColor": { "type": "string" },
+        "linkColor": { "type": "string" },
+        "logoHeight": { "type": "string" }
+      }
+    },
+    "SystemEmailTrigger": {
+      "type": "object",
+      "properties": {
+        "key": { "type": "string" },
+        "label": { "type": "string" },
+        "help": { "type": "string" },
+        "requiresCompleteProfile": { "type": "boolean" }
+      }
+    },
+    "SystemEmailSendRequest": {
+      "type": "object",
+      "properties": {
+        "templateKey": { "type": "string" },
+        "tenantCode": { "type": "string" },
+        "to": { "type": "string" },
+        "recipientName": { "type": "string" },
+        "recipientFirstName": { "type": "string" }
+      }
+    },
+    "SystemEmailTestSendResult": {
+      "type": "object",
+      "properties": {
+        "sent": { "type": "boolean" },
+        "to": { "type": "string" },
+        "subject": { "type": "string" },
+        "error": { "type": "string" }
+      }
+    },
+    "SystemEmailTestSendRequest": {
+      "type": "object",
+      "properties": {
+        "templateKey": { "type": "string" },
+        "tenantCode": { "type": "string" },
+        "to": { "type": "string" },
+        "senderName": { "type": "string" },
+        "senderEmail": { "type": "string" },
+        "override": { "$ref": "#/definitions/SystemEmailTemplateOverride" }
+      }
+    },
+    "SystemEmailTemplateOverride": {
+      "type": "object",
+      "properties": {
+        "templateKey": { "type": "string" },
+        "subject": { "type": "string" },
+        "blocks": {
+          "type": "object",
+          "additionalProperties": { "type": "string" }
+        },
+        "sender": { "$ref": "#/definitions/SystemEmailSenderOverride" },
+        "style": { "$ref": "#/definitions/SystemEmailStyle" }
+      }
+    },
+    "SystemEmailSenderOverride": {
+      "type": "object",
+      "properties": {
+        "fromName": { "type": "string" },
+        "replyToEmail": { "type": "string" }
+      }
+    },
+    "SystemEmailPreviewRequest": {
+      "type": "object",
+      "properties": {
+        "templateKey": { "type": "string" },
+        "tenantCode": { "type": "string" },
+        "senderName": { "type": "string" },
+        "senderEmail": { "type": "string" },
+        "override": { "$ref": "#/definitions/SystemEmailTemplateOverride" },
+        "markBlocks": { "type": "boolean" }
+      }
+    },
+    "SystemEmailPreviewResult": {
+      "type": "object",
+      "properties": {
+        "templateKey": { "type": "string" },
+        "subject": { "type": "string" },
+        "html": { "type": "string" },
+        "fromName": { "type": "string" },
+        "fromEmail": { "type": "string" },
+        "replyToEmail": { "type": "string" },
+        "macros": {
+          "type": "object",
+          "additionalProperties": { "type": "string" }
+        }
+      }
+    },
+    "UserClientView": {
+      "type": "object",
+      "properties": {
+        "id": { "format": "uuid", "type": "string" },
+        "email": { "type": "string" },
+        "profilePictureIcon": { "type": "string" }
+      }
+    }
+  }
+}

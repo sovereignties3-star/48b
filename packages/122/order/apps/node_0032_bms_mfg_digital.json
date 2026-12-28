@@ -1,0 +1,30 @@
+{
+  "identity": {
+    "node_id": "node_0032_bms_mfg_digital",
+    "version": "1.0.0",
+    "authority_level": "sovereign_node",
+    "legal_basis": "15 U.S.C. § 638",
+    "doctrine": "finality"
+  },
+  "specifications": {
+    "protocol": "mTLS 1.3",
+    "rfc_compliance": "IETF RFC 8446",
+    "execution_mode": "deterministic",
+    "capital_deployment_limit": 40000000000
+  },
+  "statutory_compliance": {
+    "security_risk_assessment": "15 U.S.C. § 638(g)(15)",
+    "foreign_risk_mitigation": "15 U.S.C. § 638(vv)(2)",
+    "phase_iii_transition": "15 U.S.C. § 638(r)(5)"
+  },
+  "operational_mandate": {
+    "primary_function": "BMS_MFG_DIGITAL_INTEGRATION",
+    "verification_process": "self_authenticating_handshake",
+    "liability_waiver": "Architectural Immunity per SEC. 12"
+  },
+  "manifest": {
+    "status": "enrolled",
+    "timestamp": "2026-01-03T00:00:00Z",
+    "integrity_hash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

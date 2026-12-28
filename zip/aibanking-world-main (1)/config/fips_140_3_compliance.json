@@ -1,0 +1,105 @@
+{
+  "fips_compliance": {
+    "version": "140-3",
+    "security_level": 3,
+    "module_type": "Hardware Security Module (HSM)",
+    "cryptographic_module_designation": "SovereignNode_HSM_v1.0",
+    "operational_modes": [
+      {
+        "name": "FIPS_Approved_Mode",
+        "description": "All cryptographic operations utilize FIPS 140-3 Level 3 approved algorithms and processes.",
+        "algorithms_enabled": true,
+        "self_tests_active": true,
+        "role_based_authentication_enforced": true
+      }
+    ],
+    "roles_and_services": {
+      "cryptographic_officer_roles": [
+        {
+          "role_id": "CO_ADMIN",
+          "description": "Manages module configuration, zeroization, and key loading/unloading.",
+          "authentication_method": "Multi-Factor Biometric + Cryptographic_Key_Signature",
+          "access_level": "Full_Control_CSPS"
+        }
+      ],
+      "user_roles": [
+        {
+          "role_id": "USER_NODE_OPERATOR",
+          "description": "Performs FIPS-approved cryptographic operations (e.g., data encryption, digital signing).",
+          "authentication_method": "mTLS_1.3_Certificate_Bound_Identity",
+          "access_level": "Execute_Approved_Functions"
+        }
+      ]
+    },
+    "authentication_requirements": {
+      "level": "Identity_Based_Authentication",
+      "mechanisms": [
+        "Multi-Factor_Biometric_Verification",
+        "X.509_Certificate_Validation_mTLS_1.3",
+        "Cryptographic_Key_Signature_Challenge_Response"
+      ],
+      "minimum_strength": "FIPS_140-3_Level_3_compliant"
+    },
+    "physical_security": {
+      "tamper_detection_mechanisms": [
+        "Environmental_Failure_Protection_Sensors",
+        "Tamper_Evident_Seals",
+        "Tamper_Response_Circuitry"
+      ],
+      "tamper_response": "Zeroization_of_Critical_Security_Parameters_upon_detection",
+      "enclosure_strength": "Production_Grade_Resistant_to_Physical_Attack"
+    },
+    "logical_security": {
+      "interfaces_separation": "Physical_and_Logical_Separation_of_Data_Input_Output_Control_and_Power_Interfaces",
+      "data_flow_control": "Strict_Access_Control_Lists_and_Mandatory_Access_Control_Policies"
+    },
+    "self_tests": {
+      "power_up_tests": [
+        "Cryptographic_Algorithm_Test_Approved_Functions",
+        "Firmware_Integrity_Test_CRC32C",
+        "Critical_Functions_Test",
+        "Random_Number_Generator_Test"
+      ],
+      "conditional_tests": [
+        "Continuous_Random_Number_Generator_Test_CRNGT",
+        "Key_Pair_Consistency_Test_on_Generation",
+        "Bypass_Test_for_Data_Paths",
+        "Software_Firmware_Load_Test_Approved_Signatures"
+      ],
+      "failure_response": "Module_enters_error_state_and_halts_all_cryptographic_operations_until_reset_and_re-initialization."
+    },
+    "key_management": {
+      "key_generation_algorithms": [
+        "NIST_SP_800-90A_DRBG_HMAC_SHA256",
+        "NIST_SP_800-90A_DRBG_CTR_AES256"
+      ],
+      "key_storage_requirements": "Encrypted_within_HSM_boundary_Non-exportable_private_keys",
+      "key_access_control": "Role-based_Multi-person_Control_for_Sensitive_Keys",
+      "key_destruction_methods": [
+        "Zeroization_of_CSPS_upon_command_or_tamper_detection",
+        "Physical_Destruction_for_Hardware_Tokens"
+      ]
+    },
+    "approved_cryptographic_algorithms": [
+      {"algorithm": "AES", "modes": ["GCM", "CBC"], "key_sizes": [128, 192, 256], "fips_cert_id": "NIST_AES_001"},
+      {"algorithm": "SHA-2", "modes": ["SHA-256", "SHA-384", "SHA-512"], "fips_cert_id": "NIST_SHA2_001"},
+      {"algorithm": "RSA", "key_sizes": [2048, 3072, 4096], "signature_schemes": ["PKCS#1_v1.5", "PSS"], "fips_cert_id": "NIST_RSA_001"},
+      {"algorithm": "ECDSA", "curves": ["P-256", "P-384", "P-521"], "fips_cert_id": "NIST_ECDSA_001"},
+      {"algorithm": "TLS", "version": "1.3", "cipher_suites": ["TLS_AES_256_GCM_SHA384", "TLS_AES_128_GCM_SHA256"], "fips_cert_id": "NIST_TLS_001"}
+    ],
+    "non_fips_approved_algorithms_prohibited": true,
+    "audit_logging_requirements": {
+      "enabled": true,
+      "events_logged": [
+        "Module_Power_Up_Down",
+        "Self_Test_Initiation_Completion_Failure",
+        "Role_Authentication_Success_Failure",
+        "Key_Generation_Import_Export_Destruction",
+        "Cryptographic_Operation_Initiation_Completion_Failure",
+        "Configuration_Changes",
+        "Tamper_Detection_Response"
+      ],
+      "log_storage": "Immutable_Secure_External_Log_Server_with_Integrity_Protection"
+    }
+  }
+}

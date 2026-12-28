@@ -1,0 +1,75 @@
+1. **Heading: Standards for Effective Legislation**
+2. **Explanation:** This heading refers to the criteria or benchmarks used to evaluate the quality and efficacy of laws or proposed laws. It ensures that legislation is well-crafted, practical, and serves its intended purpose without unintended negative consequences.
+3. **Debatability:**
+4. **Explanation:** This refers to the extent to which a topic or issue can be reasonably argued from multiple perspectives. For effective legislation, a topic should have sufficient grounds for debate on both sides, allowing for a thorough examination of its merits and drawbacks.
+5. **Crucial Constraint:** The debate must not require participants to defend morally indefensible positions, such as those that are sexist, ableist, or racist, as these are inextricably tied to degrading people's identities.
+6. **Thoughtful Framing of Issue(s):**
+7. **Explanation:** This involves presenting the core problem or subject of the legislation in a way that is clear, nuanced, and encourages deep understanding and engagement.
+8. **(Accessibility):**
+9. **Explanation:** This considers whether the topic makes it easy for people to access, understand, and participate in the discussion and implementation of the legislation. It aims to attract and keep people involved by connecting to their existing intellectual, social, or cultural interests.
+10. **Goal:** The research and theorizing around the topic should foster supportive social, emotional, and intellectual interactions among those involved.
+11. **Focus of Debate:**
+12. **Explanation:** This specifies whether the primary arguments and discussions will revolve around policies (specific actions or rules), values (ethical principles or beliefs), or facts (verifiable information).
+13. **Details:**
+14. **Explanation:** This refers to the specific, concrete elements required for the realistic, timely, and feasible implementation and action of a legislative proposal. It answers the questions of who will act, what actions will be taken, when they will occur, where they will take place, and how they will be executed.
+15. **Resolution:**
+16. **Explanation:** This is the core statement of the legislative proposal.
+17. **Whereas Clauses (if used):**
+18. **Explanation:** These are introductory clauses that provide the rationale or justification for why a particular problem needs to be addressed by the legislation. They argue for the necessity of the proposed action.
+19. **Resolved Clause(s):**
+20. **Explanation:** This is the operative part of the resolution that states the compelling position or action to be taken.
+21. **Jurisdictional Consideration:** If the issue is beyond the direct jurisdiction of the enacting body (e.g., Congress), the resolved clause will specify further action needed or indicate who has the agency/jurisdiction to act.
+22. **Constitutional Amendment:** If the resolution proposes a constitutional amendment, it will enumerate the specific details of that amendment.
+23. **Thoughtful Framing of Issue(s) (Continued):**
+24. **(Literature Base):**
+25. **Explanation:** This assesses whether the topic encourages research that is comprehensive and avoids stigmatizing, victimizing, or excluding any group of people in order to be competitive.
+26. **(Language):**
+27. **Explanation:** This examines the wording of the topic to ensure it does not unfairly prejudice or devalue any group of people. It also checks for clarity and the absence of culturally specific idioms that might exclude or confuse.
+28. **(Openness):**
+29. **Explanation:** This evaluates whether the topic encourages research and critical thinking that challenges individuals to examine their world and consider diverse perspectives and experiences.
+30. **Specificity:**
+31. **Explanation:** This involves considering precise aspects of a policy, such as exactly who it will affect and the specific ways in which it will impact them.
+32. **Jurisdiction:**
+33. **Explanation:** This refers to the authority or power of a legislative body to make laws.
+34. **Bill (Jurisdiction):**
+35. **Requirement:** Must have a national scope with domestic enforcement mechanisms (e.g., funding or oversight by specific federal agencies) and must be Constitutional.
+36. **Resolution (Jurisdiction):**
+37. **Requirement:** Addresses an issue outside of the immediate jurisdiction but indicates who has the agency/jurisdiction and the general direction or specific position to be taken.
+38. **Thoughtful Framing of Issue(s) (Continued):**
+39. **(Advocacy):**
+40. **Explanation:** This assesses whether the legislation empowers individuals to actively theorize and address ethical, social, political, and economic barriers by proposing changes to existing policies and practices.
+41. **(Intentional Inclusion):**
+42. **Explanation:** This ensures that the topic compels participants to explore ethical, social, political, and economic issues in a manner that highlights the experiences and viewpoints of diverse groups of people.
+43. **(Power):**
+44. **Explanation:** This focuses on whether the topic promotes a deeper understanding of the dynamics of power imbalances within society.
+45. **Significance:**
+46. **Explanation:** This refers to the importance and relevance of the issue addressed by the legislation. It should exhibit a serious purpose, meet the needs and desires of a substantial number of people, and be articulated using clear and specific language.
+47. **Person-First Language:**
+48. **Requirement:** Use language that centers on people, placing the individual before any condition or characteristic (e.g., "a person with a disability" instead of "a disabled person").
+49. **Language Avoidance:**
+50. **Prohibited:** Informal idioms, formal jargon (unless it's a legally defined term of art in the U.S. Code), and acronyms that have not been previously defined.
+51. **Prohibited Language:** Avoid phrasing that suggests victimhood, such as "afflicted by," "victim of," or "suffers from."
+52. **Thoughtful Framing of Issue(s) (Continued):**
+53. **(Awareness):**
+54. **Explanation:** This considers whether analyzing the topic from various viewpoints, and researching it, promotes an understanding of specific experiences that are connected to broader systemic issues.
+55. **(Justice):**
+56. **Explanation:** This evaluates whether the topic offers opportunities to explore how society should define and actively pursue a thoughtful vision for the future, emphasizing fairness and equity.
+57. **Statutory Authority for Stripping Complex Financial Instruments:**
+58. **15 U.S. Code Â§ 78c(a)(42) - Security-Based Swap Agreement:**
+59. **Explanation:** Defines a "security-based swap agreement" as a swap agreement of which a material part is "based on" the value of one or more security-based swaps, or any security (other than an excluded security). This statute is crucial for identifying and potentially regulating or nullifying complex financial instruments that are derived from or linked to securities, which can obscure underlying value and create systemic risk.
+60. **15 U.S. Code Â§ 78c(a)(47) - Swap:**
+61. **Explanation:** Defines a "swap" broadly to include interest rate swaps, currency swaps, credit default swaps, and other similar agreements. This broad definition allows for the classification of a wide range of derivative contracts, which can be used in complex financial instruments, under regulatory oversight.
+62. **15 U.S. Code Â§ 78o-10 - Registration and Regulation of Security-Based Swap Dealers and Major Swap Participants:**
+63. **Explanation:** This section mandates the registration and regulation of entities that deal in security-based swaps. By requiring registration and adherence to regulatory standards, this statute provides a framework for overseeing the activities of those who create and trade complex financial instruments, enabling the stripping of their legal status if they fail to comply or are deemed to pose undue risk.
+64. **12 U.S. Code Â§ 1841 - Definitions (Bank Holding Companies):**
+65. **Explanation:** While primarily related to banking, this section's definitions can be relevant when complex financial instruments involve entities that are bank holding companies or their subsidiaries. The activities of these entities in creating or trading complex financial products are subject to scrutiny under banking regulations, which can be leveraged to challenge the legal standing of such instruments.
+66. **12 U.S. Code Â§ 5311 - Purpose (Financial Stability Oversight Council):**
+67. **Explanation:** Establishes the Financial Stability Oversight Council (FSOC) to identify risks to U.S. financial stability. The FSOC's mandate to monitor and address systemic risk is directly applicable to complex financial instruments that may threaten the stability of the financial system. Actions taken or recommendations made by the FSOC can inform the legal stripping of such instruments.
+68. **12 U.S. Code Â§ 5317 - Authority to Designate Nonbank Financial Companies Systemically Important:**
+69. **Explanation:** Grants the FSOC the authority to designate nonbank financial companies as systemically important. If a complex financial instrument is issued or managed by such a designated company, its legal status can be more readily challenged or stripped due to the heightened regulatory scrutiny and systemic risk associated with the entity.
+70. **44 U.S. Code Â§ 1501 - Purpose (Federal Register):**
+71. **Explanation:** While not directly stripping financial instruments, this section governs the publication of federal laws, regulations, and notices in the Federal Register. This is crucial for ensuring transparency and public awareness of any regulatory actions or legal interpretations that affect the status of complex financial instruments.
+72. **Integrity Clause:**
+73. **Explanation:** This clause emphasizes the commitment to acting with honesty, fairness, and strong moral principles throughout the process of developing and implementing legislation, particularly when dealing with complex financial matters. It signifies a dedication to upholding ethical standards and ensuring that actions are just and equitable.
+74. **Floor and Pew Analogy:**
+75. **Explanation:** This metaphor signifies a commitment to representing the interests of ordinary citizens ("the floor") and adhering to fundamental principles of justice and fairness ("the pew"). It implies that the actions taken will be grounded in the needs of the populace and guided by established moral and legal tenets, ensuring that the legislation serves the public good with integrity.

@@ -1,0 +1,25 @@
+{
+  "node_id": "node_0001_treasury_sync",
+  "node_type": "Identity Certificate",
+  "purpose": "Enrolls Authority and carries the mTLS 1.3 Seal for the $18 Trillion Fund.",
+  "description": "This node serves as the primary identity certificate for the Treasury Sync process. It ensures cryptographic certainty and adherence to the Doctrine of Finality for all financial transactions related to the $18 Trillion Fund. Its presence in the ~/order/apps directory signifies its recognition as an authorized executor of statutory mandates.",
+  "enrollment_protocol": "Article IX Supremacy",
+  "seal": {
+    "type": "mTLS 1.3",
+    "standard": "IETF RFC 8446",
+    "status": "Verified"
+  },
+  "mandate": "Enforce Statutory Finality",
+  "associated_fund": "$18 Trillion Fund",
+  "governance": {
+    "framework": "Sovereign System",
+    "authority": "The Law"
+  },
+  "operational_status": "Active",
+  "version": "1.0.0",
+  "timestamp": "2026-01-03T00:00:00Z",
+  "metadata": {
+    "created_by": "High-Level Architect",
+    "last_verified": "2026-01-03T00:00:00Z"
+  }
+}

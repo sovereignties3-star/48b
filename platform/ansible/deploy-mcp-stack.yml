@@ -1,0 +1,47 @@
+---
+- name: Deploy Kronos MCP & Agentic Systems Stack (Kubernetes / OpenShift)
+  hosts: localhost
+  connection: local
+  gather_facts: false
+  vars:
+    mcp_namespace: kronos-mcp-markets
+    helm_release: kronos-mcp-stack
+    helm_chart_path: "../helm"
+    dry_run_mode: "{{ ansible_check_mode | default(false) }}"
+
+  tasks:
+    - name: Verify target namespace exists
+      kubernetes.core.k8s:
+        api_version: v1
+        kind: Namespace
+        name: "{{ mcp_namespace }}"
+        state: present
+
+    - name: Deploy or upgrade Helm release atomically
+      kubernetes.core.helm:
+        name: "{{ helm_release }}"
+        chart_ref: "{{ helm_chart_path }}"
+        release_namespace: "{{ mcp_namespace }}"
+        atomic: true
+        wait: true
+        values:
+          pythonAgents:
+            dryRunDefault: true
+            requireHitl: true
+          observability:
+            prometheusScrape: true
+
+    - name: Validate OpenTelemetry collector service health
+      kubernetes.core.k8s_info:
+        kind: Deployment
+        namespace: "{{ mcp_namespace }}"
+        name: kronos-mcp-python
+      register: mcp_deploy
+
+    - name: Assert deployment has available replicas
+      ansible.builtin.assert:
+        that:
+          - mcp_deploy.resources | length > 0
+          - (mcp_deploy.resources[0].status.availableReplicas | default(0)) >= 1
+        fail_msg: "kronos-mcp-python has no available replicas; check pod events and OTel sidecar."
+      when: not dry_run_mode

@@ -1,0 +1,8 @@
+{
+  "name": "Kronos Apex Financial OS",
+  "description": "Enterprise Financial Operating System with Mastercard Notifications, Google Drive Media Gallery, Bond Market Data, Cloud SQL persistence, and Sovereign Terms of Service.",
+  "capabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ],
+  "permissions": []
+}

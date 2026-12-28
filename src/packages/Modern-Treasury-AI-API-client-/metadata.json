@@ -1,0 +1,6 @@
+{
+  "name": "Modern Treasury API Client",
+  "description": "An elegant UI to interact with a simulated Modern Treasury API. Use the AI orchestrator to simulate a Google Pay transaction and automatically generate the corresponding Modern Treasury API request.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

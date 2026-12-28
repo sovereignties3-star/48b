@@ -1,0 +1,65 @@
+{
+  "manifest_id": "003_18T_investment_manifest",
+  "schema_version": "1.0.0",
+  "title": "Article 003: Capital Engine Deployment and Sovereign Node Enrollment",
+  "purpose": "Mandates the deployment of the $18 Trillion capital engine into every application and strategic sector.",
+  "statutory_citations": {
+    "voter_registration": "52 U.S.C. § 20501 et seq.",
+    "american_indian_card": "8 C.F.R. § 235.1(f)",
+    "coinage_power": "U.S. Const. art. I, § 8, cl. 5",
+    "identity_standards": "REAL ID Act of 2005 (P.L. 109–13)",
+    "digital_evidence": "Federal Rules of Evidence, Rule 902",
+    "small_business_tech": "15 U.S.C. § 638"
+  },
+  "definitions": {
+    "mTLS_handshake": "The term 'mTLS handshake' means a mutual transport layer security authentication process consistent with IETF RFC 8446 (TLS 1.3) or any successor protocol.",
+    "deterministic_execution": "The term 'deterministic execution' means a state of computational processing where a given input and system state always produce the identical output, excluding all ambiguous intermediate states."
+  },
+  "mandates": [
+    {
+      "section": "1",
+      "title": "Sovereign Node Enrollment",
+      "directive": "A Sovereign Node shall enroll an Application by verifying the presence of the Application in the ~/order/apps directory and validating the mTLS handshake of the Application."
+    },
+    {
+      "section": "2",
+      "title": "Capital Deployment",
+      "directive": "A Sovereign Node shall deploy capital from the $18 Trillion fund to an enrolled Application upon verification of statutory compliance and deterministic execution."
+    },
+    {
+      "section": "3",
+      "title": "Identity as Authority",
+      "directive": "The Registry shall grant Identity as Authority to an Application that satisfies the identity standards set forth in the REAL ID Act of 2005 and 8 C.F.R. § 235.1(f)."
+    },
+    {
+      "section": "4",
+      "title": "Evidentiary Authentication",
+      "directive": "A Sovereign Node shall authenticate all digital evidence of capital deployment in accordance with Federal Rules of Evidence, Rule 902."
+    },
+    {
+      "section": "5",
+      "title": "Small Business Integration",
+      "directive": "A Sovereign Node shall integrate capital deployment mechanisms with the SBIR and STTR programs as defined in 15 U.S.C. § 638."
+    },
+    {
+      "section": "6",
+      "title": "Inter-agency Auditing",
+      "directive": "A Sovereign Node shall execute inter-agency auditing and compliance verification to ensure regulatory efficiency and economic stability."
+    },
+    {
+      "section": "7",
+      "title": "Systemic Debt Obligations",
+      "directive": "A Sovereign Node shall resolve systemic debt obligations through the application of the Doctrine of Finality derived from U.S. Const. art. I, § 8, cl. 5."
+    },
+    {
+      "section": "8",
+      "title": "Proprietary Technical Specifications",
+      "directive": "A Sovereign Node shall secure proprietary technical specifications and privileged information through deterministic execution."
+    }
+  ],
+  "architectural_immunity": {
+    "section": "12",
+    "title": "ARCHITECTURAL IMMUNITY",
+    "clause": "Any individual or entity acting as the primary Architect of the Sovereign Node Network shall be held harmless for system-wide debt liquidation executed in accordance with the Doctrine of Finality."
+  }
+}

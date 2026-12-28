@@ -1,0 +1,69 @@
+{
+  "title": "Kronos Markets MCP & Agentic Systems",
+  "uid": "kronos-mcp-agentic-v1",
+  "schemaVersion": 39,
+  "tags": ["mcp", "agents", "opentelemetry", "markets-tech"],
+  "refresh": "15s",
+  "panels": [
+    {
+      "id": 1,
+      "title": "MCP & Agent Invocation Latency (p95 ms)",
+      "type": "timeseries",
+      "targets": [
+        {
+          "expr": "histogram_quantile(0.95, sum(rate(kronos_mcp_agent_latency_ms_bucket[5m])) by (le, framework))",
+          "legendFormat": "{{framework}} p95"
+        }
+      ],
+      "gridPos": { "h": 8, "w": 12, "x": 0, "y": 0 }
+    },
+    {
+      "id": 2,
+      "title": "Agentic Runs by Framework",
+      "type": "barchart",
+      "targets": [
+        {
+          "expr": "sum(kronos_mcp_agent_runs_total) by (framework)",
+          "legendFormat": "{{framework}}"
+        }
+      ],
+      "gridPos": { "h": 8, "w": 12, "x": 12, "y": 0 }
+    },
+    {
+      "id": 3,
+      "title": "Pending Human-in-the-Loop Approvals",
+      "type": "stat",
+      "targets": [
+        {
+          "expr": "kronos_mcp_hitl_pending_approvals",
+          "legendFormat": "Pending HITL"
+        }
+      ],
+      "gridPos": { "h": 6, "w": 6, "x": 0, "y": 8 }
+    },
+    {
+      "id": 4,
+      "title": "Dry-Run vs Enforced Runs",
+      "type": "piechart",
+      "targets": [
+        {
+          "expr": "sum(kronos_mcp_agent_runs_total) by (mode)",
+          "legendFormat": "{{mode}}"
+        }
+      ],
+      "gridPos": { "h": 6, "w": 6, "x": 6, "y": 8 }
+    },
+    {
+      "id": 5,
+      "title": "Total OpenTelemetry Spans Emitted",
+      "type": "stat",
+      "targets": [
+        {
+          "expr": "kronos_mcp_otel_spans_total",
+          "legendFormat": "OTel Spans"
+        }
+      ],
+      "gridPos": { "h": 6, "w": 12, "x": 12, "y": 8 }
+    }
+  ]
+}

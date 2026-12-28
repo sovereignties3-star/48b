@@ -1,0 +1,332 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // 1. Global Default-Deny Safety Net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // 2. Global Hardened Primitives
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerifiedUser() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function isAdmin() {
+      return isVerifiedUser() &&
+        exists(/databases/$(database)/documents/admins/$(request.auth.uid));
+    }
+
+    function isNonEmptyString(val, minLen, maxLen) {
+      return val is string && val.size() >= minLen && val.size() <= maxLen;
+    }
+
+    function isOptionalString(data, field, maxLen) {
+      return !(field in data) || (data[field] is string && data[field].size() <= maxLen);
+    }
+
+    function isBoundedStringArray(val, maxItems, maxItemLen) {
+      return val is list &&
+        val.size() <= maxItems &&
+        (val.size() == 0 || (val[0] is string && val[0].size() <= maxItemLen));
+    }
+
+    // 3. Entity Validation Blueprints
+    function isValidUser(data) {
+      return data.keys().hasAll(['uid', 'email', 'role', 'createdAt', 'lastLogin']) &&
+        data.keys().hasOnly(['uid', 'email', 'displayName', 'photoURL', 'role', 'createdAt', 'lastLogin']) &&
+        isValidId(data.uid) &&
+        data.uid == request.auth.uid &&
+        isNonEmptyString(data.email, 3, 320) &&
+        isOptionalString(data, 'displayName', 160) &&
+        isOptionalString(data, 'photoURL', 1024) &&
+        data.role in ['user', 'developer', 'admin'] &&
+        data.createdAt is timestamp &&
+        data.lastLogin is timestamp;
+    }
+
+    function isValidApiKey(data) {
+      return data.keys().hasAll(['id', 'keyPrefix', 'name', 'userId', 'status', 'createdAt']) &&
+        data.keys().hasOnly(['id', 'keyPrefix', 'name', 'userId', 'userEmail', 'status', 'rateLimit', 'totalCalls', 'createdAt', 'updatedAt']) &&
+        isValidId(data.id) &&
+        isNonEmptyString(data.keyPrefix, 4, 32) &&
+        isNonEmptyString(data.name, 1, 120) &&
+        isValidId(data.userId) &&
+        data.userId == request.auth.uid &&
+        isOptionalString(data, 'userEmail', 320) &&
+        data.status in ['active', 'revoked'] &&
+        (!('rateLimit' in data) || (data.rateLimit is number && data.rateLimit >= 1 && data.rateLimit <= 1000000)) &&
+        (!('totalCalls' in data) || (data.totalCalls is number && data.totalCalls >= 0)) &&
+        data.createdAt is timestamp &&
+        (!('updatedAt' in data) || data.updatedAt is timestamp);
+    }
+
+    function isValidApiLog(data) {
+      return data.keys().hasAll(['id', 'userId', 'endpoint', 'method', 'statusCode', 'createdAt']) &&
+        data.keys().hasOnly(['id', 'userId', 'apiKeyId', 'endpoint', 'method', 'statusCode', 'durationMs', 'payloadSummary', 'createdAt']) &&
+        isValidId(data.id) &&
+        isValidId(data.userId) &&
+        data.userId == request.auth.uid &&
+        isOptionalString(data, 'apiKeyId', 128) &&
+        isNonEmptyString(data.endpoint, 1, 512) &&
+        data.method in ['GET', 'POST', 'PUT', 'PATCH', 'DELETE'] &&
+        data.statusCode is number && data.statusCode >= 100 && data.statusCode <= 599 &&
+        (!('durationMs' in data) || (data.durationMs is number && data.durationMs >= 0)) &&
+        isOptionalString(data, 'payloadSummary', 1000) &&
+        data.createdAt is timestamp;
+    }
+
+    function isValidStoredRecord(data) {
+      return data.keys().hasAll(['id', 'userId', 'status', 'createdAt']) &&
+        data.keys().hasOnly(['id', 'userId', 'accountGroup', 'entityType', 'payload', 'status', 'provenance', 'createdAt', 'updatedAt']) &&
+        isValidId(data.id) &&
+        isValidId(data.userId) &&
+        data.userId == request.auth.uid &&
+        isOptionalString(data, 'accountGroup', 64) &&
+        isOptionalString(data, 'entityType', 64) &&
+        (!('payload' in data) || data.payload is map) &&
+        data.status in ['pending', 'synced', 'archived'] &&
+        isOptionalString(data, 'provenance', 200) &&
+        data.createdAt is timestamp &&
+        (!('updatedAt' in data) || data.updatedAt is timestamp);
+    }
+
+    function isValidUploadedApp(data) {
+      return data.keys().hasAll(['id', 'userId', 'name', 'filename', 'entryPoint', 'createdAt']) &&
+        data.keys().hasOnly(['id', 'userId', 'userEmail', 'name', 'filename', 'fileSize', 'fileCount', 'entryPoint', 'description', 'createdAt', 'updatedAt']) &&
+        isValidId(data.id) &&
+        isValidId(data.userId) &&
+        data.userId == request.auth.uid &&
+        isOptionalString(data, 'userEmail', 320) &&
+        isNonEmptyString(data.name, 1, 160) &&
+        isNonEmptyString(data.filename, 1, 255) &&
+        (!('fileSize' in data) || (data.fileSize is number && data.fileSize >= 0)) &&
+        (!('fileCount' in data) || (data.fileCount is number && data.fileCount >= 0)) &&
+        isNonEmptyString(data.entryPoint, 1, 255) &&
+        isOptionalString(data, 'description', 1000) &&
+        data.createdAt is timestamp &&
+        (!('updatedAt' in data) || data.updatedAt is timestamp);
+    }
+
+    function isValidAiTestSession(data) {
+      return data.keys().hasAll(['id', 'appId', 'userId', 'prompt', 'status', 'createdAt']) &&
+        data.keys().hasOnly(['id', 'appId', 'appName', 'userId', 'prompt', 'actions', 'feedback', 'status', 'createdAt', 'updatedAt']) &&
+        isValidId(data.id) &&
+        isValidId(data.appId) &&
+        isOptionalString(data, 'appName', 160) &&
+        isValidId(data.userId) &&
+        data.userId == request.auth.uid &&
+        isNonEmptyString(data.prompt, 1, 4000) &&
+        (!('actions' in data) || isBoundedStringArray(data.actions, 50, 500)) &&
+        isOptionalString(data, 'feedback', 2000) &&
+        data.status in ['running', 'completed', 'failed'] &&
+        data.createdAt is timestamp &&
+        (!('updatedAt' in data) || data.updatedAt is timestamp);
+    }
+
+    function isValidApiBundle(data) {
+      return data.keys().hasAll(['userId', 'name', 'version', 'endpointCount', 'createdAt']) &&
+        data.keys().hasOnly(['userId', 'userEmail', 'name', 'version', 'endpointCount', 'categories', 'services', 'checksum', 'source', 'createdAt']) &&
+        isValidId(data.userId) &&
+        data.userId == request.auth.uid &&
+        isOptionalString(data, 'userEmail', 320) &&
+        isNonEmptyString(data.name, 1, 200) &&
+        isNonEmptyString(data.version, 1, 40) &&
+        data.endpointCount is number && data.endpointCount >= 0 && data.endpointCount <= 5000 &&
+        (!('categories' in data) || isBoundedStringArray(data.categories, 50, 120)) &&
+        (!('services' in data) || isBoundedStringArray(data.services, 100, 120)) &&
+        isOptionalString(data, 'checksum', 128) &&
+        isOptionalString(data, 'source', 120) &&
+        data.createdAt is timestamp;
+    }
+
+    // 4. Collection Match Blocks
+
+    // Users Collection (PII isolated to owner or verified admin; prevents self-assigned admin role)
+    match /users/{userId} {
+      allow get: if isValidId(userId) && (isOwner(userId) || isAdmin());
+      allow list: if isAdmin();
+      allow create: if isValidId(userId) &&
+        isVerifiedUser() &&
+        isOwner(userId) &&
+        isValidUser(incoming()) &&
+        incoming().role == 'user' &&
+        incoming().createdAt == request.time &&
+        incoming().lastLogin == request.time;
+      allow update: if isValidId(userId) &&
+        isVerifiedUser() &&
+        isValidUser(incoming()) &&
+        (
+          isAdmin() ||
+          (
+            isOwner(userId) &&
+            incoming().uid == existing().uid &&
+            incoming().role == existing().role &&
+            incoming().createdAt == existing().createdAt &&
+            incoming().lastLogin == request.time &&
+            incoming().diff(existing()).affectedKeys().hasOnly(['displayName', 'photoURL', 'lastLogin'])
+          )
+        );
+      allow delete: if isValidId(userId) && isAdmin();
+    }
+
+    // Admins Directory (Readable only by the user checking their own admin status; never client-writable)
+    match /admins/{adminId} {
+      allow get: if isValidId(adminId) && isOwner(adminId);
+      allow list, create, update, delete: if false;
+    }
+
+    // API Keys Collection
+    match /api_keys/{keyId} {
+      allow get: if isValidId(keyId) && isSignedIn() && (existing().userId == request.auth.uid || isAdmin());
+      allow list: if isSignedIn() && (resource.data.userId == request.auth.uid || isAdmin());
+      allow create: if isValidId(keyId) &&
+        isVerifiedUser() &&
+        isValidApiKey(incoming()) &&
+        incoming().status == 'active' &&
+        incoming().createdAt == request.time;
+      allow update: if isValidId(keyId) &&
+        isVerifiedUser() &&
+        isValidApiKey(incoming()) &&
+        (
+          isAdmin() ||
+          (
+            existing().userId == request.auth.uid &&
+            existing().status != 'revoked' &&
+            incoming().userId == existing().userId &&
+            incoming().id == existing().id &&
+            incoming().createdAt == existing().createdAt &&
+            incoming().updatedAt == request.time &&
+            (
+              incoming().diff(existing()).affectedKeys().hasOnly(['name', 'updatedAt']) ||
+              (incoming().status == 'revoked' && incoming().diff(existing()).affectedKeys().hasOnly(['status', 'updatedAt']))
+            )
+          )
+        );
+      allow delete: if isValidId(keyId) && isVerifiedUser() && (existing().userId == request.auth.uid || isAdmin());
+    }
+
+    // API Logs Collection (Append-only telemetry; immutable after creation)
+    match /api_logs/{logId} {
+      allow get: if isValidId(logId) && isSignedIn() && (existing().userId == request.auth.uid || isAdmin());
+      allow list: if isSignedIn() && (resource.data.userId == request.auth.uid || isAdmin());
+      allow create: if isValidId(logId) &&
+        isVerifiedUser() &&
+        isValidApiLog(incoming()) &&
+        incoming().createdAt == request.time;
+      allow update, delete: if false;
+    }
+
+    // Stored Financial & Ingestion Records
+    match /stored_records/{recordId} {
+      allow get: if isValidId(recordId) && isSignedIn() && (existing().userId == request.auth.uid || isAdmin());
+      allow list: if isSignedIn() && (resource.data.userId == request.auth.uid || isAdmin());
+      allow create: if isValidId(recordId) &&
+        isVerifiedUser() &&
+        isValidStoredRecord(incoming()) &&
+        incoming().createdAt == request.time;
+      allow update: if isValidId(recordId) &&
+        isVerifiedUser() &&
+        isValidStoredRecord(incoming()) &&
+        (
+          isAdmin() ||
+          (
+            existing().userId == request.auth.uid &&
+            existing().status != 'archived' &&
+            incoming().userId == existing().userId &&
+            incoming().id == existing().id &&
+            incoming().createdAt == existing().createdAt &&
+            incoming().updatedAt == request.time &&
+            incoming().diff(existing()).affectedKeys().hasOnly(['status', 'payload', 'provenance', 'updatedAt'])
+          )
+        );
+      allow delete: if isValidId(recordId) && isVerifiedUser() && (existing().userId == request.auth.uid || isAdmin());
+    }
+
+    // Uploaded ZIP Apps Collection
+    match /uploaded_apps/{appId} {
+      allow get: if isValidId(appId) && isSignedIn() && (existing().userId == request.auth.uid || isAdmin());
+      allow list: if isSignedIn() && (resource.data.userId == request.auth.uid || isAdmin());
+      allow create: if isValidId(appId) &&
+        isVerifiedUser() &&
+        isValidUploadedApp(incoming()) &&
+        incoming().createdAt == request.time;
+      allow update: if isValidId(appId) &&
+        isVerifiedUser() &&
+        isValidUploadedApp(incoming()) &&
+        (
+          isAdmin() ||
+          (
+            existing().userId == request.auth.uid &&
+            incoming().userId == existing().userId &&
+            incoming().id == existing().id &&
+            incoming().createdAt == existing().createdAt &&
+            incoming().updatedAt == request.time &&
+            incoming().diff(existing()).affectedKeys().hasOnly(['name', 'description', 'entryPoint', 'updatedAt'])
+          )
+        );
+      allow delete: if isValidId(appId) && isVerifiedUser() && (existing().userId == request.auth.uid || isAdmin());
+    }
+
+    // AI Test Sessions & Telemetry (Master Gate verifying parent uploaded_apps document ownership)
+    match /ai_test_sessions/{sessionId} {
+      allow get: if isValidId(sessionId) && isSignedIn() && (existing().userId == request.auth.uid || isAdmin());
+      allow list: if isSignedIn() && (resource.data.userId == request.auth.uid || isAdmin());
+      allow create: if isValidId(sessionId) &&
+        isVerifiedUser() &&
+        isValidAiTestSession(incoming()) &&
+        incoming().status == 'running' &&
+        incoming().createdAt == request.time &&
+        exists(/databases/$(database)/documents/uploaded_apps/$(incoming().appId)) &&
+        get(/databases/$(database)/documents/uploaded_apps/$(incoming().appId)).data.userId == request.auth.uid;
+      allow update: if isValidId(sessionId) &&
+        isVerifiedUser() &&
+        isValidAiTestSession(incoming()) &&
+        (
+          isAdmin() ||
+          (
+            existing().userId == request.auth.uid &&
+            existing().status == 'running' &&
+            incoming().userId == existing().userId &&
+            incoming().id == existing().id &&
+            incoming().appId == existing().appId &&
+            incoming().createdAt == existing().createdAt &&
+            incoming().updatedAt == request.time &&
+            incoming().diff(existing()).affectedKeys().hasOnly(['actions', 'feedback', 'status', 'updatedAt'])
+          )
+        );
+      allow delete: if isValidId(sessionId) && isVerifiedUser() && (existing().userId == request.auth.uid || isAdmin());
+    }
+
+    // API Cake Studio Bundles Collection
+    match /api_bundles/{bundleId} {
+      allow get: if isValidId(bundleId) && isSignedIn() && (existing().userId == request.auth.uid || isAdmin());
+      allow list: if isSignedIn() && (resource.data.userId == request.auth.uid || isAdmin());
+      allow create: if isValidId(bundleId) &&
+        isVerifiedUser() &&
+        isValidApiBundle(incoming()) &&
+        incoming().createdAt == request.time;
+      allow update: if false;
+      allow delete: if isValidId(bundleId) && isVerifiedUser() && (existing().userId == request.auth.uid || isAdmin());
+    }
+  }
+}

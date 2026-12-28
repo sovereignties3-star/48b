@@ -1,0 +1,171 @@
+{
+  "entities": {
+    "User": {
+      "title": "User",
+      "description": "Authenticated operator account profile isolated by owner UID.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "email": { "type": "string", "format": "email", "maxLength": 320 },
+        "displayName": { "type": "string", "maxLength": 160 },
+        "photoURL": { "type": "string", "maxLength": 1024 },
+        "role": { "type": "string", "enum": ["admin", "developer", "user"] },
+        "createdAt": { "type": "string" },
+        "lastLogin": { "type": "string" }
+      },
+      "required": ["uid", "email", "role", "createdAt", "lastLogin"]
+    },
+    "AdminRole": {
+      "title": "AdminRole",
+      "description": "Server-provisioned administrator role marker keyed by Firebase Auth UID.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "email": { "type": "string", "format": "email", "maxLength": 320 },
+        "grantedAt": { "type": "string" }
+      },
+      "required": ["uid", "grantedAt"]
+    },
+    "ApiKey": {
+      "title": "ApiKey",
+      "description": "Developer API credentials scoped strictly to owning userId.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "keyPrefix": { "type": "string", "minLength": 4, "maxLength": 32 },
+        "name": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "userId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "userEmail": { "type": "string", "format": "email", "maxLength": 320 },
+        "status": { "type": "string", "enum": ["active", "revoked"] },
+        "rateLimit": { "type": "number" },
+        "totalCalls": { "type": "number" },
+        "createdAt": { "type": "string" },
+        "updatedAt": { "type": "string" }
+      },
+      "required": ["id", "keyPrefix", "name", "userId", "status", "createdAt"]
+    },
+    "ApiLog": {
+      "title": "ApiLog",
+      "description": "Immutable API audit telemetry scoped to userId.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "userId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "apiKeyId": { "type": "string", "maxLength": 128 },
+        "endpoint": { "type": "string", "minLength": 1, "maxLength": 512 },
+        "method": { "type": "string", "enum": ["GET", "POST", "PUT", "PATCH", "DELETE"] },
+        "statusCode": { "type": "number" },
+        "durationMs": { "type": "number" },
+        "payloadSummary": { "type": "string", "maxLength": 1000 },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["id", "userId", "endpoint", "method", "statusCode", "createdAt"]
+    },
+    "StoredRecord": {
+      "title": "StoredRecord",
+      "description": "Persisted financial records and QBO entities owned by userId.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "userId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "accountGroup": { "type": "string", "maxLength": 64 },
+        "entityType": { "type": "string", "maxLength": 64 },
+        "payload": { "type": "object" },
+        "status": { "type": "string", "enum": ["pending", "synced", "archived"] },
+        "provenance": { "type": "string", "maxLength": 200 },
+        "createdAt": { "type": "string" },
+        "updatedAt": { "type": "string" }
+      },
+      "required": ["id", "userId", "status", "createdAt"]
+    },
+    "UploadedApp": {
+      "title": "UploadedApp",
+      "description": "User uploaded ZIP application metadata owned by userId.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "userId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "userEmail": { "type": "string", "format": "email", "maxLength": 320 },
+        "name": { "type": "string", "minLength": 1, "maxLength": 160 },
+        "filename": { "type": "string", "minLength": 1, "maxLength": 255 },
+        "fileSize": { "type": "number" },
+        "fileCount": { "type": "number" },
+        "entryPoint": { "type": "string", "minLength": 1, "maxLength": 255 },
+        "description": { "type": "string", "maxLength": 1000 },
+        "createdAt": { "type": "string" },
+        "updatedAt": { "type": "string" }
+      },
+      "required": ["id", "userId", "name", "filename", "entryPoint", "createdAt"]
+    },
+    "AiTestSession": {
+      "title": "AiTestSession",
+      "description": "AI testing session logs owned by userId.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "appId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "appName": { "type": "string", "maxLength": 160 },
+        "userId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "prompt": { "type": "string", "minLength": 1, "maxLength": 4000 },
+        "actions": { "type": "array" },
+        "feedback": { "type": "string", "maxLength": 2000 },
+        "status": { "type": "string", "enum": ["running", "completed", "failed"] },
+        "createdAt": { "type": "string" },
+        "updatedAt": { "type": "string" }
+      },
+      "required": ["id", "appId", "userId", "prompt", "status", "createdAt"]
+    },
+    "ApiBundle": {
+      "title": "ApiBundle",
+      "description": "Unified API Cake Studio bundle snapshots saved per authenticated user.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "userEmail": { "type": "string", "format": "email", "maxLength": 320 },
+        "name": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "version": { "type": "string", "minLength": 1, "maxLength": 40 },
+        "endpointCount": { "type": "number" },
+        "categories": { "type": "array" },
+        "services": { "type": "array" },
+        "checksum": { "type": "string", "maxLength": 128 },
+        "source": { "type": "string", "maxLength": 120 },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["userId", "name", "version", "endpointCount", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/User" },
+      "description": "Authenticated operator account profiles (owner-only read/write)"
+    },
+    "/admins/{adminId}": {
+      "schema": { "$ref": "#/entities/AdminRole" },
+      "description": "Server/Console managed administrator role directory"
+    },
+    "/api_keys/{keyId}": {
+      "schema": { "$ref": "#/entities/ApiKey" },
+      "description": "Developer API access keys owned by userId"
+    },
+    "/api_logs/{logId}": {
+      "schema": { "$ref": "#/entities/ApiLog" },
+      "description": "Immutable API audit trails scoped by userId"
+    },
+    "/stored_records/{recordId}": {
+      "schema": { "$ref": "#/entities/StoredRecord" },
+      "description": "Ingested banking records and QBO synced entities"
+    },
+    "/uploaded_apps/{appId}": {
+      "schema": { "$ref": "#/entities/UploadedApp" },
+      "description": "User uploaded web apps from ZIP packages"
+    },
+    "/ai_test_sessions/{sessionId}": {
+      "schema": { "$ref": "#/entities/AiTestSession" },
+      "description": "Autonomous AI testing session logs"
+    },
+    "/api_bundles/{bundleId}": {
+      "schema": { "$ref": "#/entities/ApiBundle" },
+      "description": "API Cake Studio bundle snapshots scoped to owner userId"
+    }
+  }
+}

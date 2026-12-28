@@ -1,0 +1,132 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "Kronos Fast-Food, Partner Perks & IPFS Data-to-Crypto API",
+    "version": "1.0.0",
+    "description": "Unified partner ordering, mobile rewards, courier dispatch, and IPFS-backed JOC3 crypto redemption API connecting Chipotle, McDonald's, Chick-fil-A, Starbucks, Sweetgreen, Domino's, Kroger, DoorDash Drive, Uber Eats, and Marqeta Virtual Cards."
+  },
+  "servers": [
+    {
+      "url": "/api/fastfood",
+      "description": "Kronos Fast-Food & Partner Perks Live Gateway"
+    },
+    {
+      "url": "/api/crm-economy",
+      "description": "Kronos CRM Data-to-Crypto & Free Perks Engine"
+    }
+  ],
+  "tags": [
+    { "name": "FastFoodMenu", "description": "Live fast-food and beverage partner catalog & nutritional metadata" },
+    { "name": "PartnerOrders", "description": "Zero-dollar meal redemption via IPFS-minted JOC3 data credits" },
+    { "name": "StoreLocations", "description": "Nearby pickup & drive-thru restaurant locator" },
+    { "name": "FormsToEarn", "description": "Interactive data forms that pin to IPFS and mint JOC3 crypto" },
+    { "name": "IpfsCrypto", "description": "Content-addressed IPFS CIDv1 pinning and ERC-20 token minting" },
+    { "name": "CrmWorkflows", "description": "CRM contacts, organizations, campaigns, and identity provisioning" }
+  ],
+  "paths": {
+    "/menu": {
+      "get": {
+        "tags": ["FastFoodMenu"],
+        "summary": "List all fast-food, coffee, grocery, and partner perks redeemable with JOC3 data credits",
+        "operationId": "getFastFoodMenu",
+        "responses": {
+          "200": { "description": "Partner menu & perks catalog returned" }
+        }
+      }
+    },
+    "/locations": {
+      "get": {
+        "tags": ["StoreLocations"],
+        "summary": "Find nearby participating Chipotle, McDonald's, Starbucks, Chick-fil-A, and Kroger stores",
+        "operationId": "getPartnerLocations",
+        "parameters": [
+          { "name": "brand", "in": "query", "schema": { "type": "string" } },
+          { "name": "zip", "in": "query", "schema": { "type": "string" } }
+        ],
+        "responses": {
+          "200": { "description": "Store locations returned" }
+        }
+      }
+    },
+    "/orders": {
+      "post": {
+        "tags": ["PartnerOrders"],
+        "summary": "Place a free fast-food or partner perk order paid with IPFS-minted JOC3 credits",
+        "operationId": "createFastFoodOrder",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "perkId": { "type": "string" },
+                  "fulfillmentMode": { "type": "string", "enum": ["pickup", "delivery"] },
+                  "storeName": { "type": "string" },
+                  "customizations": { "type": "string" }
+                },
+                "required": ["perkId"]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": { "description": "Order redeemed and pinned to IPFS" }
+        }
+      }
+    },
+    "/rewards/claim": {
+      "post": {
+        "tags": ["PartnerOrders"],
+        "summary": "Claim a partner voucher QR code and sync receipt to QuickBooks & IPFS",
+        "operationId": "claimPartnerReward",
+        "responses": {
+          "201": { "description": "Voucher issued" }
+        }
+      }
+    },
+    "/state": {
+      "get": {
+        "tags": ["CrmWorkflows"],
+        "summary": "Fetch full linked CRM, Identity, Forms, IPFS Wallet, and Perks Workspace state",
+        "operationId": "getCrmEconomyState",
+        "responses": {
+          "200": { "description": "Full state returned" }
+        }
+      }
+    },
+    "/forms": {
+      "post": {
+        "tags": ["FormsToEarn"],
+        "summary": "Create a new Form-to-Earn template and pin schema to IPFS",
+        "operationId": "createEarnForm",
+        "responses": {
+          "201": { "description": "Form created" }
+        }
+      }
+    },
+    "/forms/{formId}/submit": {
+      "post": {
+        "tags": ["FormsToEarn"],
+        "summary": "Submit form data, pin to IPFS CIDv1, mint JOC3 + ERC-20 token, and optionally auto-order free meal",
+        "operationId": "submitEarnForm",
+        "parameters": [
+          { "name": "formId", "in": "path", "required": true, "schema": { "type": "string" } }
+        ],
+        "responses": {
+          "201": { "description": "Form submitted, IPFS pinned, and JOC3 credited" }
+        }
+      }
+    },
+    "/monetize-workspace": {
+      "post": {
+        "tags": ["IpfsCrypto"],
+        "summary": "Batch-pin CRM, Identity, and Workspace artifacts to IPFS and mint ERC-20 tokens on SovereignGlobalWealthChain",
+        "operationId": "monetizeWorkspace",
+        "responses": {
+          "200": { "description": "Workspace assets tokenized onto IPFS and JOC3 chain" }
+        }
+      }
+    }
+  }
+}

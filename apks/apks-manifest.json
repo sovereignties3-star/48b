@@ -1,0 +1,58 @@
+{
+  "apks": [
+    {
+      "filename": "kronos-apex-financial-os-v1.1.apk",
+      "packageName": "dev.aibanking.kronos.apex",
+      "versionName": "1.1.0",
+      "versionCode": 110,
+      "sizeBytes": 14289400,
+      "minSdk": 26,
+      "targetSdk": 35,
+      "uploadedAt": "2026-03-23T00:00:00Z",
+      "permissions": ["INTERNET", "ACCESS_NETWORK_STATE", "USE_BIOMETRIC", "CAMERA"],
+      "fileEntries": [
+        "AndroidManifest.xml",
+        "classes.dex",
+        "res/drawable/ic_launcher.png",
+        "res/layout/activity_main.xml",
+        "assets/sovereign_manifest.json",
+        "lib/arm64-v8a/libsecuresig.so"
+      ]
+    },
+    {
+      "filename": "citi-mobile-enterprise-v4.2.apk",
+      "packageName": "com.citigroup.citimeobile.enterprise",
+      "versionName": "4.2.1",
+      "versionCode": 421,
+      "sizeBytes": 28491000,
+      "minSdk": 29,
+      "targetSdk": 35,
+      "uploadedAt": "2026-03-23T00:00:00Z",
+      "permissions": ["INTERNET", "USE_FINGERPRINT", "WRITE_EXTERNAL_STORAGE", "ACCESS_WIFI_STATE"],
+      "fileEntries": [
+        "AndroidManifest.xml",
+        "classes.dex",
+        "classes2.dex",
+        "res/raw/citi_certificate.crt",
+        "assets/openapi_spec_v1.json"
+      ]
+    },
+    {
+      "filename": "quickbooks-quantum-bridge-v12.0.apk",
+      "packageName": "com.intuit.quickbooks.quantumbridge",
+      "versionName": "12.0.4",
+      "versionCode": 1204,
+      "sizeBytes": 34100200,
+      "minSdk": 28,
+      "targetSdk": 35,
+      "uploadedAt": "2026-03-23T00:00:00Z",
+      "permissions": ["INTERNET", "CAMERA", "ACCESS_FINE_LOCATION"],
+      "fileEntries": [
+        "AndroidManifest.xml",
+        "classes.dex",
+        "res/values/strings.xml",
+        "assets/qbo_auth_config.json"
+      ]
+    }
+  ]
+}

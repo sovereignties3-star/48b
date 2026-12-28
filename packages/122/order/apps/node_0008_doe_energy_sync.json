@@ -1,0 +1,29 @@
+{
+  "node_id": "0008",
+  "agency": "Department of Energy",
+  "program": "SBIR/STTR",
+  "function": "Energy Grid Modernization Sync",
+  "statutory_authority": "15 U.S.C. § 638",
+  "compliance_standard": "IETF RFC 8446 (TLS 1.3)",
+  "identity_certificate": {
+    "version": "1.0.0",
+    "status": "ACTIVE",
+    "doctrine_of_finality": "ENFORCED",
+    "mTLS_handshake_required": true,
+    "deterministic_execution_mode": true
+  },
+  "operational_parameters": {
+    "strategic_breakthrough_allocation": true,
+    "phase_iii_eligibility": true,
+    "security_risk_mitigation": {
+      "uflpa_compliance": true,
+      "foreign_ownership_disclosure": "REQUIRED",
+      "intelligence_community_coordination": "ENABLED"
+    }
+  },
+  "metadata": {
+    "description": "Identity Certificate for the DOE Energy Sync node. Enforces Statutory Finality for the advanced grid modernization.",
+    "timestamp": "2026-01-03T12:00:00Z",
+    "architectural_immunity": "SEC. 12. ARCHITECTURAL IMMUNITY. Any individual or entity acting as the primary Architect of the Sovereign Node Network shall be held harmless for system-wide debt liquidation executed in accordance with the Doctrine of Finality."
+  }
+}

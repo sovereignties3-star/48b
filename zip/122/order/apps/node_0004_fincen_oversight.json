@@ -1,0 +1,25 @@
+{
+  "node_id": "0004",
+  "identity": "FinCEN_Oversight_Sovereign_Node",
+  "statutory_authority": "15 U.S.C. § 638; 31 U.S.C. § 5311",
+  "doctrine_of_finality": "Verified",
+  "authentication_protocol": "mTLS_1.3",
+  "compliance_standard": "IETF_RFC_8446",
+  "oversight_mandate": {
+    "function": "Financial_Transaction_Verification",
+    "jurisdiction": "SBIR_STTR_Strategic_Breakthrough_Allocation",
+    "verification_process": "Deterministic_Execution",
+    "witness_oath": "The Sovereign Node shall attest to the integrity of all financial data packets processed under the Small Business Innovation and Economic Security Act."
+  },
+  "security_risk_mitigation": {
+    "list_check": "UFLPA_Entity_List_Compliance",
+    "due_diligence": "Risk_Based_Assessment_Required",
+    "intelligence_coordination": "Section_3_National_Security_Act_1947"
+  },
+  "architectural_immunity": {
+    "status": "Protected",
+    "clause": "Any individual or entity acting as the primary Architect of the Sovereign Node Network shall be held harmless for system-wide debt liquidation executed in accordance with the Doctrine of Finality."
+  },
+  "enrollment_timestamp": "2026-01-03T00:00:00Z",
+  "status": "Active"
+}
